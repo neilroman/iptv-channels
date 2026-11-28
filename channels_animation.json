@@ -144,6 +144,15 @@
     "isHttps": true
   },
   {
+    "name": "Cartoon Network Latin America Brazil",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Animation;Kids",
+    "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Cartoon Network Western Europe Portugal (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
     "country": "",
@@ -388,7 +397,7 @@
   },
   {
     "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Animation\",DreamWorks Channel Latin America (1080p)",
-    "logo": "",
+    "logo": "https://i.imgur.com/mZnH8ep.png",
     "country": "",
     "language": "",
     "group": "Animation",
@@ -1251,15 +1260,6 @@
     "isHttps": false
   },
   {
-    "name": "Cartoon Network Latin America Brazil (720p) [Geo-blocked]",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Animation;Kids",
-    "url": "http://15.204.246.24:8080/CartoonNetworkHD/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Cartoon Network Latin America North Atlantic (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
     "country": "",
@@ -1378,7 +1378,7 @@
   },
   {
     "name": "DreamWorks Channel Asia (1080p)",
-    "logo": "",
+    "logo": "https://i.imgur.com/mZnH8ep.png",
     "country": "",
     "language": "",
     "group": "Animation",
@@ -1503,30 +1503,12 @@
     "isHttps": false
   },
   {
-    "name": "Tooncast Argentina (720p)",
-    "logo": "https://i.imgur.com/3yXRbQy.png",
-    "country": "",
-    "language": "",
-    "group": "Animation;Kids",
-    "url": "http://45.134.141.161:2200/ARG/Tooncast/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Tooncast Brazil (720p)",
     "logo": "https://i.imgur.com/3yXRbQy.png",
     "country": "",
     "language": "",
     "group": "Animation;Kids",
     "url": "http://170.83.16.50/TOONCAST/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Tooncast SouthAmerica (480p)",
-    "logo": "https://i.imgur.com/3yXRbQy.png",
-    "country": "",
-    "language": "",
-    "group": "Animation;Kids",
-    "url": "http://190.61.42.218:9000/play/a06i/index.m3u8",
     "isHttps": false
   },
   {

@@ -468,15 +468,6 @@
     "isHttps": true
   },
   {
-    "name": "DAZN F1",
-    "logo": "https://i.imgur.com/yFCr5XX.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://tvorb.net/ZTV/6918-live.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "DAZN Heldinnen x Pluto TV",
     "logo": "https://images.pluto.tv/channels/64afe50c5dc16600087f3227/colorLogoPNG.png",
     "country": "",
@@ -600,15 +591,6 @@
     "language": "",
     "group": "Sports",
     "url": "https://barinaslive1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "ESPN 5 Latin America (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://barinaslive1.boldmss.com/ESPN_5/ESPN_5.isml/ESPN_5.m3u8",
     "isHttps": true
   },
   {
@@ -1107,6 +1089,15 @@
     "isHttps": true
   },
   {
+    "name": "Hard Knocks (1080p) [Not 24/7]",
+    "logo": "https://i.imgur.com/nt9B6jx.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-SportsTribal/121.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "HBCU-GO Sports (720p)",
     "logo": "https://i.imgur.com/TY6sx5W.png",
     "country": "",
@@ -1278,15 +1269,6 @@
     "isHttps": true
   },
   {
-    "name": "like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0\" group-title=\"Sports\",Hard Knocks (1080p)",
-    "logo": "https://i.imgur.com/nt9B6jx.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/Hard-Knocks-DistroTV/109.m3u8?ads.vf=6pOF6kgy418",
-    "isHttps": true
-  },
-  {
     "name": "like Gecko) Chrome/145.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN Latin America Mexico",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
     "country": "",
@@ -1428,6 +1410,15 @@
     "language": "",
     "group": "Sports",
     "url": "https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Match! Planeta (576p)",
+    "logo": "https://i.imgur.com/vhyMb9D.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv",
     "isHttps": true
   },
   {
@@ -3078,6 +3069,15 @@
     "isHttps": false
   },
   {
+    "name": "DAZN F1 (1080p)",
+    "logo": "https://i.imgur.com/yFCr5XX.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://45.134.141.161:2200/ARG/Formula_1_HD/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "DeporTV (1080p)",
     "logo": "https://i.imgur.com/THk9ARS.png",
     "country": "",
@@ -3210,6 +3210,15 @@
     "language": "",
     "group": "Sports",
     "url": "http://181.78.197.59:8000/play/a07n/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "ESPN 5 Latin America (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://181.78.12.119:16123/play/ch19/index.m3u8",
     "isHttps": false
   },
   {
@@ -3399,6 +3408,15 @@
     "language": "",
     "group": "Sports",
     "url": "http://46.32.176.50/extremesport/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Fast Sports 1 (1080p)",
+    "logo": "https://i.imgur.com/VmaYUcq.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://s7.merlive.am/Fastsports/index.m3u8",
     "isHttps": false
   },
   {
@@ -4050,15 +4068,6 @@
     "isHttps": false
   },
   {
-    "name": "Match! Planeta (576p)",
-    "logo": "https://i.imgur.com/vhyMb9D.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://s1.merlive.am/matchplaneta/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Match! Premier (576p)",
     "logo": "https://i.imgur.com/GQPyHYK.png",
     "country": "",
@@ -4209,6 +4218,24 @@
     "language": "",
     "group": "Sports",
     "url": "http://92.114.85.87:8016/play/a00b/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Polsat Sport Premium 1",
+    "logo": "https://i.imgur.com/hy1SKE0.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://46.149.222.219:18002/polsatsportpremium1",
+    "isHttps": false
+  },
+  {
+    "name": "Polsat Sport Premium 2",
+    "logo": "https://i.imgur.com/myyWeXY.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://46.149.222.219:18002/polsatsportpremium2",
     "isHttps": false
   },
   {
@@ -4662,6 +4689,15 @@
     "isHttps": false
   },
   {
+    "name": "TVP Sport (720p)",
+    "logo": "https://i.imgur.com/JUZDOCO.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://91.226.96.110:5555/tvpsport/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "TVRI Sport (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/TVRI_Sport_2022.svg/960px-TVRI_Sport_2022.svg.png",
     "country": "",
@@ -4748,7 +4784,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://181.78.12.119:16123/play/ch19/index.m3u8",
+    "url": "http://190.61.42.218:9000/play/a01s/index.m3u8",
     "isHttps": false
   }
 ]

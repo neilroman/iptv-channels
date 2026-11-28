@@ -540,15 +540,6 @@
     "isHttps": true
   },
   {
-    "name": "TVN (Poland) [Not 24/7]",
-    "logo": "https://i.imgur.com/PeUsth6.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://bingbang.kotmiuaczek.workers.dev/?id=3342",
-    "isHttps": true
-  },
-  {
     "name": "TVP Info",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/2/28/TVP_info_%282024%29.png",
     "country": "",
@@ -729,12 +720,12 @@
     "isHttps": false
   },
   {
-    "name": "Crime + Investigation Polsat (576i)",
+    "name": "Crime + Investigation Polsat (1080p)",
     "logo": "https://i.imgur.com/kSZCvah.png",
     "country": "",
     "language": "",
     "group": "Entertainment",
-    "url": "http://92.114.85.87:8015/play/a00d/index.m3u8",
+    "url": "http://185.227.34.179:8080/ci_polsat_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -1125,6 +1116,24 @@
     "isHttps": false
   },
   {
+    "name": "Polsat Sport Premium 1",
+    "logo": "https://i.imgur.com/hy1SKE0.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://46.149.222.219:18002/polsatsportpremium1",
+    "isHttps": false
+  },
+  {
+    "name": "Polsat Sport Premium 2",
+    "logo": "https://i.imgur.com/myyWeXY.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://46.149.222.219:18002/polsatsportpremium2",
+    "isHttps": false
+  },
+  {
     "name": "Polsat Viasat Explore",
     "logo": "https://i.imgur.com/gDlqO9h.png",
     "country": "",
@@ -1296,6 +1305,15 @@
     "isHttps": false
   },
   {
+    "name": "TVN (Poland) (720p)",
+    "logo": "https://i.imgur.com/PeUsth6.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "http://91.226.96.110:5555/tvn/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "TVP Rozrywka (576p)",
     "logo": "https://i.imgur.com/05Vx5px.png",
     "country": "",
@@ -1305,12 +1323,30 @@
     "isHttps": false
   },
   {
+    "name": "TVP Sport (720p)",
+    "logo": "https://i.imgur.com/JUZDOCO.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://91.226.96.110:5555/tvpsport/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "TVP1 (1080p)",
     "logo": "https://i.imgur.com/ewpSjBs.png",
     "country": "",
     "language": "",
     "group": "Undefined",
     "url": "http://91.226.96.110:5555/tvp1/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "TVP2",
+    "logo": "https://i.imgur.com/XxCc32B.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "http://46.149.222.219:18002/tvp2hd",
     "isHttps": false
   },
   {

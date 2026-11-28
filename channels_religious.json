@@ -2178,7 +2178,7 @@
     "isHttps": true
   },
   {
-    "name": "EWTN (United States) Spain & Latin America (720p)",
+    "name": "EWTN (United States) Latin America (720p)",
     "logo": "https://play-lh.googleusercontent.com/3716tvZCgzpIt-X1giV8jKwCdC8zwOI4eMUfO_ETWzNX6eGKIi2RiUK9a_fr6BCzjw",
     "country": "",
     "language": "",
@@ -2196,12 +2196,12 @@
     "isHttps": true
   },
   {
-    "name": "EWTN Espana",
+    "name": "EWTN Espana (1080p)",
     "logo": "https://i.imgur.com/KvpMbkd.png",
     "country": "",
     "language": "",
     "group": "Religious",
-    "url": "https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/q6xkg9py/480/chunklist.m3u8",
+    "url": "https://1211313014.rsc.cdn77.org/1211313014/index.m3u8",
     "isHttps": true
   },
   {
@@ -4833,6 +4833,15 @@
     "isHttps": true
   },
   {
+    "name": "Om Shanti",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Om_Shanti.png",
+    "country": "",
+    "language": "",
+    "group": "Religious",
+    "url": "https://webcastcdnbkwsu.b-cdn.net/live/godlywood_1/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "OM TV (576p)",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/OM_TV.png",
     "country": "",
@@ -5289,6 +5298,15 @@
     "language": "",
     "group": "Religious",
     "url": "https://copacoradios.desdeparaguay.net/rcctv/rcctv/playlist.m3u8?admin=nacion",
+    "isHttps": true
+  },
+  {
+    "name": "Real Life Network (1080p)",
+    "logo": "https://i.imgur.com/spffjYg.png",
+    "country": "",
+    "language": "",
+    "group": "Religious",
+    "url": "https://300abc84139140e9b7942f8bfa6edc1a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1170-REALLIFENETWORK-FREECAST/mt/freecast/1170/hls/master/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -6270,15 +6288,6 @@
     "language": "",
     "group": "Religious",
     "url": "https://vs.sednastream.com:1936/tv7/tv7/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "TV CAJUI WEB (720p)",
-    "logo": "https://github.com/user-attachments/assets/e7af691d-0d31-4576-a1eb-bcf85507c891",
-    "country": "",
-    "language": "",
-    "group": "Entertainment;General;Music;News;Religious",
-    "url": "https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8",
     "isHttps": true
   },
   {

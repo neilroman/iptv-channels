@@ -1395,6 +1395,15 @@
     "isHttps": true
   },
   {
+    "name": "Match! Planeta (576p)",
+    "logo": "https://i.imgur.com/vhyMb9D.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv",
+    "isHttps": true
+  },
+  {
     "name": "Millet (720p)",
     "logo": "https://i.imgur.com/hUjLRLy.png",
     "country": "",
@@ -1770,15 +1779,6 @@
     "language": "",
     "group": "General",
     "url": "https://cdn.ntv.ru/ntv7/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "NTV Law (576p)",
-    "logo": "https://i.imgur.com/3ChnWGg.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://cdn.ntv.ru/th_pravo/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -2673,6 +2673,15 @@
     "isHttps": true
   },
   {
+    "name": "Telecafe (Russia) (1080p)",
+    "logo": "https://i.imgur.com/1H3h1HL.png",
+    "country": "",
+    "language": "",
+    "group": "Cooking",
+    "url": "https://stream8.cinerama.uz/1035/tracks-v1a1/mono.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "TeleDom",
     "logo": "https://i.imgur.com/071JRrb.png",
     "country": "",
@@ -3164,7 +3173,7 @@
     "country": "",
     "language": "",
     "group": "Entertainment",
-    "url": "http://s1.merlive.am/black/index.m3u8",
+    "url": "http://stream.mcquack.net/263/index.m3u8",
     "isHttps": false
   },
   {
@@ -4127,7 +4136,7 @@
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://s1.merlive.am/Kinoujas/index.m3u8",
+    "url": "http://s7.merlive.am/Kinoujas/index.m3u8",
     "isHttps": false
   },
   {
@@ -4509,15 +4518,6 @@
     "isHttps": false
   },
   {
-    "name": "Match! Planeta (576p)",
-    "logo": "https://i.imgur.com/vhyMb9D.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://s1.merlive.am/matchplaneta/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Match! Premier (576p)",
     "logo": "https://i.imgur.com/GQPyHYK.png",
     "country": "",
@@ -4842,12 +4842,12 @@
     "isHttps": false
   },
   {
-    "name": "NTV Mir (576p)",
-    "logo": "https://i.imgur.com/pUcV46F.png",
+    "name": "NTV Law (576p)",
+    "logo": "https://i.imgur.com/3ChnWGg.png",
     "country": "",
     "language": "",
-    "group": "Culture",
-    "url": "http://5.188.159.128:8070/ntvmir_TV/index.m3u8",
+    "group": "Undefined",
+    "url": "http://s7.merlive.am/ntvpravo/index.m3u8",
     "isHttps": false
   },
   {
@@ -4856,7 +4856,7 @@
     "country": "",
     "language": "",
     "group": "Series",
-    "url": "http://stream.mcquack.net/301/index.m3u8",
+    "url": "http://s7.merlive.am/NTVSerial/index.m3u8",
     "isHttps": false
   },
   {
@@ -5387,7 +5387,7 @@
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://s1.merlive.am/starsinema/index.m3u8",
+    "url": "http://s7.merlive.am/starsinema/index.m3u8",
     "isHttps": false
   },
   {
@@ -5490,15 +5490,6 @@
     "isHttps": false
   },
   {
-    "name": "Telecafe (Russia) (1080p)",
-    "logo": "https://i.imgur.com/1H3h1HL.png",
-    "country": "",
-    "language": "",
-    "group": "Cooking",
-    "url": "http://s1.merlive.am/telekafe/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Teleputeshestviya (576p)",
     "logo": "https://i.imgur.com/eXJm1n3.png",
     "country": "",
@@ -5513,7 +5504,7 @@
     "country": "",
     "language": "",
     "group": "Documentary",
-    "url": "http://s1.merlive.am/TerraHD/index.m3u8",
+    "url": "http://s7.merlive.am/TerraHD/index.m3u8",
     "isHttps": false
   },
   {
@@ -6035,7 +6026,7 @@
     "country": "",
     "language": "",
     "group": "Undefined",
-    "url": "http://s1.merlive.am/Jivaiapriroda/index.m3u8",
+    "url": "http://stream.mcquack.net/225/index.m3u8",
     "isHttps": false
   },
   {
