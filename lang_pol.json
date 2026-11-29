@@ -747,6 +747,15 @@
     "isHttps": false
   },
   {
+    "name": "Discovery Channel (Poland)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://46.149.222.219:18002/discoverychannel",
+    "isHttps": false
+  },
+  {
     "name": "Discovery History",
     "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2407.png",
     "country": "",
@@ -942,6 +951,15 @@
     "language": "",
     "group": "Undefined",
     "url": "http://92.114.85.87:8010/play/a00e/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "MTV (Poland)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://46.149.222.219:18002/mtvpolskahd",
     "isHttps": false
   },
   {
@@ -1251,6 +1269,15 @@
     "isHttps": false
   },
   {
+    "name": "TTV (Poland) (720p)",
+    "logo": "https://i.imgur.com/MrWB4Gc.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "http://91.226.96.110:5555/TTV/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "TV Kujawy (576p) [Not 24/7]",
     "logo": "https://i.imgur.com/dGP7cIW.png",
     "country": "",
@@ -1311,6 +1338,51 @@
     "language": "",
     "group": "Undefined",
     "url": "http://91.226.96.110:5555/tvn/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "TVN 7 (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/TVN7_logo_2021.svg/960px-TVN7_logo_2021.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "http://91.226.96.110:5555/tvn7/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "TVN Fabula (720p)",
+    "logo": "https://ocdn.eu/ptv2-images-transforms/1/et0krxsb2dvLW1pZ3JhdGVkL3R2bi1mYWJ1bGEucG5nkpUCZADCw5UCACjCww",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "http://91.226.96.110:5555/tvnfabula/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "TVN Style (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Tvn_style.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "http://91.226.96.110:5555/tvnstyle/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "TVN Turbo (720p)",
+    "logo": "https://i.imgur.com/4qtR66S.png",
+    "country": "",
+    "language": "",
+    "group": "Auto",
+    "url": "http://91.226.96.110:5555/tvnturbo/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "TVN24 (Poland) (720p)",
+    "logo": "https://i.imgur.com/zATBgL6.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "http://91.226.96.110:5555/tvn24/index.m3u8",
     "isHttps": false
   },
   {

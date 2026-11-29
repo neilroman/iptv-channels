@@ -347,16 +347,7 @@
     "country": "",
     "language": "",
     "group": "Radio_Internacional",
-    "url": "https://edge-audio-02-gos1.sharp-stream.com/ssvcbfbs7.aac",
-    "isHttps": true
-  },
-  {
-    "name": "BFBS Gibraltar",
-    "logo": "https://graph.facebook.com/BFBSRadio/picture?width=200&height=200",
-    "country": "",
-    "language": "",
-    "group": "Radio_Internacional",
-    "url": "https://edge-audio-03-gos2.sharp-stream.com/ssvcbfbs2.aac",
+    "url": "https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs7.aac",
     "isHttps": true
   },
   {
@@ -527,7 +518,7 @@
     "country": "",
     "language": "",
     "group": "Radio_Andalucía",
-    "url": "https://radio.almunecar360.com:8100/radio",
+    "url": "https://radio.almunecar360.com:8230/radio",
     "isHttps": true
   },
   {
@@ -2403,6 +2394,15 @@
     "isHttps": true
   },
   {
+    "name": "esRadio Cantabria",
+    "logo": "https://graph.facebook.com/esradiocantabria/picture?width=200&height=200",
+    "country": "",
+    "language": "",
+    "group": "Radio_Cantabria",
+    "url": "https://ns100.emisionlocal.com/proxy/esradiocantabria?mp=/stream",
+    "isHttps": true
+  },
+  {
     "name": "esRadio Castilla y León",
     "logo": "https://graph.facebook.com/CyLesRadio/picture?width=200&height=200",
     "country": "",
@@ -3875,7 +3875,7 @@
     "country": "",
     "language": "",
     "group": "Radio_P. de Asturias",
-    "url": "https://sonic.mediatelekom.net/8562/;.mp3",
+    "url": "https://sonic.mediatelekom.net/8562/;",
     "isHttps": true
   },
   {
@@ -4496,7 +4496,7 @@
     "country": "",
     "language": "",
     "group": "Radio_Aragón",
-    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/OC_HUESCAAAC.m3u8",
+    "url": "https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_HUESCAAAC.m3u8",
     "isHttps": true
   },
   {
@@ -4757,7 +4757,7 @@
     "country": "",
     "language": "",
     "group": "Radio_Castilla-La Mancha",
-    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/OC_PUERTOLLANOAAC.m3u8",
+    "url": "https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_PUERTOLLANOAAC.m3u8",
     "isHttps": true
   },
   {
@@ -5109,6 +5109,15 @@
     "language": "",
     "group": "Radio_R. de Murcia",
     "url": "https://crmlive.redctnet.es/liveedge/orm/ormmusical/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Onda Sur Motril",
+    "logo": "https://graph.facebook.com/telemotriltv/picture?width=200&height=200",
+    "country": "",
+    "language": "",
+    "group": "Radio_Andalucía",
+    "url": "https://radio.telemotril.com/live",
     "isHttps": true
   },
   {
@@ -5679,6 +5688,33 @@
     "isHttps": true
   },
   {
+    "name": "Radio Chanquete",
+    "logo": "https://graph.facebook.com/radiochanquete/picture?width=200&height=200",
+    "country": "",
+    "language": "",
+    "group": "Radio_Andalucía",
+    "url": "https://radio-chanquete-revision-2026.independentforge.chatgpt.site/api/services/chanquete_malaga/live",
+    "isHttps": true
+  },
+  {
+    "name": "Radio Chanquete",
+    "logo": "https://graph.facebook.com/radiochanquete/picture?width=200&height=200",
+    "country": "",
+    "language": "",
+    "group": "Radio_Andalucía",
+    "url": "https://radio-chanquete-revision-2026.independentforge.chatgpt.site/api/services/chanquete_costa/live",
+    "isHttps": true
+  },
+  {
+    "name": "Radio Chanquete",
+    "logo": "https://graph.facebook.com/radiochanquete/picture?width=200&height=200",
+    "country": "",
+    "language": "",
+    "group": "Radio_Andalucía",
+    "url": "https://radio-chanquete-revision-2026.independentforge.chatgpt.site/api/services/chanquete_guadalhorce/live",
+    "isHttps": true
+  },
+  {
     "name": "Radio Chinchilla",
     "logo": "https://graph.facebook.com/RadioChinchilla/picture?width=200&height=200",
     "country": "",
@@ -5999,7 +6035,7 @@
     "country": "",
     "language": "",
     "group": "Radio_Castilla y León",
-    "url": "https://server10.emitironline.com:10654/radi",
+    "url": "https://stream.radioguardoamgu.org/radioguardo.mp3",
     "isHttps": true
   },
   {
@@ -9131,7 +9167,7 @@
     "country": "",
     "language": "",
     "group": "Radio_País Vasco",
-    "url": "https://radio.vinilofm.es/radio/8000/bizkaia.mp3",
+    "url": "https://server9.emitironline.com:10923/",
     "isHttps": true
   },
   {
@@ -9234,15 +9270,6 @@
     "isHttps": false
   },
   {
-    "name": "esRadio Cantabria",
-    "logo": "https://graph.facebook.com/esradiocantabria/picture?width=200&height=200",
-    "country": "",
-    "language": "",
-    "group": "Radio_Cantabria",
-    "url": "http://ns100.emisionlocal.com:9428/live",
-    "isHttps": false
-  },
-  {
     "name": "Hit Radio El Grado",
     "logo": "https://graph.facebook.com/HitRadioElGrado/picture?width=200&height=200",
     "country": "",
@@ -9288,15 +9315,6 @@
     "isHttps": false
   },
   {
-    "name": "Onda Sur Motril",
-    "logo": "https://graph.facebook.com/telemotriltv/picture?width=200&height=200",
-    "country": "",
-    "language": "",
-    "group": "Radio_Andalucía",
-    "url": "http://radio.telemotril.com:8000/live",
-    "isHttps": false
-  },
-  {
     "name": "Pozuelo Radio",
     "logo": "https://graph.facebook.com/pozueloradio/picture?width=200&height=200",
     "country": "",
@@ -9321,33 +9339,6 @@
     "language": "",
     "group": "Radio_R. de Murcia",
     "url": "http://84.232.12.14:8000/RadioCalasparra",
-    "isHttps": false
-  },
-  {
-    "name": "Radio Chanquete",
-    "logo": "https://graph.facebook.com/radiochanquete/picture?width=200&height=200",
-    "country": "",
-    "language": "",
-    "group": "Radio_Andalucía",
-    "url": "http://185.23.192.118:8008/;stream.mp3",
-    "isHttps": false
-  },
-  {
-    "name": "Radio Chanquete",
-    "logo": "https://graph.facebook.com/radiochanquete/picture?width=200&height=200",
-    "country": "",
-    "language": "",
-    "group": "Radio_Andalucía",
-    "url": "http://185.23.192.118:8012/;stream.mp3",
-    "isHttps": false
-  },
-  {
-    "name": "Radio Chanquete",
-    "logo": "https://graph.facebook.com/radiochanquete/picture?width=200&height=200",
-    "country": "",
-    "language": "",
-    "group": "Radio_Andalucía",
-    "url": "http://185.23.192.118:8014/;stream.mp3",
     "isHttps": false
   },
   {

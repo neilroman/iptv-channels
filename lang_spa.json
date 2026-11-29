@@ -653,7 +653,7 @@
     "country": "",
     "language": "",
     "group": "Culture;Documentary;Entertainment;General;Movies;Music",
-    "url": "https://tv.alterna.ar/stream/hls/live.m3u8",
+    "url": "https://tv.alterna.ar/web/live.m3u8",
     "isHttps": true
   },
   {
@@ -2070,12 +2070,12 @@
     "isHttps": true
   },
   {
-    "name": "Canal 13 Chiquimula (1080p)",
-    "logo": "https://www.tl.com.gt/assets/tlcom.jpg",
+    "name": "Canal 13 Chiquimula (720p)",
+    "logo": "https://scontent.fgua13-1.fna.fbcdn.net/v/t39.30808-6/841533063_2004411224260271_3379917015417336204_n.jpg?stp=dst-jpg_tt6&cstp=mx960x960&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=hMG-8Vr_VJcQ7kNvwGTXw7g&_nc_oc=Adr_H8nFtoVtkkocFCfnj8k3-dcY1haZjkf_31ptYbwkvoXA6QQRo6-P-DKaKT-ZKqHBxKVcVpa0QhBTTl_2bSur&_nc_zt=23&_nc_ht=scontent.fgua13-1.fna&_nc_gid=WsfZOEA4uGDavxF5-Ldntw&_nc_ss=7b3a8&oh=00_AQQ8xEJjbZfwX9Rekt6bH-vgHf2l8OhcgEfeIPQhO4O2dw&oe=6B0D1507",
     "country": "",
     "language": "",
     "group": "General",
-    "url": "https://www.tl.com.gt/live.php?file=0.m3u8",
+    "url": "https://vs20.live.opencaster.com/canal13tlcom_bef56183/index.m3u8",
     "isHttps": true
   },
   {
@@ -4347,6 +4347,15 @@
     "isHttps": true
   },
   {
+    "name": "Conexion TV (1080p)",
+    "logo": "https://intervenhosting.net/roku/conexiontv/conexiontv1.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "https://stream.conexion.com.ve:3468/hybrid/play.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Congreso de los Diputados 1 (360p) [Not 24/7]",
     "logo": "https://i.imgur.com/3Qxpe72.png",
     "country": "",
@@ -5568,42 +5577,6 @@
     "language": "",
     "group": "Religious",
     "url": "https://inliveserver.com:1936/8392/8392/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "ESPN 2 Latin America (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://barinaslive1.boldmss.com/ESPN_2/ESPN_2.isml/ESPN_2.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "ESPN 3 Latin America (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://barinaslive1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "ESPN 4 Latin America (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://barinaslive1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "ESPN 6 Latin America (1080p)",
-    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://barinaslive1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8",
     "isHttps": true
   },
   {
@@ -7956,15 +7929,6 @@
     "isHttps": true
   },
   {
-    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18\" group-title=\"Undefined\",Space South (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/space.stream/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18\" group-title=\"Undefined\",TNT Latin America South",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
     "country": "",
@@ -10017,12 +9981,12 @@
     "isHttps": true
   },
   {
-    "name": "Onza TV (720p)",
+    "name": "Onza TV (1080p)",
     "logo": "https://i.imgur.com/usrP6T2.png",
     "country": "",
     "language": "",
     "group": "General",
-    "url": "https://stmv1.srvstm.com/gproducciones/gproducciones/playlist.m3u8",
+    "url": "https://streaming.hostpannel.lat/hls/video_156/index.m3u8",
     "isHttps": true
   },
   {
@@ -13356,6 +13320,15 @@
     "isHttps": true
   },
   {
+    "name": "Squirrel 2 (576p)",
+    "logo": "https://i.imgur.com/BDv4ubA.png",
+    "country": "",
+    "language": "",
+    "group": "Series",
+    "url": "https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Star Trek LatAm",
     "logo": "https://images.pluto.tv/channels/5efbd39f8c4ce900075d7698/colorLogoPNG.png",
     "country": "",
@@ -13749,6 +13722,15 @@
     "language": "",
     "group": "Religious",
     "url": "https://stream.oursnetworktv.com/latin/TierraDeValientes/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "TEF",
+    "logo": "https://i.imgur.com/WVVIDoA.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "https://tef.servertv.online:3268/live/teflive.m3u8",
     "isHttps": true
   },
   {
@@ -16065,7 +16047,7 @@
     "isHttps": true
   },
   {
-    "name": "TVN24 (720p) [Not 24/7]",
+    "name": "TVN24 (Dominican Republic) (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/bu6bQMa.png",
     "country": "",
     "language": "",
@@ -16839,6 +16821,15 @@
     "isHttps": true
   },
   {
+    "name": "Vinx TV (1080p)",
+    "logo": "https://i.imgur.com/6EGV2eo.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://live.enfoque.media:5443/live/streams/vinxtv.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Vision (Peru) (480p)",
     "logo": "https://i.imgur.com/gyuoNZk.png",
     "country": "",
@@ -17073,12 +17064,12 @@
     "isHttps": true
   },
   {
-    "name": "Wata Vision",
+    "name": "Wata Vision (1080p)",
     "logo": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6957c378f20b5c77b1942a25/240b9ab5a_IMG_1222.jpeg",
     "country": "",
     "language": "",
     "group": "General",
-    "url": "https://live20.bozztv.com/giatv/giatv-watavision/watavision/chunks.m3u8",
+    "url": "https://183.giatvcdn.com/giatv/giatv-watavision/watavision/chunks.m3u8",
     "isHttps": true
   },
   {
@@ -19351,7 +19342,7 @@
   },
   {
     "name": "GoGoPlayTV (720p)",
-    "logo": "",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/b/ba/Gogoplay_TV.jpg",
     "country": "",
     "language": "",
     "group": "General",
