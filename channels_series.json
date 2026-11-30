@@ -252,24 +252,6 @@
     "isHttps": true
   },
   {
-    "name": "Atreseries (480p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Atreseries_2020_logo.svg/960px-Atreseries_2020_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/a3s.mpd",
-    "isHttps": true
-  },
-  {
-    "name": "Atreseries HD (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Atreseries_2020_logo.svg/960px-Atreseries_2020_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "https://ignac16.github.io/voxel-tv-streams/a3s.mpd",
-    "isHttps": true
-  },
-  {
     "name": "Auction Hunters (Sweden)",
     "logo": "https://images.pluto.tv/channels/62da73c4ec46c000070f4cb1/colorLogoPNG.png",
     "country": "",
@@ -2853,6 +2835,15 @@
     "isHttps": true
   },
   {
+    "name": "Primired (1080p) [Not 24/7]",
+    "logo": "https://primired.vercel.app/imgs/primired-logo.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment;Movies;Series",
+    "url": "https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Rakuten Viki Poland (720p)",
     "logo": "https://i.imgur.com/pbyd1g2.png",
     "country": "",
@@ -3997,7 +3988,7 @@
   },
   {
     "name": "like Gecko) Chrome/152.0.0.0 Safari/537.36\" group-title=\"Movies;Series\",Viasat Serial",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Viasat_Serial.svg",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/b/b3/Viasat_Serial_2026.svg/revision/latest?cb=20261128155213",
     "country": "",
     "language": "",
     "group": "Movies;Series",

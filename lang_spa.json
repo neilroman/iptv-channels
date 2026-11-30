@@ -1152,24 +1152,6 @@
     "isHttps": true
   },
   {
-    "name": "Atreseries (480p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Atreseries_2020_logo.svg/960px-Atreseries_2020_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/a3s.mpd",
-    "isHttps": true
-  },
-  {
-    "name": "Atreseries HD (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Atreseries_2020_logo.svg/960px-Atreseries_2020_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "https://ignac16.github.io/voxel-tv-streams/a3s.mpd",
-    "isHttps": true
-  },
-  {
     "name": "Audaz TV (432p) [Not 24/7]",
     "logo": "https://i.imgur.com/QtCgtZq.jpg",
     "country": "",
@@ -5589,15 +5571,6 @@
     "isHttps": true
   },
   {
-    "name": "ESPN Latin America (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://barinaslive1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "eSports Max TV (1080p)",
     "logo": "https://i.imgur.com/OprRgQN.png",
     "country": "",
@@ -7830,15 +7803,6 @@
     "isHttps": true
   },
   {
-    "name": "like Gecko) Chrome/131.0.0.0 Safari/537.36\" group-title=\"General\",Cubavision (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/ki9ipMU.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:9KJTMRBAm2BbnsYK.stream/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "like Gecko) Chrome/131.0.0.0 Safari/537.36\" group-title=\"News\",Canal Caribe (720p)",
     "logo": "https://i.imgur.com/CV5Rz35.png",
     "country": "",
@@ -7944,6 +7908,42 @@
     "language": "",
     "group": "Entertainment",
     "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/fx-key/chunks.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN 3 Latin America (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN 4 Latin America (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN 6 Latin America (1080p)",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN Latin America (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://360tv-live1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8",
     "isHttps": true
   },
   {
@@ -11202,6 +11202,15 @@
     "language": "",
     "group": "General",
     "url": "https://mc.servidor.stream:19360/8244/8244.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Primired (1080p) [Not 24/7]",
+    "logo": "https://primired.vercel.app/imgs/primired-logo.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment;Movies;Series",
+    "url": "https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8",
     "isHttps": true
   },
   {
@@ -17168,7 +17177,7 @@
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://tuvideoonline.com.ar:3332/live/xlevelmedialive.m3u8",
+    "url": "https://www.woxtv.net/senal/woxtv.m3u8",
     "isHttps": true
   },
   {
@@ -18627,6 +18636,15 @@
     "language": "",
     "group": "General",
     "url": "http://15.204.246.24:8080/CTVHD/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Cubavision (1080p)",
+    "logo": "https://i.imgur.com/ki9ipMU.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "http://103.165.207.108:8000/play/a01q/index.m3u8",
     "isHttps": false
   },
   {

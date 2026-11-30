@@ -873,12 +873,12 @@
     "isHttps": true
   },
   {
-    "name": "4 Fun TV",
+    "name": "4 Fun TV (288p) [Not 24/7]",
     "logo": "https://i.imgur.com/rI1wo2l.png",
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://stream.4fun.tv:8888/sd/4fun_sd_high.m3u8",
+    "url": "https://stream.4fun.tv:8888/hls/4f.m3u8",
     "isHttps": true
   },
   {
@@ -4725,6 +4725,15 @@
     "isHttps": true
   },
   {
+    "name": "Amenuveve TV (1080p)",
+    "logo": "https://i.imgur.com/dnnwFvd.png",
+    "country": "",
+    "language": "",
+    "group": "Religious",
+    "url": "https://sankofasoftcloudstream.site/live/amenuvevetv/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "America Estereo Guayaquil (360p)",
     "logo": "https://i.imgur.com/gUqKymM.png",
     "country": "",
@@ -6783,24 +6792,6 @@
     "language": "",
     "group": "General",
     "url": "https://ncdn.telewebion.ir/atrak/live/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Atreseries (480p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Atreseries_2020_logo.svg/960px-Atreseries_2020_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/a3s.mpd",
-    "isHttps": true
-  },
-  {
-    "name": "Atreseries HD (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Atreseries_2020_logo.svg/960px-Atreseries_2020_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "https://ignac16.github.io/voxel-tv-streams/a3s.mpd",
     "isHttps": true
   },
   {
@@ -13437,12 +13428,12 @@
     "isHttps": true
   },
   {
-    "name": "Canal+",
+    "name": "Canal+ (1080p)",
     "logo": "https://i.imgur.com/5HcyMnW.png",
     "country": "",
     "language": "",
     "group": "Entertainment",
-    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4177424223ffc540a587de",
+    "url": "https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/4177424223ffc540a587de",
     "isHttps": true
   },
   {
@@ -13452,6 +13443,15 @@
     "language": "",
     "group": "Movies",
     "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3856042964fb24f530c4bc",
+    "isHttps": true
+  },
+  {
+    "name": "Canal+ Golf",
+    "logo": "https://www.canalplus.at/media/spthn43t/bild.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=126394448",
     "isHttps": true
   },
   {
@@ -18846,6 +18846,15 @@
     "isHttps": true
   },
   {
+    "name": "Daabaaru TV (1080p)",
+    "logo": "https://i.imgur.com/G4niWUp.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://tv.daabaaru.bj/hls/live.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "DaAi 1 (720p)",
     "logo": "https://i.imgur.com/KdJi9af.png",
     "country": "",
@@ -22866,15 +22875,6 @@
     "language": "",
     "group": "Sports",
     "url": "https://barinaslive1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "ESPN Latin America (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://barinaslive1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8",
     "isHttps": true
   },
   {
@@ -28674,6 +28674,15 @@
     "isHttps": true
   },
   {
+    "name": "Hir TV",
+    "logo": "https://i.imgur.com/xmIUDRN.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Hiru TV (360p) [Not 24/7]",
     "logo": "https://i.imgur.com/M66UqPB.png",
     "country": "",
@@ -31590,6 +31599,15 @@
     "isHttps": true
   },
   {
+    "name": "ITN (576p) [Geo-blocked]",
+    "logo": "https://i.imgur.com/NLu3guG.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "https://str001.peotv.lk/ndrm/live/itn/master.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "ITV Deportes (720p)",
     "logo": "https://iili.io/J1kV1Bn.png",
     "country": "",
@@ -33252,6 +33270,15 @@
     "language": "",
     "group": "Music",
     "url": "https://playout395.livestreamingcdn.com/live/Stream1/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Kayi TV (1080p)",
+    "logo": "https://www.kayitv.tv/assets/kayi-tv-logo.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://mediaserver1.castpin.com/hls/kayitv/index.m3u8",
     "isHttps": true
   },
   {
@@ -36234,15 +36261,6 @@
     "isHttps": true
   },
   {
-    "name": "like Gecko) Chrome/131.0.0.0 Safari/537.36\" group-title=\"General\",Cubavision (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/ki9ipMU.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:9KJTMRBAm2BbnsYK.stream/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "like Gecko) Chrome/131.0.0.0 Safari/537.36\" group-title=\"News\",Canal Caribe (720p)",
     "logo": "https://i.imgur.com/CV5Rz35.png",
     "country": "",
@@ -37809,12 +37827,48 @@
     "isHttps": true
   },
   {
+    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN 3 Latin America (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN 4 (Netherlands)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
     "country": "",
     "language": "",
     "group": "Sports",
     "url": "https://lb.iptvnetwork.net/ls28/10044/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN 4 Latin America (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN 6 Latin America (1080p)",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN Latin America (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://360tv-live1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8",
     "isHttps": true
   },
   {
@@ -42363,6 +42417,15 @@
     "isHttps": true
   },
   {
+    "name": "Moj TV (1080p)",
+    "logo": "https://tvmoj.com/wp-content/uploads/2026/02/logojadidmoj-1-300x143.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://mojhls.wns.live/hls/stream.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Moji (480p)",
     "logo": "https://i.imgur.com/mM9zapJ.png",
     "country": "",
@@ -44637,6 +44700,15 @@
     "language": "",
     "group": "General",
     "url": "https://live-evg7.tv360.bitel.com.pe/bitel/nativachanchamayoSRT/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Nattuvartha (1080p)",
+    "logo": "https://play-lh.googleusercontent.com/JE-7AIjcXGkR-Mx9aeKdqXcwOScBGKSS7HdQmr6lOEpeU7Xle8SwY59Vv0iH4YyhW7CjySJaHJyN1iky2zun",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8",
     "isHttps": true
   },
   {
@@ -49866,6 +49938,15 @@
     "language": "",
     "group": "General",
     "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "PanerexTV (1080p)",
+    "logo": "https://panerexos.rudd-adhara.ts.net/panerextv-icon.jpeg",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://owncast.rudd-adhara.ts.net/hls/stream.m3u8",
     "isHttps": true
   },
   {
@@ -55266,6 +55347,15 @@
     "language": "",
     "group": "News",
     "url": "https://mumbai-edge.smartplaytv.in/Prime9News/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Primired (1080p) [Not 24/7]",
+    "logo": "https://primired.vercel.app/imgs/primired-logo.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment;Movies;Series",
+    "url": "https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8",
     "isHttps": true
   },
   {
@@ -63684,6 +63774,15 @@
     "isHttps": true
   },
   {
+    "name": "Show TV (1080p) [Geo-blocked]",
+    "logo": "https://i.imgur.com/1l7SCCu.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "ShowVen TV (720p)",
     "logo": "https://i.imgur.com/AJIN8Dc.png",
     "country": "",
@@ -63978,6 +64077,15 @@
     "language": "",
     "group": "General",
     "url": "https://webprod.sipse.com.mx:8080/show/tvcun.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Sirasa TV (576p) [Geo-blocked]",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Sirasa_TV_Logo.png/500px-Sirasa_TV_Logo.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "https://str001.peotv.lk/ndrm/live/sirasa/master.m3u8",
     "isHttps": true
   },
   {
@@ -71775,6 +71883,15 @@
     "isHttps": true
   },
   {
+    "name": "TNL TV (576p) [Geo-blocked]",
+    "logo": "https://i.imgur.com/UWsxPJK.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://str001.peotv.lk/ndrm/live/tv-supreme/master.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "TNN16 (720p)",
     "logo": "https://i.imgur.com/skpvuKq.png",
     "country": "",
@@ -73851,6 +73968,15 @@
     "language": "",
     "group": "Entertainment",
     "url": "https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "TV Derana (576p) [Geo-blocked]",
+    "logo": "https://i.imgur.com/vToOI2s.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "https://str001.peotv.lk/ndrm/live/derana/master.m3u8",
     "isHttps": true
   },
   {
@@ -81113,7 +81239,7 @@
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://tuvideoonline.com.ar:3332/live/xlevelmedialive.m3u8",
+    "url": "https://www.woxtv.net/senal/woxtv.m3u8",
     "isHttps": true
   },
   {
@@ -81519,6 +81645,15 @@
     "language": "",
     "group": "Business",
     "url": "https://d1ewctnvcwvvvu.cloudfront.net/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Yanbian Cinese Comprehensive Channel [Not 24/7]",
+    "logo": "https://www.tvchinese.net/uploads/tv/ybtv2.jpg",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://srs.iybtv.cn/video/YBTV11/index.m3u8",
     "isHttps": true
   },
   {
@@ -86787,6 +86922,15 @@
     "isHttps": false
   },
   {
+    "name": "Cubavision (1080p)",
+    "logo": "https://i.imgur.com/ki9ipMU.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "http://103.165.207.108:8000/play/a01q/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Cubavision Internacional (1080p)",
     "logo": "https://i.imgur.com/0ZHm9f6.png",
     "country": "",
@@ -89601,6 +89745,15 @@
     "language": "",
     "group": "Undefined",
     "url": "http://88.212.15.50/live/test_hgtv_hevc_25p/playlist.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "HGTV (Germany)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/HGTV_logo.svg/960px-HGTV_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Lifestyle",
+    "url": "http://46.244.99.71:8181/stream/18/index.m3u8",
     "isHttps": false
   },
   {
@@ -93655,7 +93808,7 @@
   },
   {
     "name": "like Gecko) Chrome/152.0.0.0 Safari/537.36\" group-title=\"Movies;Series\",Viasat Serial",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Viasat_Serial.svg",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/b/b3/Viasat_Serial_2026.svg/revision/latest?cb=20261128155213",
     "country": "",
     "language": "",
     "group": "Movies;Series",
@@ -94479,6 +94632,15 @@
     "language": "",
     "group": "Entertainment",
     "url": "http://205.235.6.29:8000/play/a0wp/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Malabar Channel Live (720p)",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSPFzHWrn0TmwqUhDbAOQkqLanx7qh-VSfeqLWub6NTQ&s=10",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://cloud.logichost.in:1935/live/malabarnews/index.m3u8",
     "isHttps": false
   },
   {
