@@ -72,6 +72,15 @@
     "isHttps": true
   },
   {
+    "name": "Aastha (576p)",
+    "logo": "https://i.imgur.com/IqgrV92.png",
+    "country": "",
+    "language": "",
+    "group": "Religious",
+    "url": "https://cdn.pishow.tv/ott/live/1454/master.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Aastha Bhajan (720p)",
     "logo": "https://dtil.tmsimg.com/assets/s142514_ld_h15_aa.png?lock=720x540",
     "country": "",
@@ -239,7 +248,7 @@
     "country": "",
     "language": "",
     "group": "Religious",
-    "url": "https://mumbai-edge.smartplaytv.in/AradanaTV/index.m3u8",
+    "url": "https://yuppnimrestreammum.akamaized.net/181224/smil:aradanatv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
     "isHttps": true
   },
   {
@@ -267,15 +276,6 @@
     "language": "",
     "group": "Undefined",
     "url": "https://yuppnimrestreammum.akamaized.net/181224/smil:astrotech.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
-    "isHttps": true
-  },
-  {
-    "name": "ATN Samachar (1080p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ATN_Samachar.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "https://newsliveindia.com:4433/atn/index.m3u8",
     "isHttps": true
   },
   {
@@ -648,6 +648,24 @@
     "isHttps": true
   },
   {
+    "name": "DD Manipur (504p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_IMPHAL/images/LOGO_HD/image.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/8b75afc6576f450e8f554b6c877681d2/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "DD National (576p)",
+    "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20National.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "https://cdn.pishow.tv/ott/live/11/master.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "DD News (1080p)",
     "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20News%20HD.png",
     "country": "",
@@ -864,12 +882,39 @@
     "isHttps": true
   },
   {
+    "name": "Goldmines (576p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOLDMINES/images/LOGO_HD/image.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Goldmines 2 (576p)",
     "logo": "",
     "country": "",
     "language": "",
     "group": "Movies",
     "url": "https://mumt03.tangotv.in/Dsly5z3HGOLDMINES2/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Goldmines Bollywood (576p)",
+    "logo": "https://i.imgur.com/6mNQ9mM.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://mumt03.tangotv.in/Dsly5z3HGOLDMINESBOLLYWOOD/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Goldmines Movies (576p)",
+    "logo": "https://dtil.tmsimg.com/assets/s142881_ld_h15_aa.png?lock=720x540",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://mumt04.tangotv.in/m18aqlK4GOLDMINEMOVIES/index.m3u8",
     "isHttps": true
   },
   {
@@ -972,12 +1017,12 @@
     "isHttps": true
   },
   {
-    "name": "Hosanna TV Hindi (720p)",
+    "name": "Hosanna TV Hindi",
     "logo": "https://i.imgur.com/VYorU1L.png",
     "country": "",
     "language": "",
     "group": "Religious",
-    "url": "https://mumbai-edge.smartplaytv.in/HosannaTV/index.m3u8",
+    "url": "https://ktismaservers.in:3466/live/hosannattvhindhilive.m3u8",
     "isHttps": true
   },
   {
@@ -1071,12 +1116,12 @@
     "isHttps": true
   },
   {
-    "name": "Ishwar Bhakti TV (720p)",
+    "name": "Ishwar Bhakti TV (576p)",
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ISHWAR_TV/images/LOGO_HD/image.png",
     "country": "",
     "language": "",
     "group": "Religious",
-    "url": "https://6n3yow8pl9ok-hls-live.5centscdn.com/ishwartvlive/tv.stream/playlist.m3u8",
+    "url": "https://mumt05.tangotv.in/87NeALx2ISHWARBHAKTI/index.m3u8",
     "isHttps": true
   },
   {
@@ -1086,15 +1131,6 @@
     "language": "",
     "group": "General",
     "url": "https://d1msejlow1t3l4.cloudfront.net/fta/jantv/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Janta TV (1080p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_JANTA_TV/images/LOGO_HD/image.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "https://live.jswk.online/IK_RTPM/live/index.m3u8",
     "isHttps": true
   },
   {
@@ -1157,7 +1193,7 @@
     "country": "",
     "language": "",
     "group": "News",
-    "url": "https://cdn.pishow.tv/ott/live/1471/master.m3u8",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/kashishnews/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -1206,21 +1242,21 @@
     "isHttps": true
   },
   {
-    "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Entertainment\",MTV (India) HD (396p)",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/d/d0/MTV_India_HD_2022_II.svg/revision/latest?cb=20220404071038",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://maamusic.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0\" group-title=\"News\",Northeast Live (720p)",
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NORTH_EAST_LIVE/images/LOGO_HD/image.png",
     "country": "",
     "language": "",
     "group": "News",
     "url": "https://server.thelegitpro.in/northeastlive/northeastlive/index.fmp4.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"Entertainment;Kids\",Unique TV (576p)",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Unique_Tv.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment;Kids",
+    "url": "https://fta.ektv.in/live/688/master.m3u8",
     "isHttps": true
   },
   {
@@ -1260,6 +1296,15 @@
     "isHttps": true
   },
   {
+    "name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"Entertainment\",Q TV (576p)",
+    "logo": "https://www.theq.tv/wp-content/uploads/2023/10/The-Q-new-Logo.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "https://fta.ektv.in/live/25/master.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"General\",DD Haryana (576p)",
     "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD-Haryana-Logo_2000_X_1125_Transpharent.png",
     "country": "",
@@ -1275,15 +1320,6 @@
     "language": "",
     "group": "General",
     "url": "https://fta.ektv.in/live/575/master.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"General\",DD Manipur (576p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_IMPHAL/images/LOGO_HD/image.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://fta.ektv.in/live/671/master.m3u8",
     "isHttps": true
   },
   {
@@ -1428,6 +1464,15 @@
     "language": "",
     "group": "News",
     "url": "https://fta.ektv.in/live/99/99_0.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"News\",Janta TV (576p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_JANTA_TV/images/LOGO_HD/image.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://fta.ektv.in/live/106/106_0.m3u8",
     "isHttps": true
   },
   {
@@ -2025,6 +2070,15 @@
     "isHttps": true
   },
   {
+    "name": "Republic Bharat (576p)",
+    "logo": "https://dtil.tmsimg.com/assets/s143724_ld_h15_aa.png?lock=720x540",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://cdn.pishow.tv/ott/live/1053/master.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Rongeen TV (720p)",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Rongeen_TV.png",
     "country": "",
@@ -2061,12 +2115,12 @@
     "isHttps": true
   },
   {
-    "name": "Sadhna Plus News (720p)",
+    "name": "Sadhna Plus News (576p)",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sadhna_News_Plus.png",
     "country": "",
     "language": "",
     "group": "News",
-    "url": "https://6n3yow8pl9ok-hls-live.5centscdn.com/sadhananewstv/live.stream/playlist.m3u8",
+    "url": "https://mumt03.tangotv.in/Dsly5z3HSADHNAPLUSNEWS/index.m3u8",
     "isHttps": true
   },
   {
@@ -2085,15 +2139,6 @@
     "language": "",
     "group": "News",
     "url": "https://mumt03.tangotv.in/Dsly5z3HSAHANANEWS/index.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Sansad TV 1 (1080p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SANSAD_TV_SYMHYP_1_HD/images/LOGO_HD/LOGO_HD_image.png",
-    "country": "",
-    "language": "",
-    "group": "Legislative",
-    "url": "https://playhls.media.nic.in/hls/live/lstv/lstv.m3u8",
     "isHttps": true
   },
   {
@@ -2151,15 +2196,6 @@
     "isHttps": true
   },
   {
-    "name": "Sanskar Web TV (1080p)",
-    "logo": "https://i.imgur.com/mu2B6hw.png",
-    "country": "",
-    "language": "",
-    "group": "Religious",
-    "url": "https://deatfcv3xdvi3.cloudfront.net/out/v1/7a43dd2f64e34ec28da1b4bd6923251a/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Santvani Channel (720p)",
     "logo": "https://dtil.tmsimg.com/assets/s143763_ld_h15_aa.png?lock=720x540",
     "country": "",
@@ -2184,15 +2220,6 @@
     "language": "",
     "group": "Religious",
     "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/e903e03c2b414ee0b74db68d7779ccad/index.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Satsang Web TV (1080p)",
-    "logo": "https://i.imgur.com/40kNu1w.png",
-    "country": "",
-    "language": "",
-    "group": "Religious",
-    "url": "https://d1ji7e9jbzm5g8.cloudfront.net/out/v1/769f22f64d80442889306b9c4abea63c/index.m3u8",
     "isHttps": true
   },
   {
@@ -2277,15 +2304,6 @@
     "isHttps": true
   },
   {
-    "name": "Sikh Ratnavali (1080p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/9b43911f42d41a830545872837ac58a2.png",
-    "country": "",
-    "language": "",
-    "group": "Religious",
-    "url": "https://livetv.kableone.com/hls/live/2111218/SikhRatnavali/master.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Sindh TV (India) (720p)",
     "logo": "https://papaji.freetvindia.com/media/Sindth_TV.png",
     "country": "",
@@ -2337,15 +2355,6 @@
     "language": "",
     "group": "Sports",
     "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Sony Yay! (1080p)",
-    "logo": "https://dtil.tmsimg.com/assets/s159100_ld_h15_aa.png?lock=720x540",
-    "country": "",
-    "language": "",
-    "group": "Animation;Kids",
-    "url": "https://r2.amml.in/sony-yay/live.m3u8",
     "isHttps": true
   },
   {
@@ -2445,15 +2454,6 @@
     "language": "",
     "group": "Entertainment",
     "url": "https://amg14122-amg14122c1-amgplt0835.playout.now3.amagi.tv/playout/amg14122/amg14122c1/amgplt0835/amgplt0835.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Swastik TV (720p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/swastiktv.png",
-    "country": "",
-    "language": "",
-    "group": "Religious",
-    "url": "https://server.playontv.in/swastiktv/index.m3u8",
     "isHttps": true
   },
   {
@@ -2727,15 +2727,6 @@
     "isHttps": true
   },
   {
-    "name": "VTU (1080p)",
-    "logo": "https://i.imgur.com/zMwZRGJ.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://lbgo.bozztv.com/ssh101/ssh101/afghantheatretv/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "WeatherSpy (India) (720p)",
     "logo": "https://i.imgur.com/KIEKOt1.png",
     "country": "",
@@ -2907,78 +2898,6 @@
     "isHttps": true
   },
   {
-    "name": "Aastha (576p)",
-    "logo": "https://i.imgur.com/IqgrV92.png",
-    "country": "",
-    "language": "",
-    "group": "Religious",
-    "url": "http://163.61.226.31:9981/stream/channelid/565086134?profile=pass",
-    "isHttps": false
-  },
-  {
-    "name": "Colors Cineplex Bollywood (576p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_CINEPLEX_BOLLYWOOD/images/LOGO_HD/image.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://163.61.226.31:9981/stream/channelid/1709941389?profile=pass",
-    "isHttps": false
-  },
-  {
-    "name": "Colors Cineplex Superhits (576p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_CINEPLEX_SUPERHITS/images/LOGO_HD/image.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://163.61.226.31:9981/stream/channelid/2039746374?profile=pass",
-    "isHttps": false
-  },
-  {
-    "name": "Colors Rishtey (576p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_RISHTEY/images/LOGO_HD/LOGO_HD_image.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://163.61.226.31:9981/stream/channelid/297962113?profile=pass",
-    "isHttps": false
-  },
-  {
-    "name": "DD National (576p)",
-    "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20National.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "http://163.61.226.31:9981/stream/channelid/1991369999?profile=pass",
-    "isHttps": false
-  },
-  {
-    "name": "Goldmines (576p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOLDMINES/images/LOGO_HD/image.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://163.61.226.31:9981/stream/channelid/863672695?profile=pass",
-    "isHttps": false
-  },
-  {
-    "name": "Goldmines Bollywood (576p)",
-    "logo": "https://i.imgur.com/6mNQ9mM.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://163.61.226.31:9981/stream/channelid/1436412639?profile=pass",
-    "isHttps": false
-  },
-  {
-    "name": "Goldmines Movies (576p)",
-    "logo": "https://dtil.tmsimg.com/assets/s142881_ld_h15_aa.png?lock=720x540",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://163.61.226.31:9981/stream/channelid/1393052638?profile=pass",
-    "isHttps": false
-  },
-  {
     "name": "GurSikh Sabha TV (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/2EKCtQm.png",
     "country": "",
@@ -3087,48 +3006,12 @@
     "isHttps": false
   },
   {
-    "name": "Q TV (576p)",
-    "logo": "https://www.theq.tv/wp-content/uploads/2023/10/The-Q-new-Logo.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "http://163.61.226.31:9981/stream/channelid/359164420?profile=pass",
-    "isHttps": false
-  },
-  {
-    "name": "Republic Bharat (576p)",
-    "logo": "https://dtil.tmsimg.com/assets/s143724_ld_h15_aa.png?lock=720x540",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "http://163.61.226.31:9981/stream/channelid/1090287783?profile=pass",
-    "isHttps": false
-  },
-  {
     "name": "Sony Entertainment Television HD (1080p)",
     "logo": "https://dtil.tmsimg.com/assets/s159096_ld_h15_aa.png?lock=720x540",
     "country": "",
     "language": "",
     "group": "Entertainment",
     "url": "http://38.96.178.205/SONYHD/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Sony Pal (576p)",
-    "logo": "https://dtil.tmsimg.com/assets/s157973_ld_h15_aa.png?lock=720x540",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "http://163.61.226.31:9981/stream/channelid/1571254341?profile=pass",
-    "isHttps": false
-  },
-  {
-    "name": "Sony Wah (576p)",
-    "logo": "https://dtil.tmsimg.com/assets/s157974_ld_h15_aa.png?lock=720x540",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://163.61.226.31:9981/stream/channelid/1743466790?profile=pass",
     "isHttps": false
   },
   {
@@ -3141,39 +3024,12 @@
     "isHttps": false
   },
   {
-    "name": "Star Utsav (576p)",
-    "logo": "https://i.imgur.com/H1jhHDl.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "http://163.61.226.31:9981/stream/channelid/894286890?profile=pass",
-    "isHttps": false
-  },
-  {
-    "name": "Star Utsav Movies (576p)",
-    "logo": "https://i.imgur.com/k5QHfH2.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://163.61.226.31:9981/stream/channelid/1225596390?profile=pass",
-    "isHttps": false
-  },
-  {
     "name": "TAG TV (1080p) [Not 24/7]",
     "logo": "https://i.imgur.com/4PA2adF.png",
     "country": "",
     "language": "",
     "group": "Undefined",
     "url": "http://cdn11.live247stream.com/tag/tv/playlist.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Unique TV (576p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Unique_Tv.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment;Kids",
-    "url": "http://163.61.226.31:9981/stream/channelid/1687023184?profile=pass",
     "isHttps": false
   },
   {
