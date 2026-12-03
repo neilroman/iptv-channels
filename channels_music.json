@@ -279,6 +279,15 @@
     "isHttps": true
   },
   {
+    "name": "Air Connect TV (576p)",
+    "logo": "https://airconnectradio.com/img/ac-grand-rouge.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "https://tv.airconnectradio.com/live.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "AlbKanale Music TV HD (1080p)",
     "logo": "https://i.imgur.com/JdKxscs.png",
     "country": "",
@@ -852,15 +861,6 @@
     "language": "",
     "group": "Music",
     "url": "https://5929b138b139d.streamlock.net/CompanyTV/smil:CompanyTV.smil/master.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Concert Channel (720p)",
-    "logo": "https://i.imgur.com/u2irADf.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "https://jmp2.uk/plu-6868152657543d1f8be4ece3.m3u8",
     "isHttps": true
   },
   {
@@ -2781,15 +2781,6 @@
     "isHttps": true
   },
   {
-    "name": "Mooz Dance HD (1080i) [Geo-blocked]",
-    "logo": "https://i.imgur.com/aX70RD2.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "https://meta.vcdn.biz/bb45aeed3156b62f01b6ca222920d46b_megogo/live/hls/b/700_2500/u_sid/0/o/183161921/rsid/20877e0c-fb47-4c47-a29d-19fadadbccb7/u_uid/2260062697/u_vod/0/u_device/cms_html5/u_devicekey/_site/lip/81.196.174.41*asn/u_srvc/109126/u_did/web_c02d0d195494991ada83b5ae2a2f87d6041c11b1b8f79fc86ae5b7b557894fa0/type.live/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Mosaique FM (1080p)",
     "logo": "https://i.imgur.com/GDUykah.png",
     "country": "",
@@ -3510,24 +3501,6 @@
     "isHttps": true
   },
   {
-    "name": "Pluto TV Karaoke por Stingray (720p)",
-    "logo": "https://images.pluto.tv/channels/5f85cf621d6d2200079f1de0/colorLogoPNG.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "https://jmp2.uk/plu-604b99d633a72b00078e05ad.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Pluto TV Karaoke por Stingray LatAm (720p)",
-    "logo": "https://images.pluto.tv/channels/5f85cf621d6d2200079f1de0/colorLogoPNG.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "https://jmp2.uk/plu-5f85cf621d6d2200079f1de0.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Pluto TV Shows por Stingray (720p)",
     "logo": "https://images.pluto.tv/channels/604b91e0692f770007d9f33f/colorLogoPNG.png",
     "country": "",
@@ -4014,21 +3987,21 @@
     "isHttps": true
   },
   {
-    "name": "Radio Romania Iasi (576i) [Not 24/7]",
+    "name": "Radio Romania Iasi (576p)",
     "logo": "https://www.radioiasi.ro/wp-content/themes/radioiasi/images/custom/logo-iasi.svg",
     "country": "",
     "language": "",
     "group": "General;Music",
-    "url": "https://stream3.srr.ro/live/radio-iasi/chunklist_w1565024915.m3u8",
+    "url": "https://stream3.srr.ro/live/radio-iasi/playlist.m3u8",
     "isHttps": true
   },
   {
-    "name": "Radio Romania Oltenia-Craiova (576p) [Not 24/7]",
+    "name": "Radio Romania Oltenia-Craiova (576p)",
     "logo": "https://www.rador.ro/wp-content/uploads/2017/06/logo-radio-oltenia-craiova.png",
     "country": "",
     "language": "",
     "group": "General;Music",
-    "url": "https://stream3.srr.ro/live/Radio-Oltenia/chunklist_w1200239883.m3u8",
+    "url": "https://stream3.srr.ro/live/Radio-Oltenia/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -4046,7 +4019,7 @@
     "country": "",
     "language": "",
     "group": "General;Music",
-    "url": "https://stream3.srr.ro/live/radio-muresr/chunklist_w1731505049.m3u8",
+    "url": "https://stream3.srr.ro/live/radio-muresr/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -5319,12 +5292,12 @@
     "isHttps": true
   },
   {
-    "name": "TRT Muzik (1080p)",
+    "name": "TRT Muzik (720p)",
     "logo": "https://i.imgur.com/JgUzRH8.png",
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://stream8.cinerama.uz/1208/tracks-v1a1/mono.m3u8",
+    "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
     "isHttps": true
   },
   {
@@ -5580,6 +5553,15 @@
     "isHttps": true
   },
   {
+    "name": "Vantage Xmas",
+    "logo": "https://vantagetv.eu/vantage_christmas.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "https://hls.lulzy.eu/vxmas_1080/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Venus Media (1080p)",
     "logo": "https://i.imgur.com/XwmUbfp.png",
     "country": "",
@@ -5603,7 +5585,7 @@
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://amg00056-vevotv-vevo70saunz-samsungau-xzszd.amagi.tv/playlist/amg00056-vevotv-vevo70saunz-samsungau/playlist.m3u8",
+    "url": "https://d341pfs1smb2ef.cloudfront.net/Vevo_70s.m3u8",
     "isHttps": true
   },
   {
@@ -5612,7 +5594,7 @@
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://amg00056-vevotv-vevo80saunz-samsungau-rp5e3.amagi.tv/playlist/amg00056-vevotv-vevo80saunz-samsungau/playlist.m3u8",
+    "url": "https://d3svsvgc81yfe1.cloudfront.net/Vevo_80s.m3u8",
     "isHttps": true
   },
   {
@@ -5621,7 +5603,7 @@
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://amg00056-vevotv-vevo90saunz-samsungau-n6a0d.amagi.tv/playlist/amg00056-vevotv-vevo90saunz-samsungau/playlist.m3u8",
+    "url": "https://d29u7uq3k6xqk0.cloudfront.net/Vevo_90s.m3u8",
     "isHttps": true
   },
   {
@@ -5630,16 +5612,16 @@
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://d1s6jz7jeei17.cloudfront.net/playlist/amg00056-vevotv-vevo2kau-samsungau/playlist.m3u8",
+    "url": "https://d3150hggbcolbo.cloudfront.net/Vevo_2K.m3u8",
     "isHttps": true
   },
   {
-    "name": "Vevo Country (1080p)",
+    "name": "Vevo Country",
     "logo": "https://images.pluto.tv/channels/5da0d75e84830900098a1ea0/featuredImage.jpg",
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://amg00056-vevotv-vevocountryau-samsungau-ktmqm.amagi.tv/playlist/amg00056-vevotv-vevocountryau-samsungau/playlist.m3u8",
+    "url": "https://jmp2.uk/plu-5da0d75e84830900098a1ea0.m3u8",
     "isHttps": true
   },
   {
@@ -5666,7 +5648,7 @@
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://d128y56w6v2kax.cloudfront.net/playlist/amg00056-vevotv-vevopopau-samsungau/playlist.m3u8",
+    "url": "https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -5684,7 +5666,7 @@
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://d2lyea6if8kkz9.cloudfront.net/playlist/amg00056-vevotv-vevoretrorockau-samsungau/playlist.m3u8",
+    "url": "https://d2hdqrshyzxswl.cloudfront.net/Vevo_Retro_Rock.m3u8",
     "isHttps": true
   },
   {
@@ -6192,6 +6174,15 @@
     "isHttps": false
   },
   {
+    "name": "Concert Channel (720p)",
+    "logo": "https://i.imgur.com/u2irADf.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "http://45.167.1.138:8000/play/a04i",
+    "isHttps": false
+  },
+  {
     "name": "Corazon TV (720p)",
     "logo": "https://i.imgur.com/HVdbXku.png",
     "country": "",
@@ -6288,15 +6279,6 @@
     "language": "",
     "group": "Music",
     "url": "http://31.148.48.15/Europa_Plus_HD/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Europa Plus TV Belarus (576p)",
-    "logo": "https://i.imgur.com/GLc4qrc.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "http://46.53.200.153:7777/play/EuropaPlus/index.m3u8",
     "isHttps": false
   },
   {
@@ -6525,15 +6507,6 @@
     "isHttps": false
   },
   {
-    "name": "Live Music Channel HD (1080p)",
-    "logo": "https://i.imgur.com/9qJkxV9.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "http://46.53.200.153:7777/play/Live_music_channel/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "M1 (Ukraine) (1080p)",
     "logo": "https://i.imgur.com/wbRdUw8.png",
     "country": "",
@@ -6660,6 +6633,33 @@
     "isHttps": false
   },
   {
+    "name": "Mooz Dance HD",
+    "logo": "https://i.imgur.com/aX70RD2.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "http://91.235.165.117:8001/play/a07s/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Mooz Hits",
+    "logo": "https://i.imgur.com/GwATd3Y.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "http://91.235.165.117:8001/play/a06g/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Mooz Ro!",
+    "logo": "https://i.imgur.com/Ft24x5T.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "http://91.235.165.117:8001/play/a06f/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "MTV Live (1080p)",
     "logo": "https://i.imgur.com/3UByLqb.png",
     "country": "",
@@ -6774,15 +6774,6 @@
     "language": "",
     "group": "Culture;Music",
     "url": "http://live.stream.cdn.pamirtv.com/ptv/d0dbe915091d400bd8ee7f27f0791303.sdp/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Picosa TV (720p)",
-    "logo": "https://i.imgur.com/AGFeu7r.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "http://45.167.2.101:8000/play/a0sd/index.m3u8",
     "isHttps": false
   },
   {
@@ -6908,7 +6899,7 @@
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "http://46.53.200.153:7777/play/Shanson_TV/index.m3u8",
+    "url": "http://catchup.videoline.ru/shanson/index.m3u8",
     "isHttps": false
   },
   {

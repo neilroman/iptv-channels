@@ -500,7 +500,7 @@
     "country": "",
     "language": "",
     "group": "Travel",
-    "url": "http://46.53.200.153:7777/play/a00u/index.m3u8",
+    "url": "http://s7.merlive.am/rtgtv/index.m3u8",
     "isHttps": false
   },
   {
@@ -609,6 +609,15 @@
     "language": "",
     "group": "Travel",
     "url": "http://200.189.113.201/hls/tve.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "U Travel",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/U_Travel.svg/1920px-U_Travel.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Travel",
+    "url": "http://194.213.121.1:4321/udp/228.0.0.42:1234",
     "isHttps": false
   },
   {

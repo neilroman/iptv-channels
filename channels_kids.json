@@ -189,15 +189,6 @@
     "isHttps": true
   },
   {
-    "name": "BabyFirst Brazil",
-    "logo": "https://i.imgur.com/WxLHBwu.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "https://jmp2.uk/plu-5f4fb4cf605ddf000748e16f.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "BabyTV Turkiye [Geo-blocked]",
     "logo": "https://i.imgur.com/4BDJ5FT.png",
     "country": "",
@@ -231,15 +222,6 @@
     "language": "",
     "group": "Kids",
     "url": "https://live-3.otcnet.ru/Balapan/index.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "BBC Kids (720p)",
-    "logo": "https://i.imgur.com/vKUD64a.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "https://dmr1h4skdal9h.cloudfront.net/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -585,15 +567,6 @@
     "isHttps": true
   },
   {
-    "name": "Disney Channel (Germany) (576p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "https://s6.hopslan.com/disneyX/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Disney Channel (Romania) (576i)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
     "country": "",
@@ -621,21 +594,21 @@
     "isHttps": true
   },
   {
+    "name": "Disney TV (576p)",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/b/bd/Disney_TV.svg/revision/latest?cb=20260702151217",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "https://s6.hopslan.com/disneyX/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Dora TV",
     "logo": "https://i.imgur.com/zJuSbmU.png",
     "country": "",
     "language": "",
     "group": "Kids",
     "url": "https://jmp2.uk/plu-62e951258a26d40007b3034c.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Doraemon (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/0/01/Doraemon_Merch_EN_Logo.svg",
-    "country": "",
-    "language": "",
-    "group": "Animation;Kids",
-    "url": "https://live20.bozztv.com/giatvplayout7/giatv-209902/tracks-v1a1/mono.ts.m3u8",
     "isHttps": true
   },
   {
@@ -995,7 +968,7 @@
     "country": "",
     "language": "",
     "group": "Kids",
-    "url": "https://d24p9tv2w5yorn.cloudfront.net/vod.m3u8",
+    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13171",
     "isHttps": true
   },
   {
@@ -1149,15 +1122,6 @@
     "language": "",
     "group": "Animation;Kids",
     "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/disney-channel-key/chunks.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Entertainment;Kids\",Veronica / Disney Jr. (360p)",
-    "logo": "https://i.imgur.com/5L5TcYz.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment;Kids",
-    "url": "https://lb.iptvnetwork.net/ls28/10011/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -2484,24 +2448,6 @@
     "isHttps": true
   },
   {
-    "name": "Transformers TV (720p)",
-    "logo": "https://images.pluto.tv/channels/63da36dea995710008727d4d/colorLogoPNG.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "https://jmp2.uk/plu-60fb053712f22a0007ff14d2.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Transformers TV CA",
-    "logo": "https://images.pluto.tv/channels/63da36dea995710008727d4d/colorLogoPNG.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "https://jmp2.uk/plu-63da36dea995710008727d4d.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "TRT Cocuk (1440p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png",
     "country": "",
@@ -2673,15 +2619,6 @@
     "isHttps": true
   },
   {
-    "name": "YAAAS! (720p) [Geo-blocked]",
-    "logo": "https://www.freeview.co.uk/sites/default/files/styles/255_wide/public/2019-12/yaas-logo250x144.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "https://d3knqoaufvjug3.cloudfront.net/yas.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "ZB Cartoon (1080p)",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/zbcatun.png",
     "country": "",
@@ -2781,12 +2718,12 @@
     "isHttps": false
   },
   {
-    "name": "Boing (Spain) (1080p)",
+    "name": "Boing (Spain)",
     "logo": "https://i.imgur.com/nUYuCAP.png",
     "country": "",
     "language": "",
     "group": "Kids",
-    "url": "http://90.170.214.40:9700/stream/avatel/boing/master.m3u8",
+    "url": "http://digisat.ddns.net:4022/udp/239.0.5.177:8208",
     "isHttps": false
   },
   {
@@ -3087,15 +3024,6 @@
     "isHttps": false
   },
   {
-    "name": "Cine+ Kids (576p)",
-    "logo": "https://i.imgur.com/lmfc2u4.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://dtv.vol.net.ua/Cine_plus_Kids_HD/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Clan Internacional (1080p)",
     "logo": "https://i.ibb.co/vv3FC2Nv/clan.png",
     "country": "",
@@ -3195,15 +3123,6 @@
     "isHttps": false
   },
   {
-    "name": "Disney Channel (Germany) HD",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://109.85.181.77:9981/stream/channelid/652495718?profile=pass",
-    "isHttps": false
-  },
-  {
     "name": "Disney Channel (Japan)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
     "country": "",
@@ -3237,6 +3156,15 @@
     "language": "",
     "group": "Kids",
     "url": "http://4.30.180.36:8420/disneychannel/index.m3u8?token=test",
+    "isHttps": false
+  },
+  {
+    "name": "Disney Channel EMEA (576p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://5.57.74.130/Disney/index.m3u8",
     "isHttps": false
   },
   {
@@ -3348,21 +3276,12 @@
     "isHttps": false
   },
   {
-    "name": "Disney XD (Poland) (576p)",
+    "name": "Disney XD (576p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg",
     "country": "",
     "language": "",
     "group": "Kids",
     "url": "http://185.227.34.179:8080/disney-xd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Disney XD (United States) (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://89.187.179.148:826/1368/gXwiagaXda/1672",
     "isHttps": false
   },
   {
@@ -3849,24 +3768,6 @@
     "language": "",
     "group": "Kids",
     "url": "http://s7.merlive.am/Nickelodeon/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Nickelodeon (Spain)",
-    "logo": "https://i.imgur.com/E84jnP8.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://90.170.214.40:9700/stream/avatel/nickelodeon/master.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Nickelodeon (Spain) HD (1080p)",
-    "logo": "https://i.imgur.com/E84jnP8.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://90.170.214.40:9700/stream/avatel/nickelodeonhd/master.m3u8",
     "isHttps": false
   },
   {

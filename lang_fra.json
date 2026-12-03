@@ -243,6 +243,15 @@
     "isHttps": true
   },
   {
+    "name": "Air Connect TV (576p)",
+    "logo": "https://airconnectradio.com/img/ac-grand-rouge.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "https://tv.airconnectradio.com/live.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "AL24 News",
     "logo": "https://i.imgur.com/vyVEXYL.png",
     "country": "",
@@ -333,12 +342,12 @@
     "isHttps": true
   },
   {
-    "name": "BAM-TV",
+    "name": "BAM-TV (1080p)",
     "logo": "https://i.imgur.com/9UmR6cs.png",
     "country": "",
     "language": "",
     "group": "Culture",
-    "url": "https://belafrikamediatv.vedge.infomaniak.com/livecast/ik:belafrikamediatv/manifest.m3u8",
+    "url": "https://bamlive.tv/hls/bamtv.m3u8",
     "isHttps": true
   },
   {
@@ -612,6 +621,15 @@
     "isHttps": true
   },
   {
+    "name": "Cavi TV (1080p)",
+    "logo": "https://i.imgur.com/kwXzUwd.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://broadlio.com/hls/tv/cavi-tv.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "CGTN French (1080p)",
     "logo": "https://i.imgur.com/BwhledK.png",
     "country": "",
@@ -654,6 +672,15 @@
     "language": "",
     "group": "Outdoor",
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Chine Merveille (1080p)",
+    "logo": "https://i.imgur.com/FlbLRC4.png",
+    "country": "",
+    "language": "",
+    "group": "Culture;Documentary",
+    "url": "https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8",
     "isHttps": true
   },
   {
@@ -1224,15 +1251,6 @@
     "isHttps": true
   },
   {
-    "name": "Filinfo TV (1080p)",
-    "logo": "https://i.imgur.com/KG93Tvn.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "https://d2iqjnqfr8pv3b.cloudfront.net/out/v1/d09d2fc718404cd8bccd3eba2444dd70/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "For You TV",
     "logo": "https://i.imgur.com/1oMboXL.png",
     "country": "",
@@ -1350,6 +1368,15 @@
     "isHttps": true
   },
   {
+    "name": "GMD TV (1080p)",
+    "logo": "https://i.imgur.com/RpBi6GM.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://srv1964792.hstgr.cloud/tv/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "GMS TV (1080p)",
     "logo": "https://i.imgur.com/Ue02CIH.png",
     "country": "",
@@ -1383,6 +1410,15 @@
     "language": "",
     "group": "Lifestyle",
     "url": "https://video1.getstreamhosting.com:1936/8056/8056/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Guinee TV1 (1080p)",
+    "logo": "https://i.imgur.com/X1AUjHr.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "https://playtv4k.live/live/gtv1/index.m3u8",
     "isHttps": true
   },
   {
@@ -1446,6 +1482,15 @@
     "language": "",
     "group": "News",
     "url": "https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "IBM Soul TV (1080p)",
+    "logo": "https://i.imgur.com/k8QBM5W.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://playtv4k.live/live/ibmsoultv/index.m3u8",
     "isHttps": true
   },
   {
@@ -1566,12 +1611,12 @@
     "isHttps": true
   },
   {
-    "name": "ICONE TV",
+    "name": "ICONE TV (1080p)",
     "logo": "https://i.imgur.com/Aws11wj.jpeg",
     "country": "",
     "language": "",
     "group": "News",
-    "url": "https://lecteur.iconetv.bj/hls/stream.m3u8",
+    "url": "https://lecteur.iconetv.bj/hls/live/streamafrika.m3u8",
     "isHttps": true
   },
   {
@@ -3474,12 +3519,12 @@
     "isHttps": true
   },
   {
-    "name": "TNTV (1080p)",
+    "name": "TNTV (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/e5eVHam.png",
     "country": "",
     "language": "",
     "group": "General",
-    "url": "https://tntv-samsung-fr.amagi.tv/playlist.m3u8",
+    "url": "https://bcovlive-a.akamaihd.net/34b9e8a6345d4ee8acb351730d1dbe89/us-west-2/5816339219001/playlist.m3u8",
     "isHttps": true
   },
   {

@@ -342,15 +342,6 @@
     "isHttps": true
   },
   {
-    "name": "5USA (360p)",
-    "logo": "https://i.imgur.com/Pi7so2l.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://lb.iptvnetwork.net/ls28/10115/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "6PR (1080p)",
     "logo": "https://i.imgur.com/Q9iCxg1.png",
     "country": "",
@@ -648,12 +639,12 @@
     "isHttps": true
   },
   {
-    "name": "ABC News Live 2 (720p)",
+    "name": "ABC News Live 2 (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
     "country": "",
     "language": "",
     "group": "News",
-    "url": "https://abcnews-streams.akamaized.net/hls/live/2023561/abcnewshudson2/master.m3u8",
+    "url": "https://abcnews-livestreams.akamaized.net/out/v1/d2152c41f0834ad585e5157619b5887b/abcn-live-02-cmaf-manifest/abcn-live-02-index.m3u8",
     "isHttps": true
   },
   {
@@ -2151,15 +2142,6 @@
     "isHttps": true
   },
   {
-    "name": "AXN (Spain) (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4238619703",
-    "isHttps": true
-  },
-  {
     "name": "AXN Black (United States) Romania (576i)",
     "logo": "https://i.imgur.com/Peo1QiZ.png",
     "country": "",
@@ -2313,12 +2295,12 @@
     "isHttps": true
   },
   {
-    "name": "Baywatch (1080p)",
+    "name": "Baywatch",
     "logo": "https://i.imgur.com/c2esKHg.png",
     "country": "",
     "language": "",
     "group": "Series",
-    "url": "https://amg00145-fremantlemedian-baywatch-samsungau-gtsd6.amagi.tv/playlist/amg00145-fremantlemedian-baywatch-samsungau/playlist.m3u8",
+    "url": "https://jmp2.uk/plu-62bdae69a47b6c00076af298.m3u8",
     "isHttps": true
   },
   {
@@ -2382,15 +2364,6 @@
     "language": "",
     "group": "Lifestyle",
     "url": "https://d11r33s5i066xh.cloudfront.net/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "BBC Kids (720p)",
-    "logo": "https://i.imgur.com/vKUD64a.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "https://dmr1h4skdal9h.cloudfront.net/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -3642,15 +3615,6 @@
     "language": "",
     "group": "Kids",
     "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/04072b68-dc6a-4d5e-98af-f356ba8d5063/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Breinholts",
-    "logo": "https://images.pluto.tv/channels/660d6c0094db140008fe2f74/colorLogoPNG.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://jmp2.uk/plu-660d6c0094db140008fe2f74.m3u8",
     "isHttps": true
   },
   {
@@ -4941,15 +4905,6 @@
     "isHttps": true
   },
   {
-    "name": "Channel 5 (United Kingdom) (360p)",
-    "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1800.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://lb.iptvnetwork.net/ls28/10105/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Channel 9 (Australia) (720p) [Geo-blocked]",
     "logo": "https://www.nineforbrands.com.au/wp-content/uploads/2025/06/9_BLUE.png",
     "country": "",
@@ -5913,15 +5868,6 @@
     "isHttps": true
   },
   {
-    "name": "Concert Channel (720p)",
-    "logo": "https://i.imgur.com/u2irADf.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "https://jmp2.uk/plu-6868152657543d1f8be4ece3.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Concord TV (720p)",
     "logo": "https://i.imgur.com/1vh2a3H.png",
     "country": "",
@@ -5958,12 +5904,12 @@
     "isHttps": true
   },
   {
-    "name": "Cops (720p)",
+    "name": "Cops",
     "logo": "https://i.imgur.com/J3XO6V2.png",
     "country": "",
     "language": "",
     "group": "Series",
-    "url": "https://langleyproductions-cops-2-eu.rakuten.wurl.tv/playlist.m3u8",
+    "url": "https://jmp2.uk/plu-6400bc50953da40008b94668.m3u8",
     "isHttps": true
   },
   {
@@ -6018,33 +5964,6 @@
     "language": "",
     "group": "Legislative",
     "url": "https://d7z3qjdsxbwoq.cloudfront.net/groupa/live/f9809cea-1e07-47cd-a94d-2ddd3e1351db/live.isml/.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Crazy Ex-Girlfriend",
-    "logo": "https://images.pluto.tv/channels/693ae5660eedebc8d5db6579/colorLogoPNG_1770039249880.png",
-    "country": "",
-    "language": "",
-    "group": "Comedy",
-    "url": "https://jmp2.uk/plu-693ae5b792fad2e93412a2c7.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Crazy Ex-Girlfriend DK",
-    "logo": "https://images.pluto.tv/channels/693ae5660eedebc8d5db6579/colorLogoPNG_1770039249880.png",
-    "country": "",
-    "language": "",
-    "group": "Comedy",
-    "url": "https://jmp2.uk/plu-693ae5660eedebc8d5db6579.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Crazy Ex-Girlfriend NO",
-    "logo": "https://images.pluto.tv/channels/693ae5660eedebc8d5db6579/colorLogoPNG_1770039249880.png",
-    "country": "",
-    "language": "",
-    "group": "Comedy",
-    "url": "https://jmp2.uk/plu-693ae58fc2d0f38be38df821.m3u8",
     "isHttps": true
   },
   {
@@ -6606,15 +6525,6 @@
     "isHttps": true
   },
   {
-    "name": "De unge modre",
-    "logo": "https://images.pluto.tv/channels/69172a4fcf4a1101befdd894/colorLogoPNG_1770030924752.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://jmp2.uk/plu-69172a4fcf4a1101befdd894.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Deadly Women (1080p)",
     "logo": "https://i.imgur.com/dDVZ5Vd.png",
     "country": "",
@@ -6642,12 +6552,12 @@
     "isHttps": true
   },
   {
-    "name": "Degrassi (720p)",
+    "name": "Degrassi",
     "logo": "https://i.imgur.com/vhSzfDC.png",
     "country": "",
     "language": "",
     "group": "Series",
-    "url": "https://d3537vnymvfque.cloudfront.net/playlist.m3u8",
+    "url": "https://jmp2.uk/plu-62bdaf3470f09a000714a2f6.m3u8",
     "isHttps": true
   },
   {
@@ -6729,15 +6639,6 @@
     "language": "",
     "group": "Series",
     "url": "https://amg00353-amg00353c40-xumo-us-4839.playouts.now.amagi.tv/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Det sene show med Christian Fuhlendorff",
-    "logo": "https://images.pluto.tv/channels/660d6bc10cd4630008f4a25a/colorLogoPNG.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://jmp2.uk/plu-660d6bc10cd4630008f4a25a.m3u8",
     "isHttps": true
   },
   {
@@ -7065,15 +6966,6 @@
     "isHttps": true
   },
   {
-    "name": "Documentary+ International (1080p)",
-    "logo": "https://i.imgur.com/x57klfS.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "https://1d153317c8db4250b3789601274e2402.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-887-DOCUMENTARYINTERNATIONAL-DOCUMENTARYPLUS/mt/documentaryplus/887/hls/master/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Docurama (1080p)",
     "logo": "https://i.imgur.com/2248nxX.png",
     "country": "",
@@ -7128,21 +7020,21 @@
     "isHttps": true
   },
   {
-    "name": "Doraemon (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/0/01/Doraemon_Merch_EN_Logo.svg",
-    "country": "",
-    "language": "",
-    "group": "Animation;Kids",
-    "url": "https://live20.bozztv.com/giatvplayout7/giatv-209902/tracks-v1a1/mono.ts.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Dove Channel (1080p)",
     "logo": "",
     "country": "",
     "language": "",
     "group": "Family",
     "url": "https://linear-896.frequency.stream/dist/cineverse/896/hls/master/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Doxa TV (1080p)",
+    "logo": "https://i.imgur.com/Lo3PJPA.png",
+    "country": "",
+    "language": "",
+    "group": "Religious",
+    "url": "https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream_hd720.m3u8",
     "isHttps": true
   },
   {
@@ -7182,6 +7074,15 @@
     "isHttps": true
   },
   {
+    "name": "DreamWorks Channel Asia (1080p)",
+    "logo": "https://i.imgur.com/mZnH8ep.png",
+    "country": "",
+    "language": "",
+    "group": "Animation",
+    "url": "https://cdn12.178.indevs.in/163189/dreamworks",
+    "isHttps": true
+  },
+  {
     "name": "DroneTV (1080p)",
     "logo": "https://i.ibb.co/S71C9RJC/dronetv.webp",
     "country": "",
@@ -7214,7 +7115,7 @@
     "country": "",
     "language": "",
     "group": "Series",
-    "url": "https://amg00276-amg00276c2-rakuten-uk-3449.playouts.now.amagi.tv/playlist.m3u8",
+    "url": "https://amg00276-amg00276c2-samsung-gb-3485.playouts.now.amagi.tv/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -7305,15 +7206,6 @@
     "language": "",
     "group": "Entertainment",
     "url": "https://xumo-xumoent-vc-117-a3ga4.fast.nbcuni.com/live/master.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "E4 (360p)",
-    "logo": "https://i.imgur.com/22MfjF4.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://lb.iptvnetwork.net/ls28/10113/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -8168,7 +8060,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "https://stream1.antenaplay.ro/promo/formula-1-qatar-27-2911/chunklist.m3u8",
+    "url": "https://stream1.antenaplay.ro/promo/formula-1-abu-dhabi-04-0612/chunklist.m3u8",
     "isHttps": true
   },
   {
@@ -9801,15 +9693,6 @@
     "isHttps": true
   },
   {
-    "name": "Homicide Hunter",
-    "logo": "https://i.imgur.com/ZSnATs0.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "https://jmp2.uk/plu-619e21b213ef6b0007d8c17a.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Hong Kong International Business Channel (1080p) [Geo-blocked]",
     "logo": "https://i.imgur.com/jaIdkbz.png",
     "country": "",
@@ -10400,7 +10283,7 @@
     "country": "",
     "language": "",
     "group": "Series",
-    "url": "https://jmp2.uk/plu-6582f8dadfed030008e5a93d.m3u8",
+    "url": "https://jmp2.uk/plu-682b385876963fba9abf0f26.m3u8",
     "isHttps": true
   },
   {
@@ -10868,16 +10751,16 @@
     "country": "",
     "language": "",
     "group": "Kids",
-    "url": "https://d24p9tv2w5yorn.cloudfront.net/vod.m3u8",
+    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13171",
     "isHttps": true
   },
   {
-    "name": "Kevin Hart's LOL! Network (720p)",
+    "name": "Kevin Hart's LOL! Network (1080p) [Geo-blocked]",
     "logo": "https://i.imgur.com/Tiy3Ur2.png",
     "country": "",
     "language": "",
     "group": "Comedy",
-    "url": "https://d1kt53vrikzr5o.cloudfront.net/v1/lol_lolnetwork_5/samsungheadend_us/latest/main/hls/playlist.m3u8",
+    "url": "https://amg00375-amg00375c14-vizio-us-9816.playouts.now.amagi.tv/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -13104,15 +12987,6 @@
     "isHttps": true
   },
   {
-    "name": "More TV Sci-fi",
-    "logo": "https://images.pluto.tv/channels/645e00d5d3fdde000829463a/colorLogoPNG.png",
-    "country": "",
-    "language": "",
-    "group": "Movies;Series",
-    "url": "https://jmp2.uk/plu-645e00d5d3fdde000829463a.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "More TV Sitcoms",
     "logo": "https://i.imgur.com/4mbhOEo.png",
     "country": "",
@@ -14540,7 +14414,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "https://stream1.antenaplay.ro/promo/nhl-2911/chunklist.m3u8",
+    "url": "https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8",
     "isHttps": true
   },
   {
@@ -15021,6 +14895,15 @@
     "isHttps": true
   },
   {
+    "name": "Ogun State TV (576p)",
+    "logo": "https://i.imgur.com/5Rmj1Pc.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://hls-live-media-gc.cdn01.net/mpegts/232076_1278310/gNLf8P8wQsQG5Xo6J_cBuA/1796195571/media_mpegts_0.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Oireachtas TV Committee Room 1 (720p)",
     "logo": "https://i.imgur.com/JLYqKC0.jpg",
     "country": "",
@@ -15243,15 +15126,6 @@
     "language": "",
     "group": "Outdoor",
     "url": "https://d1e354daam8g5r.cloudfront.net/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Outdoor Channel (1080p)",
-    "logo": "https://i.imgur.com/Kh4MWaY.png",
-    "country": "",
-    "language": "",
-    "group": "Outdoor",
-    "url": "https://amg00718-outdoorchannela-outdoortv-samsungau-uc7mp.amagi.tv/playlist/amg00718-outdoorchannela-outdoortv-samsungau/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -17532,96 +17406,6 @@
     "isHttps": true
   },
   {
-    "name": "Rakuten TV Action Movies Finland (1080p)",
-    "logo": "https://i.imgur.com/Meew6eX.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "https://bca5a421a70c46ad911efd0a4767c4bf.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6075/master.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Rakuten TV Action Movies UK (1080p)",
-    "logo": "https://i.imgur.com/Meew6eX.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "https://54045f0c40fd442c8b06df076aaf1e85.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6065/master.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Rakuten TV Comedy Movies Finland (1080p)",
-    "logo": "https://i.imgur.com/Meew6eX.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "https://a300af98e00746e2acf2346f43e47bd1.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6191/master.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Rakuten TV Comedy Movies UK (1080p)",
-    "logo": "https://i.imgur.com/Meew6eX.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "https://9be783d652cd4b099cf63e1dc134c4a3.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6181/master.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Rakuten TV Drama Movies Finland (1080p)",
-    "logo": "https://i.imgur.com/Meew6eX.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "https://d7e8ee3c924d4305a0c1840fe94c5d36.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6102/master.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Rakuten TV Drama Movies UK (1080p)",
-    "logo": "https://i.imgur.com/Meew6eX.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "https://fee09fd665814f51b939b6d106cf5f66.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6093/master.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Rakuten TV Family Movies Finland (1080p)",
-    "logo": "https://i.imgur.com/Meew6eX.png",
-    "country": "",
-    "language": "",
-    "group": "Family;Movies",
-    "url": "https://758ee983d61e400381dea6fa8154f4e0.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6227/master.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Rakuten TV Family Movies UK (1080p)",
-    "logo": "https://i.imgur.com/Meew6eX.png",
-    "country": "",
-    "language": "",
-    "group": "Family;Movies",
-    "url": "https://e3207568b726401995c25670faaf32e4.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6203/master.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Rakuten TV Top Movies Finland (1080p)",
-    "logo": "https://i.imgur.com/Meew6eX.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "https://1d1b0d4cb6ae4c31985d13221795695b.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6057/master.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Rakuten TV Top Movies UK (1080p)",
-    "logo": "https://i.imgur.com/Meew6eX.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "https://0145451975a64b35866170fd2e8fa486.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5987/master.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Rakuten Viki Poland (720p)",
     "logo": "https://i.imgur.com/pbyd1g2.png",
     "country": "",
@@ -18060,24 +17844,6 @@
     "language": "",
     "group": "Entertainment",
     "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02104-imagicommcommun-kokibreaking-ono/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Roar WKEF (1080p)",
-    "logo": "https://iili.io/FxYNwOB.md.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://linear-690.frequency.stream/dist/stirr/690/hls/master/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Roar WSBT-TV (1080p)",
-    "logo": "https://iili.io/FxYNwOB.md.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://linear-693.frequency.stream/dist/stirr/693/hls/master/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -18612,16 +18378,7 @@
     "isHttps": true
   },
   {
-    "name": "Scorpion (Germany)",
-    "logo": "https://images.pluto.tv/channels/63d000ef4e83e700086e0d6c/colorLogoPNG.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "https://jmp2.uk/plu-63d000ef4e83e700086e0d6c.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Scorpion (Sweden)",
+    "name": "Scorpion",
     "logo": "https://images.pluto.tv/channels/63a1caefc8d285000799e8af/colorLogoPNG.png",
     "country": "",
     "language": "",
@@ -18630,7 +18387,7 @@
     "isHttps": true
   },
   {
-    "name": "Scorpion (Sweden) DK",
+    "name": "Scorpion DK",
     "logo": "https://images.pluto.tv/channels/63a1caefc8d285000799e8af/colorLogoPNG.png",
     "country": "",
     "language": "",
@@ -18639,7 +18396,7 @@
     "isHttps": true
   },
   {
-    "name": "Scorpion (Sweden) NO",
+    "name": "Scorpion NO",
     "logo": "https://images.pluto.tv/channels/63a1caefc8d285000799e8af/colorLogoPNG.png",
     "country": "",
     "language": "",
@@ -18855,12 +18612,12 @@
     "isHttps": true
   },
   {
-    "name": "Silverbird News 24 (576p)",
+    "name": "Silverbird News 24 (1080p)",
     "logo": "https://i.imgur.com/9jcV9oG.png",
     "country": "",
     "language": "",
     "group": "News",
-    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_029/Stream/playlist.m3u8",
+    "url": "https://tc1-atunwadigital.streamguys1.com/silverbird/silverbirdtv/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -19935,15 +19692,6 @@
     "isHttps": true
   },
   {
-    "name": "Summer of Movies",
-    "logo": "https://images.pluto.tv/channels/6654adb1f99922000854388c/colorLogoPNG.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "https://jmp2.uk/plu-6654adb1f99922000854388c.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "SUMtv English (1080p)",
     "logo": "https://i.imgur.com/hp1rJjX.png",
     "country": "",
@@ -20535,15 +20283,6 @@
     "language": "",
     "group": "Sports",
     "url": "https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Terra Mater WILD English (1080p)",
-    "logo": "https://i.imgur.com/EbMK3Ph.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "https://amg01775-amg01775c1-amgplt0343.playout.now3.amagi.tv/playlist/amg01775-amg01775c1-amgplt0343/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -21231,15 +20970,6 @@
     "isHttps": true
   },
   {
-    "name": "The Yellow Couch with Jeremy Lynch",
-    "logo": "https://images.pluto.tv/channels/68e8ffee9d1d49e672fe790f/colorLogoPNG_1761768607111.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://jmp2.uk/plu-68e8ffee9d1d49e672fe790f.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "The Young Turks (720p)",
     "logo": "https://i.imgur.com/XDNXJCl.png",
     "country": "",
@@ -21642,24 +21372,6 @@
     "language": "",
     "group": "News",
     "url": "https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv/playlist/amg01821-lovetvchannels-lovemagazineuk-samsungse/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Transformers TV (720p)",
-    "logo": "https://images.pluto.tv/channels/63da36dea995710008727d4d/colorLogoPNG.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "https://jmp2.uk/plu-60fb053712f22a0007ff14d2.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Transformers TV CA",
-    "logo": "https://images.pluto.tv/channels/63da36dea995710008727d4d/colorLogoPNG.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "https://jmp2.uk/plu-63da36dea995710008727d4d.m3u8",
     "isHttps": true
   },
   {
@@ -22734,6 +22446,15 @@
     "isHttps": true
   },
   {
+    "name": "Vantage Xmas",
+    "logo": "https://vantagetv.eu/vantage_christmas.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "https://hls.lulzy.eu/vxmas_1080/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Vatican Media (720p)",
     "logo": "https://i.imgur.com/9cUUx8H.png",
     "country": "",
@@ -22766,7 +22487,7 @@
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://amg00056-vevotv-vevo70saunz-samsungau-xzszd.amagi.tv/playlist/amg00056-vevotv-vevo70saunz-samsungau/playlist.m3u8",
+    "url": "https://d341pfs1smb2ef.cloudfront.net/Vevo_70s.m3u8",
     "isHttps": true
   },
   {
@@ -22775,7 +22496,7 @@
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://amg00056-vevotv-vevo80saunz-samsungau-rp5e3.amagi.tv/playlist/amg00056-vevotv-vevo80saunz-samsungau/playlist.m3u8",
+    "url": "https://d3svsvgc81yfe1.cloudfront.net/Vevo_80s.m3u8",
     "isHttps": true
   },
   {
@@ -22784,7 +22505,7 @@
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://amg00056-vevotv-vevo90saunz-samsungau-n6a0d.amagi.tv/playlist/amg00056-vevotv-vevo90saunz-samsungau/playlist.m3u8",
+    "url": "https://d29u7uq3k6xqk0.cloudfront.net/Vevo_90s.m3u8",
     "isHttps": true
   },
   {
@@ -22793,16 +22514,16 @@
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://d1s6jz7jeei17.cloudfront.net/playlist/amg00056-vevotv-vevo2kau-samsungau/playlist.m3u8",
+    "url": "https://d3150hggbcolbo.cloudfront.net/Vevo_2K.m3u8",
     "isHttps": true
   },
   {
-    "name": "Vevo Country (1080p)",
+    "name": "Vevo Country",
     "logo": "https://images.pluto.tv/channels/5da0d75e84830900098a1ea0/featuredImage.jpg",
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://amg00056-vevotv-vevocountryau-samsungau-ktmqm.amagi.tv/playlist/amg00056-vevotv-vevocountryau-samsungau/playlist.m3u8",
+    "url": "https://jmp2.uk/plu-5da0d75e84830900098a1ea0.m3u8",
     "isHttps": true
   },
   {
@@ -22829,7 +22550,7 @@
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://d128y56w6v2kax.cloudfront.net/playlist/amg00056-vevotv-vevopopau-samsungau/playlist.m3u8",
+    "url": "https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -22847,7 +22568,7 @@
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://d2lyea6if8kkz9.cloudfront.net/playlist/amg00056-vevotv-vevoretrorockau-samsungau/playlist.m3u8",
+    "url": "https://d2hdqrshyzxswl.cloudfront.net/Vevo_Retro_Rock.m3u8",
     "isHttps": true
   },
   {
@@ -23616,15 +23337,6 @@
     "isHttps": true
   },
   {
-    "name": "YAAAS! (720p) [Geo-blocked]",
-    "logo": "https://www.freeview.co.uk/sites/default/files/styles/255_wide/public/2019-12/yaas-logo250x144.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "https://d3knqoaufvjug3.cloudfront.net/yas.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Yachting TV (1080p)",
     "logo": "https://i.imgur.com/YxO60B1.png",
     "country": "",
@@ -23783,7 +23495,7 @@
     "country": "",
     "language": "",
     "group": "Entertainment",
-    "url": "https://amg17931-zee-amg17931c6-samsung-au-8872.playouts.now.amagi.tv/playlist/amg17931-asiatvusaltdfast-zeeworld-samsungau/playlist.m3u8",
+    "url": "https://4bc5d2b3.wurl.com/v1/asia_tv_limited_zeeworld_1/ohlscdn_us/V00000001/7200/HLS/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -23910,15 +23622,6 @@
     "language": "",
     "group": "Music",
     "url": "http://mn-nl.mncdn.com/amusictv/amusicsrt.stream/playlist.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Animal Planet (United Kingdom)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "http://37.49.224.5/stream/10/index.m3u8",
     "isHttps": false
   },
   {
@@ -24381,6 +24084,15 @@
     "isHttps": false
   },
   {
+    "name": "Concert Channel (720p)",
+    "logo": "https://i.imgur.com/u2irADf.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "http://45.167.1.138:8000/play/a04i",
+    "isHttps": false
+  },
+  {
     "name": "Cooking Channel (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Cooking_Channel.svg/960px-Cooking_Channel.svg.png",
     "country": "",
@@ -24507,15 +24219,6 @@
     "isHttps": false
   },
   {
-    "name": "Discovery Channel (United Kingdom)",
-    "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2401.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "http://37.49.224.5/stream/11/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Discovery Channel (United States) (1080p) [Geo-blocked]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
     "country": "",
@@ -24549,33 +24252,6 @@
     "language": "",
     "group": "Entertainment",
     "url": "http://antm.dynu.net:14285/rtp/232.84.1.47:8262",
-    "isHttps": false
-  },
-  {
-    "name": "Discovery History",
-    "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2407.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "http://37.49.224.5/stream/12/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Discovery Science Europe UK",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Discovery_Science_2017_Logo.svg/960px-Discovery_Science_2017_Logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Science",
-    "url": "http://37.49.224.5/stream/9/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Discovery Turbo (United Kingdom)",
-    "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2409.png",
-    "country": "",
-    "language": "",
-    "group": "Auto",
-    "url": "http://37.49.224.5/stream/13/index.m3u8",
     "isHttps": false
   },
   {
@@ -24615,21 +24291,21 @@
     "isHttps": false
   },
   {
+    "name": "Disney Channel EMEA (576p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://5.57.74.130/Disney/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Disney Junior (United States) (480p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png",
     "country": "",
     "language": "",
     "group": "Kids",
     "url": "http://tvsen5.aynascope.net/disney/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Disney XD (United States) (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://89.187.179.148:826/1368/gXwiagaXda/1672",
     "isHttps": false
   },
   {
@@ -24648,15 +24324,6 @@
     "language": "",
     "group": "Lifestyle",
     "url": "http://102.129.186.182:81/dmax/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "DreamWorks Channel Asia (1080p)",
-    "logo": "https://i.imgur.com/mZnH8ep.png",
-    "country": "",
-    "language": "",
-    "group": "Animation",
-    "url": "http://nmk.ioapk.com:5050/4gtv-live017/index.m3u8",
     "isHttps": false
   },
   {
@@ -24741,7 +24408,7 @@
     "isHttps": false
   },
   {
-    "name": "ESPN 2 (United States) HD (720p)",
+    "name": "ESPN 2 HD (720p)",
     "logo": "https://i.imgur.com/00tsvjE.png",
     "country": "",
     "language": "",
@@ -24864,15 +24531,6 @@
     "language": "",
     "group": "Sports",
     "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "France 24 English HD (1080p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "http://nmk.ioapk.com:5050/4gtv-live146/index.m3u8",
     "isHttps": false
   },
   {
@@ -25146,15 +24804,6 @@
     "isHttps": false
   },
   {
-    "name": "Lifetime Asia (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "http://nmk.ioapk.com:5050/4gtv-live029/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Entertainment\",BBC First Turkiye",
     "logo": "https://i.imgur.com/UBoBYUI.png",
     "country": "",
@@ -25398,39 +25047,12 @@
     "isHttps": false
   },
   {
-    "name": "like Gecko) Chrome/152.0.0.0 Safari/537.36\" group-title=\"Comedy;Movies\",Viasat Kino Comedy",
-    "logo": "https://i.imgur.com/qVYt8kP.png",
-    "country": "",
-    "language": "",
-    "group": "Comedy;Movies",
-    "url": "http://777905.live.tvstitch.com/playlist.m3u8?master=249&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk4Mzcmc3Q9UzRPS1VZemNocmREQWhnSTJkTDJ5QQ==",
-    "isHttps": false
-  },
-  {
     "name": "like Gecko) Chrome/152.0.0.0 Safari/537.36\" group-title=\"Music\",Music Box Polska Ukraine",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Music_Box_UA_%282018%29.svg/960px-Music_Box_UA_%282018%29.svg.png",
     "country": "",
     "language": "",
     "group": "Music",
     "url": "http://777905.live.tvstitch.com/playlist.m3u8?master=57&source=aHR0cHM6Ly9obHMtY2RuMS5keXZ5YXBwLmNvbS9NdXNpYy1Cb3gvdHJhY2tzLXYxYTEvbW9uby50cy5tM3U4P3Rva2VuPWV5SmhiR2NpT2lKSVV6STFOaUlzSW5SNWNDSTZJa3BYVkNKOS5leUpqYUdGdWJtVnNYMmxrSWpvMU55d2lZMmhoYm01bGJGOXVZVzFsSWpvaVRYVnphV01nUW05NElpd2lhWEFpT2lJeE56Z3VNVE0yTGpReUxqSXlNQ0lzSW1OdmRXNTBjbmtpT2lKVmEzSmhhVzVsSWl3aWRYTmxjbDlwWkNJNk56UXdOeXdpZFhObGNsOXdhRzl1WlNJNklpc3pPREE1TXpBNU5qYzBNak1pTENKMWMyVnlYM0p2YkdWeklqcGJJbU5zYVdWdWRDSmRMQ0p3Y205bWFXeGxYMmxrSWpvMk5EY3hMQ0p6WlhOemFXOXVYMmxrSWpvaVpEQXdPVFppWmpndE1qTmxOUzAwWldVMkxXSmxNelV0Wmpnd09ETTVaV1k1WkRnMElpd2laVzUyYVhKdmJtMWxiblFpT2lKd2NtOWtkV04wYVc5dUlpd2ljR3hoZEdadmNtMGlPaUpFWlhOcmRHOXdJaXdpZFhObGNsOWhaMlZ1ZENJNklrMXZlbWxzYkdGY0x6VXVNQ0FvVjJsdVpHOTNjeUJPVkNBeE1DNHdPeUJYYVc0Mk5Ec2dlRFkwS1NCQmNIQnNaVmRsWWt0cGRGd3ZOVE0zTGpNMklDaExTRlJOVEN3Z2JHbHJaU0JIWldOcmJ5a2dRMmh5YjIxbFhDOHhOVEl1TUM0d0xqQWdVMkZtWVhKcFhDODFNemN1TXpZaUxDSmxlSEFpT2pFM09EZ3hPRFV4TmpkOS5nYUo1WGRxTjJ3djY2SnFxYldnX0dGUzY3V3lZVEVOc0JQa3VpcU1sNTVN",
-    "isHttps": false
-  },
-  {
-    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Documentary\",National Geographic (United Kingdom)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "http://82.47.42.44/stream/405/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Entertainment\",More4 (576p)",
-    "logo": "https://i.imgur.com/cx5YcAU.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "http://82.47.42.44/stream/402/index.m3u8",
     "isHttps": false
   },
   {
@@ -25494,15 +25116,6 @@
     "language": "",
     "group": "Sports",
     "url": "http://103.253.74.210:7070/stream/122/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Undefined\",Quest",
-    "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb6761.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "http://82.47.42.44/stream/385/index.m3u8",
     "isHttps": false
   },
   {
@@ -25961,16 +25574,16 @@
     "country": "",
     "language": "",
     "group": "Undefined",
-    "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv/live_fullhd?offsetSeconds=0",
+    "url": "http://91.235.165.117:8001/play/a08s/index.m3u8",
     "isHttps": false
   },
   {
-    "name": "PRO TV International",
+    "name": "PRO TV International (576p)",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/4/4f/PRO_TV_Interna%C8%9Bional_%282017%29.svg/revision/latest/scale-to-width-down/1000?cb=20220821114700",
     "country": "",
     "language": "",
     "group": "Undefined",
-    "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-international/live_fullhd?offsetSeconds=0",
+    "url": "http://85.14.32.26:8800/udp/239.100.10.209:5000",
     "isHttps": false
   },
   {
@@ -26016,15 +25629,6 @@
     "language": "",
     "group": "Sports",
     "url": "http://88.212.15.50/live/real_madrid_tv/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Really",
-    "logo": "https://i.imgur.com/lY5sFgo.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "http://37.49.224.5/stream/36/index.m3u8",
     "isHttps": false
   },
   {
@@ -26178,78 +25782,6 @@
     "language": "",
     "group": "News",
     "url": "http://103.250.28.74:8000/play/a00v/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Sky Sport 1",
-    "logo": "https://i.imgur.com/ThJHEuN.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://37.49.224.5/stream/44/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Sky Sport 2",
-    "logo": "https://i.imgur.com/cu8yB69.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://37.49.224.5/stream/45/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Sky Sport 3",
-    "logo": "https://i.imgur.com/XYp3Ua3.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://37.49.224.5/stream/46/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Sky Sport 4",
-    "logo": "https://i.imgur.com/KUXs7SQ.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://37.49.224.5/stream/51/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Sky Sport 7",
-    "logo": "https://i.imgur.com/iuTNWh4.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://37.49.224.5/stream/50/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Sky Sport 8",
-    "logo": "https://i.imgur.com/8YjqlRv.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://37.49.224.5/stream/70/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Sky Sport 9",
-    "logo": "https://i.imgur.com/9fLRHSg.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://37.49.224.5/stream/52/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Sky Sport Select",
-    "logo": "https://i.imgur.com/6x2anTA.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://37.49.224.5/stream/53/index.m3u8",
     "isHttps": false
   },
   {
@@ -26466,42 +25998,6 @@
     "language": "",
     "group": "Undefined",
     "url": "http://181.78.211.244:8005/play/a09g/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "TNT Sports 1",
-    "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-1-uk.png?raw=true",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://37.49.224.5/stream/1/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "TNT Sports 2",
-    "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-2-uk.png?raw=true",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://37.49.224.5/stream/2/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "TNT Sports 3",
-    "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-3-uk.png?raw=true",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://37.49.224.5/stream/3/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "TNT Sports 4",
-    "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-4-uk.png?raw=true",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://37.49.224.5/stream/4/index.m3u8",
     "isHttps": false
   },
   {
@@ -26730,30 +26226,12 @@
     "isHttps": false
   },
   {
-    "name": "Viasat Kino (Ukraine) (576p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://dtv.vol.net.ua/Viasat_Kino/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Viasat Kino (Ukraine) Balkan (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg",
     "country": "",
     "language": "",
     "group": "Movies",
     "url": "http://176.61.157.250/TV1000/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Viasat Kino Action (576p)",
-    "logo": "https://i.imgur.com/HwsNIDK.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://dtv.vol.net.ua/Viasat_Kino_Action_HD/index.m3u8",
     "isHttps": false
   },
   {
@@ -26766,12 +26244,12 @@
     "isHttps": false
   },
   {
-    "name": "Voyo Events (576i) [Not 24/7]",
+    "name": "Voyo Events [Not 24/7]",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/d/df/Voyo_2026.svg/revision/latest/scale-to-width-down/1000?cb=20261006171646",
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-plus5/live_fullhd?offsetSeconds=0",
+    "url": "http://89.45.22.101:8011/play/a001/index.m3u8",
     "isHttps": false
   },
   {

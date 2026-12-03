@@ -72,12 +72,12 @@
     "isHttps": true
   },
   {
-    "name": "Balchi TV",
+    "name": "Balchi TV (1080p)",
     "logo": "https://i.imgur.com/XlCaZvF.png",
     "country": "",
     "language": "",
     "group": "Culture",
-    "url": "https://rtmpcontrol.com:1936/balchitv/balchitv/playlist.m3u8",
+    "url": "https://rtmpcontrol.com:1936/balchitv-1/ngrp:balchitv-1_all/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -99,12 +99,12 @@
     "isHttps": true
   },
   {
-    "name": "Bonaire.tv (1080p) [Not 24/7]",
+    "name": "Bonaire.tv (1080p)",
     "logo": "https://i.ibb.co/rG8pHh9/bonaire-tv-logo-596x150.png",
     "country": "",
     "language": "",
     "group": "Culture",
-    "url": "https://media.streambrothers.com:1936/8506/8506/playlist.m3u8",
+    "url": "https://play.video.streambrothers.com/p/mediasb/8506/8506/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -252,15 +252,6 @@
     "isHttps": true
   },
   {
-    "name": "History (Netherlands) (360p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "https://lb.iptvnetwork.net/ls28/10022/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "HLN Live (720p)",
     "logo": "https://i.ibb.co/zbCrZG9/hq-hln.png",
     "country": "",
@@ -357,96 +348,6 @@
     "language": "",
     "group": "General",
     "url": "https://ms7.mx-cd.net/tv/238-2061506/Omroep_LEO_TV.smil/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Documentary\",National Geographic (Netherlands) (360p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "https://lb.iptvnetwork.net/ls28/10016/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Entertainment;Kids\",Veronica / Disney Jr. (360p)",
-    "logo": "https://i.imgur.com/5L5TcYz.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment;Kids",
-    "url": "https://lb.iptvnetwork.net/ls28/10011/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Entertainment\",BBC NL (360p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/BBC_NL_Logo_2025.svg/960px-BBC_NL_Logo_2025.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://lb.iptvnetwork.net/ls28/10021/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Entertainment\",Discovery Channel (Netherlands) (360p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://lb.iptvnetwork.net/ls28/10015/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Entertainment\",STAR Channel (Netherlands) (1080p)",
-    "logo": "https://i.imgur.com/5xeR7Ec.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://lb.iptvnetwork.net/ls28/10012/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN (Netherlands) (360p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://lb.iptvnetwork.net/ls28/10041/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN 2 (Netherlands) (360p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://lb.iptvnetwork.net/ls28/10042/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN 3 (Netherlands)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://lb.iptvnetwork.net/ls28/10043/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN 4 (Netherlands)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://lb.iptvnetwork.net/ls28/10044/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Undefined\",VTM (360p)",
-    "logo": "https://i.imgur.com/N3nwyDd.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://lb.iptvnetwork.net/ls28/10033/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -618,15 +519,6 @@
     "language": "",
     "group": "General",
     "url": "https://streaming01.divercom.be/notele_live/direct.stream/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "NPO 1 (360p)",
-    "logo": "https://i.imgur.com/HEtJEBa.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://lb.iptvnetwork.net/ls28/10001/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -1026,15 +918,6 @@
     "isHttps": true
   },
   {
-    "name": "Regio TV De Bilt (720p)",
-    "logo": "https://i.imgur.com/2jQbmyK.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://d3ud9qm9b5yby9.cloudfront.net/nlpo/clr-nlpo/76ecd122/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Regio90 TV (720p)",
     "logo": "https://i.imgur.com/UGnm1jd.png",
     "country": "",
@@ -1197,15 +1080,6 @@
     "isHttps": true
   },
   {
-    "name": "RTV SLOS (720p)",
-    "logo": "https://i.imgur.com/xdzrT9A.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://d3b6teev8t7bb2.cloudfront.net/nlpo/clr-nlpo/rtvslos/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "RTV Utrecht (1080p)",
     "logo": "https://i.imgur.com/nrvs30l.png",
     "country": "",
@@ -1320,15 +1194,6 @@
     "language": "",
     "group": "General",
     "url": "https://video-eu1.streamerr.co/hls/s7fdeb27a49/live.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Slotstad TV (720p)",
-    "logo": "https://i.imgur.com/NXCUiuF.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://d3eq9mufmyqgh4.cloudfront.net/nlpo/clr-nlpo/slotstadtv/index.m3u8",
     "isHttps": true
   },
   {
@@ -1566,24 +1431,6 @@
     "isHttps": true
   },
   {
-    "name": "VTM 3 (360p)",
-    "logo": "https://i.imgur.com/vY6892N.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://lb.iptvnetwork.net/ls28/10037/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "VTM 4 (360p)",
-    "logo": "https://i.imgur.com/vabFMLq.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://lb.iptvnetwork.net/ls28/10038/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Wavez FM",
     "logo": "https://i.imgur.com/uyROZSS.png",
     "country": "",
@@ -1743,15 +1590,6 @@
     "language": "",
     "group": "Undefined",
     "url": "http://stream.rtvmaastricht.nl:8081/rtvm_live/tv/playlist.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "RTV Rijnmond Extra (1080p)",
-    "logo": "https://i.imgur.com/mlrd5ia.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://dcur8bjarl5c2.cloudfront.net/live/rijnmond/tv-extra/index.m3u8",
     "isHttps": false
   },
   {
