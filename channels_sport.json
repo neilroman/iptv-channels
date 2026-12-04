@@ -927,15 +927,6 @@
     "isHttps": true
   },
   {
-    "name": "FOX",
-    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://lilac19.pontiscloud.com/live/gt/FOX/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Fox Deportes (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOX_Deportes_logo.png/960px-FOX_Deportes_logo.png",
     "country": "",
@@ -1455,6 +1446,15 @@
     "language": "",
     "group": "Sports",
     "url": "https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Mpira TV (1080p)",
+    "logo": "https://i.imgur.com/n9RQLIM.jpg",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://dm5q5evajzvnz.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-svz5xbnmxjdsz/93a2b497-526d-4838-8e13-a059766eecb5/0.m3u8",
     "isHttps": true
   },
   {
@@ -3456,12 +3456,48 @@
     "isHttps": false
   },
   {
+    "name": "FOX (1080p)",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://186.33.57.100:8000/play/a1t9/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "FOX Central (1080p)",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
     "country": "",
     "language": "",
     "group": "Sports",
     "url": "http://181.78.106.127:5000/play/a009/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "FOX Central ElSalvador (1080p)",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://186.33.57.100:8000/play/a2po/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "FOX Central Guatemala (1080p)",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://186.33.57.100:8000/play/a2on/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "FOX Central Nicaragua (1080p)",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://186.33.57.100:8000/play/a2r5/index.m3u8",
     "isHttps": false
   },
   {

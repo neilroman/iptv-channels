@@ -153,6 +153,15 @@
     "isHttps": true
   },
   {
+    "name": "Alfa Dramas (720p)",
+    "logo": "https://i.imgur.com/wnVEvRM.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://av.hellasnet.tv/rst/alf/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Allo Cine (1080p)",
     "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Allo%20Cine.jpeg",
     "country": "",
@@ -1719,15 +1728,6 @@
     "isHttps": true
   },
   {
-    "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18\" group-title=\"Movies\",FILMBOX+ Emotion Romania",
-    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "https://onyx1.mofta1.cfd/fboye/usergendlg8sl1ks0tv7sr8n.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Movies\",Cinema (Mongolia) (1080p)",
     "logo": "https://www.mongolsat.mn/assets/img/channel/914.png",
     "country": "",
@@ -1878,6 +1878,24 @@
     "language": "",
     "group": "Movies",
     "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cinemax.stream/chunks.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36\" group-title=\"Movies;Series\",HBO Xtreme Latin America (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Movies;Series",
+    "url": "https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36\" group-title=\"Movies\",Cinemax Latin America HD (1080p)",
+    "logo": "https://i.imgur.com/cZWoJWD.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://cdnbarinas.tvzamora.com/cinemax/index.m3u8",
     "isHttps": true
   },
   {
@@ -4392,6 +4410,15 @@
     "isHttps": true
   },
   {
+    "name": "Warner Channel (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://cdnbarinas.tvzamora.com/warner/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Watch it Scream! (720p)",
     "logo": "https://i.imgur.com/bz3Caum.png",
     "country": "",
@@ -4461,15 +4488,6 @@
     "language": "",
     "group": "Classic;Movies",
     "url": "https://server.zillarbarta.com/ZBCINEMA/index.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Zee Cinema APAC (720p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeCinemaAPAC.m3u8",
     "isHttps": true
   },
   {
@@ -5292,15 +5310,6 @@
     "isHttps": false
   },
   {
-    "name": "HBO Xtreme Latin America",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Movies;Series",
-    "url": "http://181.78.61.202:8000/play/a02a",
-    "isHttps": false
-  },
-  {
     "name": "Hit HD (1080p)",
     "logo": "https://i.imgur.com/jl3MNPe.png",
     "country": "",
@@ -5406,6 +5415,15 @@
     "language": "",
     "group": "Movies",
     "url": "http://176.118.197.101/KinoTvHD/playlist.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Kinoman (576p)",
+    "logo": "https://i.imgur.com/38yMv7L.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://185.121.1.163:8083/Kinoman/index.m3u8",
     "isHttps": false
   },
   {
@@ -5985,6 +6003,15 @@
     "isHttps": false
   },
   {
+    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Comedy;Movies\",Viasat Kino Comedy",
+    "logo": "https://i.imgur.com/qVYt8kP.png",
+    "country": "",
+    "language": "",
+    "group": "Comedy;Movies",
+    "url": "http://138.201.201.47/playlist.php?id=viasat_comedy",
+    "isHttps": false
+  },
+  {
     "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Movies\",AXN Black (Germany)",
     "logo": "https://i.imgur.com/Peo1QiZ.png",
     "country": "",
@@ -6090,6 +6117,33 @@
     "language": "",
     "group": "Movies",
     "url": "http://45.185.15.154:9080/stream/29/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Movies\",Viasat Kino (Ukraine)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://138.201.201.47/playlist.php?id=viasat_kino",
+    "isHttps": false
+  },
+  {
+    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Movies\",Viasat Kino Action",
+    "logo": "https://i.imgur.com/HwsNIDK.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://138.201.201.47/playlist.php?id=viasat_action",
+    "isHttps": false
+  },
+  {
+    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Movies\",Viasat Kino World",
+    "logo": "https://i.imgur.com/GPiE2Rb.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://138.201.201.47/playlist.php?id=viasat_world",
     "isHttps": false
   },
   {
@@ -6549,15 +6603,6 @@
     "language": "",
     "group": "Movies",
     "url": "http://stream.mcquack.net/202/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Warner Channel (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://181.78.197.59:8000/play/a07s/index.m3u8",
     "isHttps": false
   },
   {

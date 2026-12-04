@@ -4752,12 +4752,12 @@
     "isHttps": true
   },
   {
-    "name": "CCTV-4 America",
+    "name": "CCTV-4 America (576p)",
     "logo": "https://i.imgur.com/gBbLyqh.png",
     "country": "",
     "language": "",
     "group": "General",
-    "url": "https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8",
+    "url": "https://cdnbarinas.tvzamora.com/cctv/index.m3u8",
     "isHttps": true
   },
   {
@@ -6711,15 +6711,6 @@
     "language": "",
     "group": "News",
     "url": "https://ghaasiflu.online/Dijlah/index.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Disco Mix (576i) [Geo-blocked]",
-    "logo": "https://www.discomix.ro/wp-content/uploads/2023/03/Disco-Mix-1.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "https://vs2129.vcdn.biz/781da550c3e711e56f17de33318050f9_megogo/live/hls/b/700_2490_4000/u_sid/0/o/183395021/rsid/39f910cb-e9d4-46a0-b2fb-a12bfc104baf/u_uid/2260062697/u_vod/0/u_device/cms_html5/u_devicekey/_site/lip/81.196.174.41*asn/u_srvc/109126/u_did/web_c02d0d195494991ada83b5ae2a2f87d6041c11b1b8f79fc86ae5b7b557894fa0/type.live/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -11511,15 +11502,6 @@
     "isHttps": true
   },
   {
-    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18\" group-title=\"Undefined\",HBO Signature Latin America",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/hbosignature.stream/chunks.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Entertainment\",MTV (India) International (576p)",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a5/MTV_India_2022.svg/revision/latest?cb=20250206154414",
     "country": "",
@@ -11652,6 +11634,15 @@
     "language": "",
     "group": "Sports",
     "url": "https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_sd/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36\" group-title=\"Undefined\",HBO Signature Latin America (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8",
     "isHttps": true
   },
   {
@@ -13119,6 +13110,15 @@
     "language": "",
     "group": "Movies",
     "url": "https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Mpira TV (1080p)",
+    "logo": "https://i.imgur.com/n9RQLIM.jpg",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://dm5q5evajzvnz.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-svz5xbnmxjdsz/93a2b497-526d-4838-8e13-a059766eecb5/0.m3u8",
     "isHttps": true
   },
   {
@@ -15324,6 +15324,15 @@
     "language": "",
     "group": "Legislative",
     "url": "https://cpcdn.azureedge.net/PASCOCOFLLIVE1/PASCOCOFLLIVE1/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Patefona TV (720p)",
+    "logo": "https://patefona.com/img/icon-512.png",
+    "country": "",
+    "language": "",
+    "group": "Classic;Culture",
+    "url": "https://tv.patefona.com/tv/live.m3u8",
     "isHttps": true
   },
   {
@@ -25056,6 +25065,15 @@
     "isHttps": false
   },
   {
+    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Comedy;Movies\",Viasat Kino Comedy",
+    "logo": "https://i.imgur.com/qVYt8kP.png",
+    "country": "",
+    "language": "",
+    "group": "Comedy;Movies",
+    "url": "http://138.201.201.47/playlist.php?id=viasat_comedy",
+    "isHttps": false
+  },
+  {
     "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"General\",Eurochannel",
     "logo": "https://i.imgur.com/yXAtmI6.png",
     "country": "",
@@ -25071,6 +25089,33 @@
     "language": "",
     "group": "Kids",
     "url": "http://94.130.48.67:8042/stream/111/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Movies\",Viasat Kino (Ukraine)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://138.201.201.47/playlist.php?id=viasat_kino",
+    "isHttps": false
+  },
+  {
+    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Movies\",Viasat Kino Action",
+    "logo": "https://i.imgur.com/HwsNIDK.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://138.201.201.47/playlist.php?id=viasat_action",
+    "isHttps": false
+  },
+  {
+    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Music\",Mezzo",
+    "logo": "https://i.imgur.com/auNdGeW.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "http://92.180.26.103/stream/62/index.m3u8",
     "isHttps": false
   },
   {
@@ -25152,15 +25197,6 @@
     "language": "",
     "group": "Culture",
     "url": "http://103.250.28.74:8000/play/a00m/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Mezzo (576p)",
-    "logo": "https://i.imgur.com/auNdGeW.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "http://s7.merlive.am/Mezzo/index.m3u8",
     "isHttps": false
   },
   {
@@ -25385,7 +25421,7 @@
     "country": "",
     "language": "",
     "group": "Kids",
-    "url": "http://s7.merlive.am/Nickelodeon/index.m3u8",
+    "url": "http://stream.mcquack.net/443/index.m3u8",
     "isHttps": false
   },
   {
