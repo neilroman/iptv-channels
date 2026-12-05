@@ -1134,6 +1134,24 @@
     "isHttps": true
   },
   {
+    "name": "Adult Swim (1080p) [Not 24/7;Geo-blocked]",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Adult Swim Aqua Teen Hunger Force (1080p) [Geo-blocked]",
+    "logo": "https://i.imgur.com/cvnniFH.png",
+    "country": "",
+    "language": "",
+    "group": "Animation",
+    "url": "https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Adult Swim West [Not 24/7;Geo-blocked]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png",
     "country": "",
@@ -12672,7 +12690,7 @@
     "isHttps": true
   },
   {
-    "name": "Mindanow Network TV (1080p)",
+    "name": "Mindanow Network (1080p)",
     "logo": "https://i.imgur.com/xBlYirh.jpeg",
     "country": "",
     "language": "",
@@ -23598,15 +23616,6 @@
     "isHttps": false
   },
   {
-    "name": "AMC (United States) (1080p) [Geo-blocked]",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://41.205.93.154/AMC/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "American Heroes Channel (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png",
     "country": "",
@@ -24093,6 +24102,15 @@
     "isHttps": false
   },
   {
+    "name": "Comedy Central (United States) (1080p)",
+    "logo": "https://images.pluto.tv/channels/64f8a408bd341e000818fcda/colorLogoPNG.png",
+    "country": "",
+    "language": "",
+    "group": "Comedy",
+    "url": "http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Concert Channel (720p)",
     "logo": "https://i.imgur.com/u2irADf.png",
     "country": "",
@@ -24228,12 +24246,12 @@
     "isHttps": false
   },
   {
-    "name": "Discovery Channel (United States) (1080p) [Geo-blocked]",
+    "name": "Discovery Channel (United States) (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
     "country": "",
     "language": "",
     "group": "Entertainment",
-    "url": "http://212.5.144.156:8080/discovery/index.m3u8",
+    "url": "http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8",
     "isHttps": false
   },
   {

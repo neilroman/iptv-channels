@@ -108,7 +108,7 @@
     "isHttps": true
   },
   {
-    "name": "24 Horas (720p)",
+    "name": "24 Horas (Spain) (720p)",
     "logo": "https://i.ibb.co/21sXZ3GT/24h.png",
     "country": "",
     "language": "",
@@ -411,6 +411,15 @@
     "language": "",
     "group": "Movies",
     "url": "https://jmp2.uk/plu-61b793ccf571b80007b7a610.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Adult Swim (1080p) [Not 24/7;Geo-blocked]",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8",
     "isHttps": true
   },
   {
@@ -7416,15 +7425,6 @@
     "isHttps": true
   },
   {
-    "name": "La Red (720p)",
-    "logo": "https://i.imgur.com/nJOVM6e.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://ddycmnicl95kp.cloudfront.net/live/xmw27slnrnv8/master.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "La Reina TV (360p) [Geo-blocked]",
     "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3386-294x165-FFFFFF.jpg",
     "country": "",
@@ -7560,12 +7560,12 @@
     "isHttps": true
   },
   {
-    "name": "LaPuraCrema Television",
+    "name": "LaPuraCrema Television (1080p)",
     "logo": "https://i.imgur.com/EJf1eRt.png",
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://streamlov.alsolnet.com/lapuracrema/live/playlist.m3u8",
+    "url": "https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -9738,12 +9738,12 @@
     "isHttps": true
   },
   {
-    "name": "Nortena Tv (576p)",
+    "name": "Nortena Tv (1080p)",
     "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjxdsPdnBB5hs1XZHDHtf0p8T861Vl1UlHE1ljD_IEtI9KlFtEAYsesMHh8RLuW6nIFLY&usqp=CAU",
     "country": "",
     "language": "",
     "group": "Entertainment",
-    "url": "https://lbgo.bozztv.com/ssh101/ssh101/nortenatv1234/playlist.m3u8",
+    "url": "https://vs20.live.opencaster.com/nortena933fm_00010364/index.m3u8",
     "isHttps": true
   },
   {
@@ -10230,6 +10230,15 @@
     "language": "",
     "group": "Music",
     "url": "https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Pasiones Latin America HD (1080p)",
+    "logo": "https://i.imgur.com/VGnbWjO.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "https://cdnbarinas.tvzamora.com/pasiones/index.m3u8",
     "isHttps": true
   },
   {
@@ -13257,6 +13266,24 @@
     "isHttps": true
   },
   {
+    "name": "Sony Channel Andes HD (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "https://cdnbarinas.tvzamora.com/sony/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Sony Movies Latin America (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Soona TV",
     "logo": "https://i.imgur.com/Pk8zzTL.jpeg",
     "country": "",
@@ -14865,15 +14892,6 @@
     "language": "",
     "group": "General",
     "url": "https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Tigo Sports (Bolivia) (720p) [Geo-blocked]",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://dipdxjic51jcl.cloudfront.net/out/v1/81f769d780694be488d85811331c8a4f/index.m3u8",
     "isHttps": true
   },
   {
@@ -16605,6 +16623,15 @@
     "isHttps": true
   },
   {
+    "name": "Unitel (Bolivia) Tarija (1080p)",
+    "logo": "https://integraciones.unitel.bo/v25/resources/unitel/images/png/logo-unitel-2026.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://edge.enhdtv.com/global/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Unitel (Peru) (1080p)",
     "logo": "https://i.imgur.com/F0PWpyc.png",
     "country": "",
@@ -17631,6 +17658,15 @@
     "isHttps": false
   },
   {
+    "name": "24 Horas (Chile) (1080p)",
+    "logo": "https://i.imgur.com/CEE9zPe.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "http://186.33.57.100:8000/play/a2sy/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "24 Horas Canarias (1080p)",
     "logo": "https://i.ibb.co/21sXZ3GT/24h.png",
     "country": "",
@@ -17749,7 +17785,7 @@
   },
   {
     "name": "America Television (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Am%C3%A9rica_Televisi%C3%B3n.svg/500px-Am%C3%A9rica_Televisi%C3%B3n.svg.png",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Am%C3%A9rica_HD.svg/960px-Am%C3%A9rica_HD.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
     "country": "",
     "language": "",
     "group": "General",
@@ -17799,6 +17835,15 @@
     "language": "",
     "group": "General",
     "url": "http://190.181.61.93:8000/play/a00g/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "ATB (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Logo_de_ATB_Bolivia_desde_2026..png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "http://186.33.57.100:8000/play/a2sm/index.m3u8",
     "isHttps": false
   },
   {
@@ -18189,12 +18234,21 @@
     "isHttps": false
   },
   {
-    "name": "Canal 4 (720p)",
+    "name": "Canal 4 (Costa Rica) (720p)",
     "logo": "https://i.imgur.com/5arZEgO.png",
     "country": "",
     "language": "",
     "group": "General",
     "url": "http://45.186.106.207:8000/play/a09t/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Canal 4 (Uruguay) (1080p)",
+    "logo": "https://i.imgur.com/E4gotbu.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "http://186.33.57.100:8000/play/a2s8/index.m3u8",
     "isHttps": false
   },
   {
@@ -18999,6 +19053,15 @@
     "isHttps": false
   },
   {
+    "name": "DSports Uruguay Premium (1080p)",
+    "logo": "https://i.imgur.com/d2ZVpVo.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://186.33.57.100:8000/play/a2o3/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "E! Latin America (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png",
     "country": "",
@@ -19122,6 +19185,15 @@
     "language": "",
     "group": "General",
     "url": "http://181.78.12.119:16123/play/ch33/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Entel Gol+ (1080p)",
+    "logo": "https://www.entel.bo/activos/assets/images/icons/icoENTGOL.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://186.33.57.100:8000/play/a2il/index.m3u8",
     "isHttps": false
   },
   {
@@ -19329,6 +19401,15 @@
     "language": "",
     "group": "Sports",
     "url": "http://186.33.57.100:8000/play/a2r5/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "FOX Central Pamana (1080p)",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://186.33.57.100:8000/play/a2oo/index.m3u8",
     "isHttps": false
   },
   {
@@ -19638,6 +19719,15 @@
     "isHttps": false
   },
   {
+    "name": "IVC Panregional (1080p)",
+    "logo": "https://i.imgur.com/HyXYR2o.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "http://186.33.57.100:8000/play/a25t/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "JN 19 (720p)",
     "logo": "https://i.imgur.com/dudxyqk.png",
     "country": "",
@@ -19725,6 +19815,15 @@
     "language": "",
     "group": "Music",
     "url": "http://200.122.223.13:55000/play/la-kalle-tdt/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "La Red (1080p)",
+    "logo": "https://i.imgur.com/nJOVM6e.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "http://186.33.57.100:8000/play/a2sz/index.m3u8",
     "isHttps": false
   },
   {
@@ -20457,12 +20556,12 @@
     "isHttps": false
   },
   {
-    "name": "RedADvenir TV (360p) [Not 24/7]",
+    "name": "RedADvenir TV (1080p)",
     "logo": "https://i.imgur.com/WGkMt2j.png",
     "country": "",
     "language": "",
     "group": "Undefined",
-    "url": "http://streamer1.streamhost.org:1935/salive/GMIredadvenirm/playlist.m3u8",
+    "url": "http://186.33.57.100:8000/play/a2q0/index.m3u8",
     "isHttps": false
   },
   {
@@ -20643,15 +20742,6 @@
     "language": "",
     "group": "Undefined",
     "url": "http://15.204.246.24:8080/SonyHD/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Sony Movies Latin America (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://15.204.246.24:8080/SonyMoviesHD/index.m3u8",
     "isHttps": false
   },
   {
@@ -21111,6 +21201,15 @@
     "language": "",
     "group": "General",
     "url": "http://45.5.57.58:8000/play/a038/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Tigo Sports (Bolivia) (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://186.33.57.100:8000/play/a27r/index.m3u8",
     "isHttps": false
   },
   {

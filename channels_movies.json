@@ -1881,6 +1881,15 @@
     "isHttps": true
   },
   {
+    "name": "like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36\" group-title=\"Movies\",CineMaraton",
+    "logo": "https://i.imgur.com/BY8UZa0.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://dokagents.site/live/cinemaraton/mono.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36\" group-title=\"Movies;Series\",HBO Xtreme Latin America (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png",
     "country": "",
@@ -3951,6 +3960,15 @@
     "isHttps": true
   },
   {
+    "name": "Sony Movies Latin America (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Sony One Favoris (1080p)",
     "logo": "https://i.imgur.com/RO4AM4b.png",
     "country": "",
@@ -4527,15 +4545,6 @@
     "isHttps": false
   },
   {
-    "name": "AMC (United States) (1080p) [Geo-blocked]",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://41.205.93.154/AMC/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "AMC Latin America (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
     "country": "",
@@ -4725,12 +4734,12 @@
     "isHttps": false
   },
   {
-    "name": "Bollywood HD (576p)",
+    "name": "Bollywood HD (1080p)",
     "logo": "https://i.imgur.com/YLQRnXt.png",
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://176.118.197.101/Bollywood_HD/index.m3u8",
+    "url": "http://185.121.1.163:8083/Bollywood/index.m3u8",
     "isHttps": false
   },
   {
@@ -6405,15 +6414,6 @@
     "language": "",
     "group": "Movies",
     "url": "http://45.177.114.115/SONY_MOVIES/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Sony Movies Latin America (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://15.204.246.24:8080/SonyMoviesHD/index.m3u8",
     "isHttps": false
   },
   {

@@ -2187,12 +2187,12 @@
     "isHttps": true
   },
   {
-    "name": "SOS Kanal Plus (720p)",
+    "name": "SOS Kanal Plus (1080p)",
     "logo": "https://i.imgur.com/9SD40uH.png",
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "https://53be5ef2d13aa.streamlock.net/soskanalplus/soskanalplus.stream/playlist.m3u8",
+    "url": "https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -2292,6 +2292,15 @@
     "language": "",
     "group": "Sports",
     "url": "https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Sports Television (1080p) [Not 24/7]",
+    "logo": "https://i.imgur.com/HvFpGeH.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://live.koryocdn.org/sports/index.m3u8",
     "isHttps": true
   },
   {
@@ -2472,15 +2481,6 @@
     "language": "",
     "group": "Sports",
     "url": "https://cyclingtv.playout.vju.tv/cyclingtv/main.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Tigo Sports (Bolivia) (720p) [Geo-blocked]",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://dipdxjic51jcl.cloudfront.net/out/v1/81f769d780694be488d85811331c8a4f/index.m3u8",
     "isHttps": true
   },
   {
@@ -2934,15 +2934,6 @@
     "isHttps": false
   },
   {
-    "name": "Canal+ Sport (1080p) [Geo-blocked]",
-    "logo": "https://i.imgur.com/EOXnU15.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/31.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Canal+ Sport 2 SK",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/a/ab/CANAL%2B_SPORT_2.svg/revision/latest?cb=20241028202739",
     "country": "",
@@ -3078,15 +3069,6 @@
     "isHttps": false
   },
   {
-    "name": "DAZN 3 Portugal (720p)",
-    "logo": "https://i.imgur.com/2rXsq2m.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://23.237.104.106:8080/DAZN_3/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "DAZN F1 (1080p)",
     "logo": "https://i.imgur.com/yFCr5XX.png",
     "country": "",
@@ -3132,6 +3114,15 @@
     "isHttps": false
   },
   {
+    "name": "DSports Uruguay Premium (1080p)",
+    "logo": "https://i.imgur.com/d2ZVpVo.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://186.33.57.100:8000/play/a2o3/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Eleven Sports 1",
     "logo": "https://i.imgur.com/AOu4FXH.png",
     "country": "",
@@ -3165,6 +3156,15 @@
     "language": "",
     "group": "Sports",
     "url": "http://92.114.85.87:8002/play/a00h/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Entel Gol+ (1080p)",
+    "logo": "https://www.entel.bo/activos/assets/images/icons/icoENTGOL.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://186.33.57.100:8000/play/a2il/index.m3u8",
     "isHttps": false
   },
   {
@@ -3498,6 +3498,15 @@
     "language": "",
     "group": "Sports",
     "url": "http://186.33.57.100:8000/play/a2r5/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "FOX Central Pamana (1080p)",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://186.33.57.100:8000/play/a2oo/index.m3u8",
     "isHttps": false
   },
   {
@@ -4551,6 +4560,15 @@
     "language": "",
     "group": "Sports",
     "url": "http://121.91.61.106:8000/play/a04h/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Tigo Sports (Bolivia) (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://186.33.57.100:8000/play/a27r/index.m3u8",
     "isHttps": false
   },
   {

@@ -243,6 +243,15 @@
     "isHttps": true
   },
   {
+    "name": "Adult Swim (1080p) [Not 24/7;Geo-blocked]",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Adult Swim West [Not 24/7;Geo-blocked]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png",
     "country": "",
@@ -3528,6 +3537,15 @@
     "isHttps": true
   },
   {
+    "name": "Mansudae Television (1080i) [Not 24/7]",
+    "logo": "https://i.imgur.com/7xowUs2.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "https://live.koryocdn.org/mansudae/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Marutam TV (1080p)",
     "logo": "https://i.imgur.com/cFNw4Af.png",
     "country": "",
@@ -4293,12 +4311,12 @@
     "isHttps": true
   },
   {
-    "name": "Nortena Tv (576p)",
+    "name": "Nortena Tv (1080p)",
     "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjxdsPdnBB5hs1XZHDHtf0p8T861Vl1UlHE1ljD_IEtI9KlFtEAYsesMHh8RLuW6nIFLY&usqp=CAU",
     "country": "",
     "language": "",
     "group": "Entertainment",
-    "url": "https://lbgo.bozztv.com/ssh101/ssh101/nortenatv1234/playlist.m3u8",
+    "url": "https://vs20.live.opencaster.com/nortena933fm_00010364/index.m3u8",
     "isHttps": true
   },
   {
@@ -4569,6 +4587,15 @@
     "language": "",
     "group": "Entertainment",
     "url": "https://d1msejlow1t3l4.cloudfront.net/fta/pasand/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Pasiones Latin America HD (1080p)",
+    "logo": "https://i.imgur.com/VGnbWjO.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "https://cdnbarinas.tvzamora.com/pasiones/index.m3u8",
     "isHttps": true
   },
   {
@@ -6084,7 +6111,7 @@
     "isHttps": true
   },
   {
-    "name": "TV Mega Brejo (1080i)",
+    "name": "TV Mega Brejo HD (1080i)",
     "logo": "https://i.postimg.cc/C57vfsDw/Whats-App-Image-2026-11-30-at-21-30-08.jpg",
     "country": "",
     "language": "",
@@ -7002,12 +7029,12 @@
     "isHttps": false
   },
   {
-    "name": "Discovery Channel (United States) (1080p) [Geo-blocked]",
+    "name": "Discovery Channel (United States) (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
     "country": "",
     "language": "",
     "group": "Entertainment",
-    "url": "http://212.5.144.156:8080/discovery/index.m3u8",
+    "url": "http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8",
     "isHttps": false
   },
   {
