@@ -333,12 +333,12 @@
     "isHttps": true
   },
   {
-    "name": "Bhojpuri Cinema (720p)",
+    "name": "Bhojpuri Cinema (1080p)",
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BHOJPURI_CINEMA/images/LOGO_HD/image.png",
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8",
+    "url": "https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -1620,6 +1620,15 @@
     "isHttps": true
   },
   {
+    "name": "KCM",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/KCM.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment;Movies",
+    "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "KCM India (1080p) [Geo-blocked]",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/KCM.png",
     "country": "",
@@ -1905,6 +1914,15 @@
     "language": "",
     "group": "Movies",
     "url": "https://cdnbarinas.tvzamora.com/cinemax/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"Movies\",Pro Cinema (576i)",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://dokagents.site/live/procinema/mono.m3u8",
     "isHttps": true
   },
   {
@@ -2409,6 +2427,15 @@
     "language": "",
     "group": "Movies",
     "url": "https://hls02ns.antenaplay.ro/hls/nostalgia-hd/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Novosilky TV (720p)",
+    "logo": "https://i.postimg.cc/13kpSHfR/91d432dd-b9c5-40de-a711-7e8c7349abae.jpg",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8",
     "isHttps": true
   },
   {
@@ -4509,6 +4536,15 @@
     "isHttps": true
   },
   {
+    "name": "Zee Cinema HD (1080p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Zee South Flix (1080p)",
     "logo": "https://d3bd0tgyk368z1.cloudfront.net/zeelg/LG%20logo%20artwork/400x200/zsouthflix.png",
     "country": "",
@@ -6540,6 +6576,33 @@
     "language": "",
     "group": "Movies",
     "url": "http://213.91.179.28:8000/play/a0bx",
+    "isHttps": false
+  },
+  {
+    "name": "Tvoye Kino Action",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/5/51/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Action_2025.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://194.213.121.1:4321/udp/228.0.3.174:1234",
+    "isHttps": false
+  },
+  {
+    "name": "Tvoye Kino Hit",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/5/53/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_%D0%A5%D1%96%D1%82_2025.jpg",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://194.213.121.1:4321/udp/228.0.3.173:1234",
+    "isHttps": false
+  },
+  {
+    "name": "Tvoye Kino Relax",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Relax_2025.jpg",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://194.213.121.1:4321/udp/228.0.3.175:1234",
     "isHttps": false
   },
   {
