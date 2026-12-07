@@ -432,12 +432,12 @@
     "isHttps": true
   },
   {
-    "name": "Colimdo TV (720p)",
+    "name": "Colimdo TV (1080p)",
     "logo": "https://i.imgur.com/ZeUgLCa.png",
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8",
+    "url": "https://edge.livestreaminggroup.info/colimdotvlive/index.m3u8",
     "isHttps": true
   },
   {
@@ -636,6 +636,15 @@
     "language": "",
     "group": "Public;Sports",
     "url": "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Eurosport (Norway)",
+    "logo": "https://i.imgur.com/zrvkTRL.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=330188485",
     "isHttps": true
   },
   {
@@ -2106,15 +2115,6 @@
     "isHttps": true
   },
   {
-    "name": "S Sport 2",
-    "logo": "https://i.imgur.com/2jIItAy.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://bcovlive-a.akamaihd.net/29c60f23ea4840ba8726925a77fcfd0b/eu-central-1/6415845530001/profile_0/chunklist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "San Marino RTV Sport (720p)",
     "logo": "https://i.imgur.com/PGm944g.png",
     "country": "",
@@ -2184,15 +2184,6 @@
     "language": "",
     "group": "Sports",
     "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2241",
-    "isHttps": true
-  },
-  {
-    "name": "Sony Sports Ten 3 Hindi (1080p)",
-    "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0025TCMR.png?lock=720x540",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8",
     "isHttps": true
   },
   {
@@ -2502,6 +2493,15 @@
     "isHttps": true
   },
   {
+    "name": "Tivibu Spor (1080p)",
+    "logo": "https://i.imgur.com/qvrKQY3.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "TJK TV (1080p)",
     "logo": "https://i.imgur.com/3zHdkYG.png",
     "country": "",
@@ -2610,6 +2610,15 @@
     "isHttps": true
   },
   {
+    "name": "TV 2 Sport",
+    "logo": "https://i.imgur.com/76Zzs5R.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1278410942",
+    "isHttps": true
+  },
+  {
     "name": "TV Cuatro 4.3 (1080p)",
     "logo": "https://i.imgur.com/Of044Jx.png",
     "country": "",
@@ -2706,6 +2715,15 @@
     "language": "",
     "group": "Sports",
     "url": "https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "V Sport Golf",
+    "logo": "https://i.imgur.com/wCw8Pmz.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=343931295",
     "isHttps": true
   },
   {
@@ -2890,7 +2908,7 @@
   },
   {
     "name": "Arena4",
-    "logo": "https://i.imgur.com/uAaQDr6.png",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/8/8f/Arena4_2026.svg/revision/latest?cb=20260903130954",
     "country": "",
     "language": "",
     "group": "Sports",
@@ -3138,6 +3156,15 @@
     "language": "",
     "group": "Sports",
     "url": "http://186.33.57.100:8000/play/a2o3/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "El Canal del Futbol (576p)",
+    "logo": "https://i.imgur.com/Wj5ZaJw.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://186.33.57.100:8000/play/a2bk/index.m3u8",
     "isHttps": false
   },
   {
@@ -3969,7 +3996,7 @@
     "isHttps": false
   },
   {
-    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Sports\",Eurosport",
+    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Sports\",Eurosport (France)",
     "logo": "https://i.imgur.com/s4jDnJh.png",
     "country": "",
     "language": "",
@@ -4168,7 +4195,7 @@
   },
   {
     "name": "Match4 (1080p)",
-    "logo": "https://i.imgur.com/hzexBLX.png",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/5/55/Match4_2026.svg/revision/latest?cb=20260903131006",
     "country": "",
     "language": "",
     "group": "Sports",

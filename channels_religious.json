@@ -2205,15 +2205,6 @@
     "isHttps": true
   },
   {
-    "name": "EWTN (United States) Latin America (720p)",
-    "logo": "https://play-lh.googleusercontent.com/3716tvZCgzpIt-X1giV8jKwCdC8zwOI4eMUfO_ETWzNX6eGKIi2RiUK9a_fr6BCzjw",
-    "country": "",
-    "language": "",
-    "group": "Religious",
-    "url": "https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/live/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "EWTN (United States) Spanish (720p) [Geo-blocked]",
     "logo": "https://play-lh.googleusercontent.com/3716tvZCgzpIt-X1giV8jKwCdC8zwOI4eMUfO_ETWzNX6eGKIi2RiUK9a_fr6BCzjw",
     "country": "",
@@ -6999,6 +6990,15 @@
     "language": "",
     "group": "Religious",
     "url": "http://168.196.127.137:6001/play/a071/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "EWTN (United States) Latin America (1080p)",
+    "logo": "https://play-lh.googleusercontent.com/3716tvZCgzpIt-X1giV8jKwCdC8zwOI4eMUfO_ETWzNX6eGKIi2RiUK9a_fr6BCzjw",
+    "country": "",
+    "language": "",
+    "group": "Religious",
+    "url": "http://38.250.174.39:8199/play/a02y/index.m3u8",
     "isHttps": false
   },
   {

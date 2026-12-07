@@ -140,7 +140,7 @@
     "country": "",
     "language": "",
     "group": "Undefined",
-    "url": "https://flask-api-hls-atvavrupahdtrkvz-live.onrender.com/hls_stream/master.m3u8",
+    "url": "https://flaskapihls-atv-avrupa-hd-trkvzlive.onrender.com/hls_stream/master.m3u8",
     "isHttps": true
   },
   {
@@ -339,6 +339,15 @@
     "language": "",
     "group": "Religious",
     "url": "https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "DMAX (Turkiye) (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Lifestyle",
+    "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8",
     "isHttps": true
   },
   {
@@ -1089,15 +1098,6 @@
     "isHttps": true
   },
   {
-    "name": "S Sport 2",
-    "logo": "https://i.imgur.com/2jIItAy.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://bcovlive-a.akamaihd.net/29c60f23ea4840ba8726925a77fcfd0b/eu-central-1/6415845530001/profile_0/chunklist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Sat 7 Turk (1080p)",
     "logo": "https://i.imgur.com/cKQIK4i.png",
     "country": "",
@@ -1248,6 +1248,15 @@
     "language": "",
     "group": "General",
     "url": "https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Tivibu Spor (1080p)",
+    "logo": "https://i.imgur.com/qvrKQY3.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8",
     "isHttps": true
   },
   {

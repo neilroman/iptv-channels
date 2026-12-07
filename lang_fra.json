@@ -522,7 +522,7 @@
     "isHttps": true
   },
   {
-    "name": "Canal 9 (1080p)",
+    "name": "Canal 9 (Switzerland) (1080p)",
     "logo": "https://i.imgur.com/TNciMh2.png",
     "country": "",
     "language": "",
@@ -3519,15 +3519,6 @@
     "isHttps": true
   },
   {
-    "name": "TNTV (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/e5eVHam.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://bcovlive-a.akamaihd.net/34b9e8a6345d4ee8acb351730d1dbe89/us-west-2/5816339219001/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Tout le monde deteste Chris",
     "logo": "https://images.pluto.tv/channels/67b4b4a21a5ca760802d25fd/colorLogoPNG_1747394750060.png",
     "country": "",
@@ -3879,6 +3870,15 @@
     "isHttps": true
   },
   {
+    "name": "13eme Rue (1080p)",
+    "logo": "https://i.imgur.com/k0DCMTL.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://92.5.166.217:3000/direct/1295685361",
+    "isHttps": false
+  },
+  {
     "name": "Amou Yazid TV (576p)",
     "logo": "https://i.imgur.com/L8UPGPC.png",
     "country": "",
@@ -3939,6 +3939,15 @@
     "language": "",
     "group": "General",
     "url": "http://51.254.199.122:8080/DigitalCongoTV/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Disney Channel (Belgium)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass",
     "isHttps": false
   },
   {

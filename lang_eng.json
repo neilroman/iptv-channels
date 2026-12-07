@@ -459,6 +459,15 @@
     "isHttps": true
   },
   {
+    "name": "A News (1080p)",
+    "logo": "https://i.imgur.com/6tWCzTp.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "A2i TV (1080p)",
     "logo": "https://i.imgur.com/YlDFir7.jpg",
     "country": "",
@@ -7146,6 +7155,15 @@
     "isHttps": true
   },
   {
+    "name": "Don de Dieu TV (1080p)",
+    "logo": "https://fan-club-cine.dondedieu.live/assets/logo-tsA66aHQ.jpg",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://live.aloreisdigilab.com/master.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Don't Tell The Bride (1080p)",
     "logo": "https://i.imgur.com/h0bc3Fa.png",
     "country": "",
@@ -7584,6 +7602,15 @@
     "language": "",
     "group": "News",
     "url": "https://dash4.antik.sk/live/test_euronews/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Eurosport (Norway)",
+    "logo": "https://i.imgur.com/zrvkTRL.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=330188485",
     "isHttps": true
   },
   {
@@ -17208,6 +17235,15 @@
     "isHttps": true
   },
   {
+    "name": "PPP TV (1080p)",
+    "logo": "https://i.imgur.com/m0Qdisc.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "https://video.pppfan.com/hls/master.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Praise TV (720p)",
     "logo": "https://i.imgur.com/T9fIdLs.png",
     "country": "",
@@ -18240,15 +18276,6 @@
     "language": "",
     "group": "Kids",
     "url": "https://ryanandfriends-samsungau.amagi.tv/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "S Sport 2",
-    "logo": "https://i.imgur.com/2jIItAy.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://bcovlive-a.akamaihd.net/29c60f23ea4840ba8726925a77fcfd0b/eu-central-1/6415845530001/profile_0/chunklist.m3u8",
     "isHttps": true
   },
   {
@@ -20058,15 +20085,6 @@
     "language": "",
     "group": "Undefined",
     "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_038/Stream/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Taiwan Plus TV (1080p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Taiwan_Plus.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://bcovlive-a.akamaihd.net/rce33d845cb9e42dfa302c7ac345f7858/ap-northeast-1/6282251407001/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -25326,7 +25344,7 @@
     "isHttps": false
   },
   {
-    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Sports\",Eurosport",
+    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Sports\",Eurosport (France)",
     "logo": "https://i.imgur.com/s4jDnJh.png",
     "country": "",
     "language": "",
@@ -25605,12 +25623,30 @@
     "isHttps": false
   },
   {
+    "name": "Nickelodeon Asia HD (1080i)",
+    "logo": "https://i.imgur.com/E84jnP8.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://217.131.2.164:9999/stream/test/nickth/master.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Nickelodeon Asia Indonesia (720p)",
     "logo": "https://i.imgur.com/E84jnP8.png",
     "country": "",
     "language": "",
     "group": "Kids",
     "url": "http://103.165.207.108:8000/play/a00v/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Nickelodeon Global (576p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://62.210.114.45:4321/stream/nickelodeonruslithuania/master.m3u8",
     "isHttps": false
   },
   {
