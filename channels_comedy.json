@@ -720,6 +720,15 @@
     "isHttps": true
   },
   {
+    "name": "Kinokomedija (576p)",
+    "logo": "https://i.imgur.com/dVjtth0.png",
+    "country": "",
+    "language": "",
+    "group": "Comedy",
+    "url": "https://fs.uplink.kz/kinokomedia/mono.m3u8?token=onlinetv",
+    "isHttps": true
+  },
+  {
     "name": "Klovn",
     "logo": "https://images.pluto.tv/channels/65a63ff00d9ab400080b101c/colorLogoPNG.png",
     "country": "",
@@ -1539,39 +1548,12 @@
     "isHttps": false
   },
   {
-    "name": "Gagsnetwork (576p)",
-    "logo": "https://i.imgur.com/ENj5GIp.png",
-    "country": "",
-    "language": "",
-    "group": "Comedy",
-    "url": "http://s7.merlive.am/gagsnetwork/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Kinokomedija (576p)",
-    "logo": "https://i.imgur.com/dVjtth0.png",
-    "country": "",
-    "language": "",
-    "group": "Comedy",
-    "url": "http://s7.merlive.am/Kinokomedia/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Komedia (576p)",
     "logo": "https://i.imgur.com/VRC5juh.png",
     "country": "",
     "language": "",
     "group": "Comedy",
     "url": "http://176.118.197.101/Komediya/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Komediynoe HD (1080p)",
-    "logo": "https://i.imgur.com/cEKe8XC.png",
-    "country": "",
-    "language": "",
-    "group": "Comedy",
-    "url": "http://stream.mcquack.net/74/index.m3u8",
     "isHttps": false
   },
   {
@@ -1689,15 +1671,6 @@
     "language": "",
     "group": "Comedy;Movies;Series;Sports",
     "url": "http://200.32.231.178/USA_NETWORK/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "viju+ Comedy HD (1080p)",
-    "logo": "https://i.imgur.com/YoNOFu7.png",
-    "country": "",
-    "language": "",
-    "group": "Comedy",
-    "url": "http://stream.mcquack.net/201/index.m3u8",
     "isHttps": false
   }
 ]

@@ -1575,6 +1575,15 @@
     "isHttps": true
   },
   {
+    "name": "Botflix News Network (1080p)",
+    "logo": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://hls.botflix.tv/bnn/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "BR8 TV",
     "logo": "https://i.ibb.co/1QZv2q1/Br8-fb-graph.png",
     "country": "",
@@ -1989,12 +1998,21 @@
     "isHttps": true
   },
   {
-    "name": "Channel 24 (Ukraine) (1080p)",
+    "name": "Channel 24 (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/24_Group_Ukraine_04.png/960px-24_Group_Ukraine_04.png",
     "country": "",
     "language": "",
     "group": "News",
     "url": "https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Channel 5 (Ukraine) (1080p)",
+    "logo": "https://i.imgur.com/a9JJXPk.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8",
     "isHttps": true
   },
   {
@@ -2904,6 +2922,15 @@
     "language": "",
     "group": "News",
     "url": "https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx2/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Filinfo TV (720p)",
+    "logo": "https://i.imgur.com/KG93Tvn.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://d3t1ss6x7vm1uz.cloudfront.net/hls/master.m3u8",
     "isHttps": true
   },
   {
@@ -8505,15 +8532,6 @@
     "isHttps": false
   },
   {
-    "name": "Al Jazeera English HD (576p)",
-    "logo": "https://i.imgur.com/7bRVpnu.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "http://stream.mcquack.net/131/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Alalam News Channel Syria (1080p)",
     "logo": "https://i.imgur.com/WQKYPKD.png",
     "country": "",
@@ -9036,15 +9054,6 @@
     "isHttps": false
   },
   {
-    "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"News\",Channel 5 (Ukraine) (1080p)",
-    "logo": "https://i.imgur.com/a9JJXPk.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "http://stream.mcquack.net/291/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"News\",M1 (Hungary) HD",
     "logo": "https://i.imgur.com/r4tgKZK.png",
     "country": "",
@@ -9078,24 +9087,6 @@
     "language": "",
     "group": "News",
     "url": "http://213.91.179.28:8000/play/a063",
-    "isHttps": false
-  },
-  {
-    "name": "like Gecko) Chrome/149.0.0.0 Safari/537.36\" group-title=\"Culture;News\",Ost West 24 (1080p)",
-    "logo": "https://i.imgur.com/voeQ6x1.png",
-    "country": "",
-    "language": "",
-    "group": "Culture;News",
-    "url": "http://stream.mcquack.net/455/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "like Gecko) Chrome/149.0.0.0 Safari/537.36\" group-title=\"News\",My-Ukraina TV (1080p)",
-    "logo": "https://i.imgur.com/OD84Oga.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "http://stream.mcquack.net/442/index.m3u8",
     "isHttps": false
   },
   {

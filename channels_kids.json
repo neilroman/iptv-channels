@@ -315,6 +315,15 @@
     "isHttps": true
   },
   {
+    "name": "Botflix Kids (1080p)",
+    "logo": "https://botflixkids.com/assets/img/bk-badge-160.webp",
+    "country": "",
+    "language": "",
+    "group": "Animation;Kids",
+    "url": "https://hls.botflix.tv/kids/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Brat TV (1080p)",
     "logo": "https://i.imgur.com/Kkcp9Bk.png",
     "country": "",
@@ -348,6 +357,15 @@
     "language": "",
     "group": "Kids",
     "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b",
+    "isHttps": true
+  },
+  {
+    "name": "Carousel (1080p)",
+    "logo": "https://i.imgur.com/4wmnx1W.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "https://stream.russian-tv.com/stream?channel=karusel",
     "isHttps": true
   },
   {
@@ -617,7 +635,7 @@
     "country": "",
     "language": "",
     "group": "Kids",
-    "url": "https://s6.hopslan.com/disneyX/index.m3u8",
+    "url": "https://wer.hopslan.com/disneyX/index.m3u8",
     "isHttps": true
   },
   {
@@ -969,6 +987,15 @@
     "language": "",
     "group": "Kids",
     "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Kapitan Fantastika (576p)",
+    "logo": "https://i.imgur.com/K3PSHiT.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "https://stream8.cinerama.uz/1406/tracks-v1a1/mono.m3u8",
     "isHttps": true
   },
   {
@@ -1365,6 +1392,15 @@
     "language": "",
     "group": "Kids",
     "url": "https://i.mjh.nz/.r/10-nick-jr.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Nick Jr. (Russia) (576p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "https://stream8.cinerama.uz/1501/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -1815,6 +1851,15 @@
     "language": "",
     "group": "Animation;Kids",
     "url": "https://sirius.greenhosting.ru/PingvinRu/video.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Pixel TV (720p)",
+    "logo": "https://i.imgur.com/ECro8Ah.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -2421,6 +2466,15 @@
     "isHttps": true
   },
   {
+    "name": "Tooncast Brasil (480p)",
+    "logo": "https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "ToonGoggles (720p)",
     "logo": "https://i.imgur.com/JMnxswq.png",
     "country": "",
@@ -2796,15 +2850,6 @@
     "language": "",
     "group": "Kids",
     "url": "http://179.1.196.222:9000/play/a02y/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Carousel (1080p)",
-    "logo": "https://i.imgur.com/4wmnx1W.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://s7.merlive.am/Karusel/index.m3u8",
     "isHttps": false
   },
   {
@@ -3357,15 +3402,6 @@
     "isHttps": false
   },
   {
-    "name": "Kapitan Fantastika (1080p)",
-    "logo": "https://i.imgur.com/K3PSHiT.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://stream.mcquack.net/144/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "KidOO (1080p) [Geo-blocked]",
     "logo": "https://digitaltv.prensariozone.com/wp-content/uploads/2022/11/Logo-KidOO.png",
     "country": "",
@@ -3474,30 +3510,12 @@
     "isHttps": false
   },
   {
-    "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Kids\",KinoKazka (1080p)",
-    "logo": "https://i.imgur.com/y6SWpsX.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://stream.mcquack.net/167/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Kids\",Nickelodeon (Hungary)",
     "logo": "https://i.imgur.com/fXs8f6a.png",
     "country": "",
     "language": "",
     "group": "Kids",
     "url": "http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Kids\",PLUSPLUS (1080p)",
-    "logo": "https://i.imgur.com/9bPhStm.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://stream.mcquack.net/339/index.m3u8",
     "isHttps": false
   },
   {
@@ -3534,15 +3552,6 @@
     "language": "",
     "group": "Kids",
     "url": "http://213.91.179.28:8000/play/a06e",
-    "isHttps": false
-  },
-  {
-    "name": "like Gecko) Chrome/149.0.0.0 Safari/537.36\" group-title=\"Kids\",Zoom (Israel) (576p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/he/thumb/f/fb/%D7%A1%D7%9E%D7%9C%D7%99%D7%9C_%D7%A2%D7%A8%D7%95%D7%A5_ZOOM_2022.svg/1920px-%D7%A1%D7%9E%D7%9C%D7%99%D7%9C_%D7%A2%D7%A8%D7%95%D7%A5_ZOOM_2022.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://stream.mcquack.net/377/index.m3u8",
     "isHttps": false
   },
   {
@@ -3650,7 +3659,7 @@
     "country": "",
     "language": "",
     "group": "Kids",
-    "url": "http://stream.mcquack.net/82/index.m3u8",
+    "url": "http://31.148.48.15/Multimuzika/index.m3u8",
     "isHttps": false
   },
   {
@@ -3687,15 +3696,6 @@
     "language": "",
     "group": "Kids",
     "url": "http://91.235.165.117:8001/play/a038/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Nick Jr. (Russia) (576p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://stream.mcquack.net/220/index.m3u8",
     "isHttps": false
   },
   {
@@ -3759,15 +3759,6 @@
     "language": "",
     "group": "Kids",
     "url": "http://91.235.165.117:8001/play/a05z/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Nickelodeon (Russia) (576p)",
-    "logo": "https://i.imgur.com/w8iE8dV.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://stream.mcquack.net/443/index.m3u8",
     "isHttps": false
   },
   {
@@ -3870,33 +3861,6 @@
     "isHttps": false
   },
   {
-    "name": "Niki Junior (1080p)",
-    "logo": "https://i.imgur.com/DrHsNin.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://stream.mcquack.net/262/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Niki Kids (1080p)",
-    "logo": "https://i.imgur.com/HH4HZ2J.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://stream.mcquack.net/271/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "O! (576p)",
-    "logo": "https://i.imgur.com/pDc665V.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://stream.mcquack.net/60/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "O! International (720p)",
     "logo": "https://i.imgur.com/pDc665V.png",
     "country": "",
@@ -3912,15 +3876,6 @@
     "language": "",
     "group": "Kids",
     "url": "http://138.59.227.20:8000/play/a05t/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Pixel TV (1080p)",
-    "logo": "https://i.imgur.com/ECro8Ah.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://stream.mcquack.net/323/index.m3u8",
     "isHttps": false
   },
   {
@@ -4038,15 +3993,6 @@
     "language": "",
     "group": "Kids",
     "url": "http://flussonic.linkintel.ru/tiji/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Tiny Pop +1 (576p)",
-    "logo": "https://i.imgur.com/zCTf71x.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://92.114.85.72:8000/play/a08p",
     "isHttps": false
   },
   {

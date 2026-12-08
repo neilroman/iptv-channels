@@ -9,6 +9,15 @@
     "isHttps": true
   },
   {
+    "name": "365 days TV (576p)",
+    "logo": "https://i.imgur.com/NfnAiTR.png",
+    "country": "",
+    "language": "",
+    "group": "Documentary",
+    "url": "https://fs.uplink.kz/365_dney/mono.m3u8?token=onlinetv",
+    "isHttps": true
+  },
+  {
     "name": "6'eren",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/6%27eren_%26_Kutonen_Logo_2024.svg/960px-6%27eren_%26_Kutonen_Logo_2024.svg.png",
     "country": "",
@@ -594,12 +603,21 @@
     "isHttps": true
   },
   {
+    "name": "Istoriya (576p)",
+    "logo": "https://i.imgur.com/eEjPail.png",
+    "country": "",
+    "language": "",
+    "group": "Documentary",
+    "url": "https://fs.uplink.kz/istoriya/mono.m3u8?token=onlinetv",
+    "isHttps": true
+  },
+  {
     "name": "kabel eins Doku (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Kabel_eins_Doku_Logo_2016.svg/960px-Kabel_eins_Doku_Logo_2016.svg.png",
     "country": "",
     "language": "",
     "group": "Documentary",
-    "url": "https://s6.hopslan.com/dokuX/index.m3u8",
+    "url": "https://wer.hopslan.com/dokuX/index.m3u8",
     "isHttps": true
   },
   {
@@ -1539,6 +1557,15 @@
     "isHttps": true
   },
   {
+    "name": "viju Explore (576p)",
+    "logo": "https://i.imgur.com/EGIpLPu.png",
+    "country": "",
+    "language": "",
+    "group": "Documentary",
+    "url": "https://fs.uplink.kz/viju_explore/mono.m3u8?token=onlinetv",
+    "isHttps": true
+  },
+  {
     "name": "viju Nature (1080p)",
     "logo": "https://i.imgur.com/8BPZ18l.png",
     "country": "",
@@ -1575,30 +1602,12 @@
     "isHttps": true
   },
   {
-    "name": "365 days TV (576p)",
-    "logo": "https://i.imgur.com/NfnAiTR.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "http://stream.mcquack.net/70/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "American Heroes Channel (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png",
     "country": "",
     "language": "",
     "group": "Documentary",
     "url": "http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Animal Planet (Russia) (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "http://stream.mcquack.net/114/index.m3u8",
     "isHttps": false
   },
   {
@@ -1635,6 +1644,15 @@
     "language": "",
     "group": "Documentary",
     "url": "http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub",
+    "isHttps": false
+  },
+  {
+    "name": "CETV-3",
+    "logo": "https://i.imgur.com/nkXzRJ6.png",
+    "country": "",
+    "language": "",
+    "group": "Documentary;Education",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub",
     "isHttps": false
   },
   {
@@ -1773,15 +1791,6 @@
     "isHttps": false
   },
   {
-    "name": "Investigation Discovery (Russia) (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "http://stream.mcquack.net/205/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Investigation Discovery (United States) (1080p) [Geo-blocked]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
     "country": "",
@@ -1806,15 +1815,6 @@
     "language": "",
     "group": "Documentary",
     "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Istoriya (576p)",
-    "logo": "https://i.imgur.com/eEjPail.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "http://s7.merlive.am/History2/index.m3u8",
     "isHttps": false
   },
   {
@@ -1878,15 +1878,6 @@
     "language": "",
     "group": "Documentary",
     "url": "http://88.212.15.50/live/test_dvojka_25p/playlist.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Documentary;Education\",Chemodan TV (1080p)",
-    "logo": "https://i.imgur.com/1WjGN8u.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary;Education",
-    "url": "http://stream.mcquack.net/399/index.m3u8",
     "isHttps": false
   },
   {
@@ -2007,15 +1998,6 @@
     "isHttps": false
   },
   {
-    "name": "Nano (576p)",
-    "logo": "https://i.imgur.com/dYj3XDa.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "http://stream.mcquack.net/419/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Nano HD (1080p)",
     "logo": "https://i.imgur.com/dYj3XDa.png",
     "country": "",
@@ -2106,7 +2088,7 @@
     "isHttps": false
   },
   {
-    "name": "Nauka (Russia) (1080p)",
+    "name": "Nauka (1080p)",
     "logo": "https://i.imgur.com/ZZxzueO.png",
     "country": "",
     "language": "",
@@ -2151,39 +2133,12 @@
     "isHttps": false
   },
   {
-    "name": "Tayny Galaktiki (576p)",
-    "logo": "https://i.imgur.com/fR3abSD.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "http://s7.merlive.am/tainigalaktiki/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "TERRA (1080p)",
+    "name": "TERRA (720p)",
     "logo": "https://i.imgur.com/ZxUjCpF.png",
     "country": "",
     "language": "",
     "group": "Documentary",
-    "url": "http://s7.merlive.am/TerraHD/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Tochka.rf (1080p)",
-    "logo": "https://cdn2.red-media.ru/wp-content/uploads/2016/08/TochkaRF-Logo.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary;Travel",
-    "url": "http://s7.merlive.am/HDLife/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Top Secret (576p)",
-    "logo": "https://i.imgur.com/HM4xy4G.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "http://s7.merlive.am/sovershennosekretno/index.m3u8",
+    "url": "http://31.148.48.15/Terra_HD/index.m3u8",
     "isHttps": false
   },
   {
@@ -2205,30 +2160,12 @@
     "isHttps": false
   },
   {
-    "name": "viju Explore (576p)",
-    "logo": "https://i.imgur.com/EGIpLPu.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "http://stream.mcquack.net/239/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "viju History (576p)",
     "logo": "https://i.imgur.com/FqWkeXb.png",
     "country": "",
     "language": "",
     "group": "Documentary",
     "url": "http://178.124.179.122:8080/HistoryHD/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "viju+ Planet HD (1080p)",
-    "logo": "https://i.imgur.com/9Weqdsk.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "http://stream.mcquack.net/240/index.m3u8",
     "isHttps": false
   }
 ]
