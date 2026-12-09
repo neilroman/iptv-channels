@@ -1260,6 +1260,15 @@
     "isHttps": true
   },
   {
+    "name": "Celeb TV UK (1080p)",
+    "logo": "https://phil.rocks/wp-content/uploads/2026/12/Logo-transparent1.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment;Music",
+    "url": "https://tv.phil.rocks/live/stream.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "CG Entertainment (720p)",
     "logo": "https://i.imgur.com/XeWzy7e.png",
     "country": "",
@@ -3681,6 +3690,15 @@
     "isHttps": true
   },
   {
+    "name": "Mas Network Television (720p)",
+    "logo": "https://i.ytimg.com/vi/5-UGW5zoc48/hqdefault.jpg",
+    "country": "",
+    "language": "",
+    "group": "Entertainment;Music",
+    "url": "https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Mas Talk (1080p)",
     "logo": "https://i.imgur.com/unE2LGz.jpg",
     "country": "",
@@ -3813,15 +3831,6 @@
     "language": "",
     "group": "Entertainment",
     "url": "https://edge.enhdtv.com/8220/index.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Mel Radio TV (360p)",
-    "logo": "https://i.imgur.com/uu8Clh2.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://eu1.servers10.com:8081/8334/index.m3u8",
     "isHttps": true
   },
   {
@@ -6858,15 +6867,6 @@
     "isHttps": true
   },
   {
-    "name": ".red (576p)",
-    "logo": "https://i.imgur.com/GET9Qut.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "http://5.188.159.128:8070/RED/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": ".red HD (1080p)",
     "logo": "https://i.imgur.com/GET9Qut.png",
     "country": "",
@@ -7206,6 +7206,15 @@
     "language": "",
     "group": "Entertainment",
     "url": "http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Diva (1080i)",
+    "logo": "https://i.imgur.com/bgBZgW0.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://92.83.151.161:8808/play/a052/index.m3u8",
     "isHttps": false
   },
   {

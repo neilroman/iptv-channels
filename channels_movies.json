@@ -414,24 +414,6 @@
     "isHttps": true
   },
   {
-    "name": "AXN Black (United States) Romania (576i)",
-    "logo": "https://i.imgur.com/Peo1QiZ.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/axyblack/usergenrxi6s93hs2.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "AXN CEE Romania HD (576i)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "B4U Bhojpuri (1080p)",
     "logo": "https://i.imgur.com/NwOQUDp.png",
     "country": "",
@@ -4005,6 +3987,15 @@
     "isHttps": true
   },
   {
+    "name": "Riah TV (720p)",
+    "logo": "https://riahstudio.github.io/riah-tv/logo-512.png",
+    "country": "",
+    "language": "",
+    "group": "Classic;Comedy;Movies",
+    "url": "https://tv.riahstudio.com/live.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Rodnoe Kino (1080p)",
     "logo": "https://i.imgur.com/H70LxoZ.png",
     "country": "",
@@ -4941,12 +4932,30 @@
     "isHttps": false
   },
   {
+    "name": "AXN Black (United States) Romania (576i)",
+    "logo": "https://i.imgur.com/Peo1QiZ.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://92.83.151.161:8808/play/a053/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "AXN CEE Bulgary",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
     "country": "",
     "language": "",
     "group": "Movies",
     "url": "http://85.11.144.9:4222/AXN",
+    "isHttps": false
+  },
+  {
+    "name": "AXN CEE Romania HD (1080i)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://92.83.151.161:8808/play/a049/index.m3u8",
     "isHttps": false
   },
   {

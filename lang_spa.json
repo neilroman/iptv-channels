@@ -1233,15 +1233,6 @@
     "isHttps": true
   },
   {
-    "name": "Austral TV (1080p)",
-    "logo": "https://i.imgur.com/zgGuCYL.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://stmv3.voxtvhd.com.br/australtv/australtv/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Autentica Television (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/bEJK3RN.png",
     "country": "",
@@ -3384,6 +3375,15 @@
     "isHttps": true
   },
   {
+    "name": "Canal Sur (1080p)",
+    "logo": "https://i.imgur.com/LMoIpU2.jpg",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://canalsur.streamseguro.com/hls/canalsur-master.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Canal Sur 2 (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Canal_Sur_2_-_2017_logo.png/500px-Canal_Sur_2_-_2017_logo.png",
     "country": "",
@@ -3672,12 +3672,12 @@
     "isHttps": true
   },
   {
-    "name": "Casma TV (720p)",
+    "name": "Casma TV (1080p)",
     "logo": "https://i.imgur.com/42aE0nm.jpeg",
     "country": "",
     "language": "",
     "group": "General",
-    "url": "https://live-evg7.tv360.bitel.com.pe/bitel/casmatvSRT-TRA/playlist.m3u8",
+    "url": "https://micanal.ovh/livestreams/349.MH2YEGDCHBVR.m3u8",
     "isHttps": true
   },
   {
@@ -4173,6 +4173,15 @@
     "language": "",
     "group": "General",
     "url": "https://movil.ejeserver.com/live/cncbuga.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "CNC Cajamarca (1080p)",
+    "logo": "https://i.imgur.com/l9OJjoT.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://7.innovatestream.pe:19360/cnctv/cnctv.m3u8",
     "isHttps": true
   },
   {
@@ -4770,15 +4779,6 @@
     "isHttps": true
   },
   {
-    "name": "Curiquingue TV (720p)",
-    "logo": "https://i.imgur.com/oukGx28.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://video2.lhdserver.es/pjtv/live.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Curro Jimenez",
     "logo": "https://i.imgur.com/e3biTY5.png",
     "country": "",
@@ -5229,6 +5229,24 @@
     "isHttps": true
   },
   {
+    "name": "Ecua Stereo Radio TV (720p)",
+    "logo": "https://i.imgur.com/tnFZY5O.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "https://video.misistemareseller.com:3027/live/ecuastereotvlive.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Ecuador TV (1080p)",
+    "logo": "https://i.imgur.com/hj6EYwe.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "EcuaMundo Radio TV (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/EMe5oWn.jpg",
     "country": "",
@@ -5424,15 +5442,6 @@
     "language": "",
     "group": "General",
     "url": "https://edgectc.com/CANAL7_MZA/index.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "El Sol Network TV (1080p)",
-    "logo": "https://i.imgur.com/TIH3zlP.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "https://tv.wracanal10.com:3025/live/elsoltvlive.m3u8",
     "isHttps": true
   },
   {
@@ -6801,15 +6810,6 @@
     "language": "",
     "group": "General",
     "url": "https://tv.centaurychile.com/imperial/streams/EnCyCiwNLsqEQ2kv2852222720686498.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Imperio TV Canal 6 (720p)",
-    "logo": "https://i.imgur.com/NrsNljx.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://live21.bozztv.com/akamaissh101/ssh101/imperiotvcanal6/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -8442,15 +8442,6 @@
     "isHttps": true
   },
   {
-    "name": "Majestad Television (720p)",
-    "logo": "https://i.imgur.com/d1GWRnm.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://videoserver.tmcreativos.com:19360/majestadtv/majestadtv.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Majestad TV (480p) [Not 24/7]",
     "logo": "https://i.imgur.com/BJhrvtL.png",
     "country": "",
@@ -8583,6 +8574,15 @@
     "language": "",
     "group": "Music",
     "url": "https://vivo.solumedia.com:19360/masfm/masfm.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Mas Network Television (720p)",
+    "logo": "https://i.ytimg.com/vi/5-UGW5zoc48/hqdefault.jpg",
+    "country": "",
+    "language": "",
+    "group": "Entertainment;Music",
+    "url": "https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8",
     "isHttps": true
   },
   {
@@ -8862,15 +8862,6 @@
     "language": "",
     "group": "General",
     "url": "https://mgvchannel21-ioriver-cdn.encoders.immergo.tv/master.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Mel Radio TV (360p)",
-    "logo": "https://i.imgur.com/uu8Clh2.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://eu1.servers10.com:8081/8334/index.m3u8",
     "isHttps": true
   },
   {
@@ -9855,6 +9846,15 @@
     "isHttps": true
   },
   {
+    "name": "Nortvision (720p)",
+    "logo": "https://i.imgur.com/MLzcPgT.jpg",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://server.asilivehd.com/live/nortvisi.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Noticias 16 (720p) [Not 24/7]",
     "logo": "",
     "country": "",
@@ -10212,6 +10212,15 @@
     "language": "",
     "group": "Culture",
     "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Oromar TV (720p)",
+    "logo": "https://oromartv.com/images/OTV400.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://stream.oromar.tv/hls/oromartv_hi/index.m3u8",
     "isHttps": true
   },
   {
@@ -11997,6 +12006,15 @@
     "isHttps": true
   },
   {
+    "name": "Radio Online EC (720p)",
+    "logo": "https://i.imgur.com/mZUtvkW.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "https://video.compuwebecuador.com:3672/live/onlineeclive.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Radio Panoramica (720p)",
     "logo": "https://cdn.m3u.cl/logo/1502_Radio_Panoramica.png",
     "country": "",
@@ -12048,6 +12066,15 @@
     "language": "",
     "group": "Undefined",
     "url": "https://panel.tvstream.cl:1936/8046/8046/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Radio Rocafuerte TV (1080p)",
+    "logo": "https://i.imgur.com/GPoIN7H.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8",
     "isHttps": true
   },
   {
@@ -14220,16 +14247,7 @@
     "isHttps": true
   },
   {
-    "name": "Telecosta (Ecuador)",
-    "logo": "https://i.imgur.com/1DqLy8H.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://telecosta.botlife.app/memfs/6ba9dc9a-aff4-4e4e-9466-a9f0c714b60b.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Telecosta (Guatemala) (720p)",
+    "name": "Telecosta (720p)",
     "logo": "https://www.telecostaescuintla.com/gallery_gen/f57408fa00aca6d969248be4b56b48e6.png",
     "country": "",
     "language": "",
@@ -15606,15 +15624,6 @@
     "isHttps": true
   },
   {
-    "name": "TV Cisne (1080p)",
-    "logo": "https://i.imgur.com/xIuFSnx.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://video2.lhdserver.es/tvcisne/live.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "TV Color Canal 36 (720p)",
     "logo": "https://i.imgur.com/QJW6khK.jpg",
     "country": "",
@@ -16287,6 +16296,15 @@
     "language": "",
     "group": "General",
     "url": "https://srt.tvdatta.com/tvenlinea/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "TVGE Internacional (720p)",
+    "logo": "https://i.imgur.com/nwaiGER.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://rpn.bozztv.com/ses/tvge/tvge.smil/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -19269,21 +19287,12 @@
     "isHttps": false
   },
   {
-    "name": "Ecuador TV (1080p)",
-    "logo": "https://i.imgur.com/hj6EYwe.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://45.224.97.181:9999/EcuadorTV/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Ecuavisa (1080p)",
     "logo": "https://i.imgur.com/Hl5wowk.png",
     "country": "",
     "language": "",
     "group": "General",
-    "url": "http://45.171.108.253:8888/ECUAVISA/index.m3u8",
+    "url": "http://186.33.57.100:8000/play/a2cl/index.m3u8",
     "isHttps": false
   },
   {
@@ -19670,7 +19679,7 @@
     "country": "",
     "language": "",
     "group": "General",
-    "url": "http://45.224.97.181:9999/Gamavision/index.m3u8",
+    "url": "http://181.78.211.244:8000/play/a0a2/index.m3u8",
     "isHttps": false
   },
   {
@@ -19968,15 +19977,6 @@
     "language": "",
     "group": "Music",
     "url": "http://187.102.210.46/KARIBENA/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "KCHTV (1080p)",
-    "logo": "https://i.imgur.com/CwQmZm7.jpeg",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://iptv.kchtv.video.makrodigital.com:8081/kchtv/iptv/playlist.m3u8",
     "isHttps": false
   },
   {
@@ -20511,15 +20511,6 @@
     "isHttps": false
   },
   {
-    "name": "Oromar TV (1080p)",
-    "logo": "https://oromartv.com/images/OTV400.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://45.224.97.181:9999/Oromar/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Ovacion TV (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/7Xndgxk.png",
     "country": "",
@@ -20822,7 +20813,7 @@
     "country": "",
     "language": "",
     "group": "General",
-    "url": "http://45.171.108.253:8888/RTS/index.m3u8",
+    "url": "http://186.33.57.100:8000/play/a19l/index.m3u8",
     "isHttps": false
   },
   {
@@ -20831,7 +20822,7 @@
     "country": "",
     "language": "",
     "group": "News",
-    "url": "http://45.224.97.181:9999/RTU/index.m3u8",
+    "url": "http://186.33.57.100:8000/play/a22c/index.m3u8",
     "isHttps": false
   },
   {
@@ -21101,7 +21092,7 @@
     "country": "",
     "language": "",
     "group": "General",
-    "url": "http://45.224.97.181:9999/TC/index.m3u8",
+    "url": "http://186.33.57.100:8000/play/a2bd/index.m3u8",
     "isHttps": false
   },
   {
@@ -21155,7 +21146,7 @@
     "country": "",
     "language": "",
     "group": "General",
-    "url": "http://45.171.108.253:8888/TELEAMAZONAS/index.m3u8",
+    "url": "http://45.224.97.181:9999/Teleamazonas/index.m3u8",
     "isHttps": false
   },
   {
@@ -21722,7 +21713,7 @@
     "country": "",
     "language": "",
     "group": "General",
-    "url": "http://45.224.97.181:9999/TVC/index.m3u8",
+    "url": "http://186.33.57.100:8000/play/a19k/index.m3u8",
     "isHttps": false
   },
   {
@@ -22029,15 +22020,6 @@
     "language": "",
     "group": "Undefined",
     "url": "http://45.170.130.224:8000/play/a025/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "VitoTVO (1080p)",
-    "logo": "https://i.imgur.com/QoJ2gD0.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "http://iptv.vitotvo.video.makrodigital.com:8081/vitotvo/iptv/playlist.m3u8",
     "isHttps": false
   },
   {
