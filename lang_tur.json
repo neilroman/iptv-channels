@@ -189,12 +189,12 @@
     "isHttps": true
   },
   {
-    "name": "Beyaz TV (720p) [Not 24/7]",
+    "name": "Beyaz TV (1080p)",
     "logo": "https://i.imgur.com/uykIdML.png",
     "country": "",
     "language": "",
     "group": "Undefined",
-    "url": "https://mn-nl.mncdn.com/blutv_beyaztv2/live.m3u8",
+    "url": "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8",
     "isHttps": true
   },
   {
@@ -1293,6 +1293,15 @@
     "language": "",
     "group": "Undefined",
     "url": "https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Trabzon Buyuksehir Belediyesi TV",
+    "logo": "https://tbbweb.tv/img/logo.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "https://tv191.radyotelekom.com.tr:3612/stream/play.m3u8",
     "isHttps": true
   },
   {

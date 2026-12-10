@@ -2889,12 +2889,12 @@
     "isHttps": true
   },
   {
-    "name": "Euronews Russian (1080p)",
+    "name": "Euronews Russian (720p)",
     "logo": "https://i.imgur.com/8t9mdg9.png",
     "country": "",
     "language": "",
     "group": "News",
-    "url": "https://stream8.cinerama.uz/1024/tracks-v1a1/mono.m3u8",
+    "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8",
     "isHttps": true
   },
   {
@@ -4905,15 +4905,6 @@
     "isHttps": true
   },
   {
-    "name": "Mir 24 (1080p)",
-    "logo": "https://i.imgur.com/dj9c8Yd.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "https://stream8.cinerama.uz/1219/tracks-v1a1/mono.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Miracle Channel (1080p)",
     "logo": "https://i.imgur.com/yrt7Rw9.png",
     "country": "",
@@ -5994,15 +5985,6 @@
     "isHttps": true
   },
   {
-    "name": "O'zbekiston 24 (1080p)",
-    "logo": "https://i.imgur.com/VRFhKbw.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "https://stream8.cinerama.uz/1011/tracks-v1a1/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "OAN Plus (1080p)",
     "logo": "https://i.imgur.com/T9VhMAD.png",
     "country": "",
@@ -6054,15 +6036,6 @@
     "language": "",
     "group": "News",
     "url": "https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Onda 15 TV (224p)",
-    "logo": "https://i.imgur.com/mUrZz9O.png",
-    "country": "",
-    "language": "",
-    "group": "Music;News",
-    "url": "https://cloudvideo.servers10.com:8081/8034/index.m3u8",
     "isHttps": true
   },
   {
@@ -6881,7 +6854,7 @@
     "country": "",
     "language": "",
     "group": "News",
-    "url": "https://stream8.cinerama.uz/1021/tracks-v1a1/mono.m3u8",
+    "url": "https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8",
     "isHttps": true
   },
   {
@@ -8046,15 +8019,6 @@
     "isHttps": true
   },
   {
-    "name": "UzReport TV (1080p)",
-    "logo": "https://i.imgur.com/Bch2RHc.jpg",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "https://stream8.cinerama.uz/1015/tracks-v1a1/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "V6 News (576p)",
     "logo": "https://dtil.tmsimg.com/assets/s144047_ld_h15_aa.png?lock=720x540",
     "country": "",
@@ -9159,6 +9123,15 @@
     "language": "",
     "group": "News",
     "url": "http://103.250.28.74:8000/play/a04u/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Mir 24 (1080p)",
+    "logo": "https://i.imgur.com/dj9c8Yd.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8",
     "isHttps": false
   },
   {
