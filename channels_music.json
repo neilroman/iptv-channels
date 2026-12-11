@@ -1143,21 +1143,21 @@
     "isHttps": true
   },
   {
-    "name": "EcuaMundo Radio TV (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/EMe5oWn.jpg",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "https://pacific.direcnode.com:3353/live/ecuamundotvlive.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "El Radio 9090 FM (480p)",
     "logo": "https://www.9090.fm/images/logo.png",
     "country": "",
     "language": "",
     "group": "Music",
     "url": "https://9090video.mobtada.com/hls/stream.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "El Sol Network TV",
+    "logo": "https://i.imgur.com/TIH3zlP.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "https://streamtv.wnetwork.app/elsolnetworktv.m3u8",
     "isHttps": true
   },
   {
@@ -1266,15 +1266,6 @@
     "language": "",
     "group": "Music",
     "url": "https://stream.farra.com.py/live/farra_low.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Fiesta TV",
-    "logo": "https://i.imgur.com/42wImV2.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "https://panelvideo1.intermediahost.co:3286/live/ruzfpkqklive.m3u8",
     "isHttps": true
   },
   {
@@ -1413,7 +1404,7 @@
     "isHttps": true
   },
   {
-    "name": "Galaxy TV (720p) [Not 24/7]",
+    "name": "Galaxy TV (Uganda) (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/P5OABe5.png",
     "country": "",
     "language": "",
@@ -1968,15 +1959,6 @@
     "language": "",
     "group": "Music",
     "url": "https://oracle.streaminghd.cl/8126/8126/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "La Hermandad Salsera (1080p) [Not 24/7]",
-    "logo": "https://i.imgur.com/7Wlt6bc.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "https://streamlov.alsolnet.com/hermandadsalsera/live/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -3636,6 +3618,15 @@
     "isHttps": true
   },
   {
+    "name": "Punto Rojo Radio (1080p)",
+    "logo": "https://i.imgur.com/x98pulH.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "https://video.makrodigital.com/radiopuntorojo/radiopuntorojo/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Q-Music (1080p)",
     "logo": "https://i.imgur.com/VX5e9Xt.png",
     "country": "",
@@ -3696,6 +3687,15 @@
     "language": "",
     "group": "Music",
     "url": "https://live.creacast.com/radio21/smil:radio21.smil/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Radio Alegria 98.5 FM",
+    "logo": "https://i.imgur.com/N00aS3x.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "https://video.compuwebecuador.com:3844/stream/play.m3u8",
     "isHttps": true
   },
   {
@@ -3903,15 +3903,6 @@
     "language": "",
     "group": "Music",
     "url": "https://radiolive.trm.md:8001/hls_rmm/muzical.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Radio Monumental TV (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/a97MaV2.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "https://cloud37.ecuatel.com/monumentaltv/live/manifest.m3u8",
     "isHttps": true
   },
   {
@@ -4155,6 +4146,15 @@
     "language": "",
     "group": "Music",
     "url": "https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist_video.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Radionica (720p)",
+    "logo": "https://i.imgur.com/fMThEZ2.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "https://streaming.rtvc.gov.co/TV_Radionica_live/live-750/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -6531,6 +6531,33 @@
     "language": "",
     "group": "Music",
     "url": "http://54.36.110.140/live3/live3.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Memorias del Corazon (1080p)",
+    "logo": "https://i.imgur.com/sVLDzzM.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "http://190.60.41.52:25000/play/a051/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Memorias TV Classic (1080p)",
+    "logo": "https://i.imgur.com/tLTQLnv.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "http://190.60.41.52:25000/play/a050/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Memorias TV Tropical (1080p)",
+    "logo": "https://i.imgur.com/Y9GFDcV.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "http://190.60.41.52:25000/play/a055/index.m3u8",
     "isHttps": false
   },
   {
