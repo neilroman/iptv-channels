@@ -117,15 +117,6 @@
     "isHttps": true
   },
   {
-    "name": "12tv (1080p)",
-    "logo": "https://i.imgur.com/VSTgXsh.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://cloud.streamingconnect.tv/hls/12tv/12tv2.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "13 Festival (1080p)",
     "logo": "https://i.imgur.com/Ymk6j5o.png",
     "country": "",
@@ -393,15 +384,6 @@
     "language": "",
     "group": "News",
     "url": "https://fs.uplink.kz/24KZ/mono.m3u8?token=onlinetv",
-    "isHttps": true
-  },
-  {
-    "name": "28 kanala",
-    "logo": "https://i.imgur.com/DyvK28q.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://streaming.28kanala.eus/hls/z.m3u8",
     "isHttps": true
   },
   {
@@ -3163,7 +3145,7 @@
     "logo": "https://i.imgur.com/geVZYUA.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://cloudvideo.servers10.com:8081/8108/index.m3u8",
     "isHttps": true
   },
@@ -3474,21 +3456,12 @@
     "isHttps": true
   },
   {
-    "name": "Ahora TV (Dominican Republic) (1080p) [Not 24/7]",
+    "name": "Ahora TV (1080p) [Not 24/7]",
     "logo": "https://i.imgur.com/dyJyuXc.png",
     "country": "",
     "language": "",
     "group": "General",
     "url": "https://stream.haislin.com/ahoratv/index.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Ahora TV (Spain)",
-    "logo": "https://i.imgur.com/pJjzVb2.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8",
     "isHttps": true
   },
   {
@@ -5013,42 +4986,6 @@
     "isHttps": true
   },
   {
-    "name": "America Estereo Guayaquil (360p)",
-    "logo": "https://i.imgur.com/gUqKymM.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://video.makrodigital.com/americaestereoguayaquil/americaestereoguayaquil/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "America Estereo Ibarra (720p)",
-    "logo": "https://i.imgur.com/gUqKymM.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://video.makrodigital.com/americaestereoibarra/americaestereoibarra/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "America Estereo Quito (1080p)",
-    "logo": "https://i.imgur.com/gUqKymM.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://video.makrodigital.com/americaestereoquito/americaestereoquito/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "America Estereo Tulcan (614p)",
-    "logo": "https://i.imgur.com/gUqKymM.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://video.makrodigital.com/americaestereotulcan/americaestereotulcan/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "America Internacional (720p)",
     "logo": "https://i.imgur.com/4ZTKAGd.png",
     "country": "",
@@ -5379,15 +5316,6 @@
     "language": "",
     "group": "General",
     "url": "https://livesg1.rtva.hiway.media/11a6d6f4-ee13-47c7-9c27-7313cf5424e2/manifest.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Andromeda",
-    "logo": "https://i.imgur.com/6ot2lmd.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "https://jmp2.uk/plu-6850335b5965a2fd49f7e36d.m3u8",
     "isHttps": true
   },
   {
@@ -5838,15 +5766,6 @@
     "language": "",
     "group": "General",
     "url": "https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Antena Uno Radiovideo (360p)",
-    "logo": "https://i.imgur.com/PCN6iZJ.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://tvdatta.com:3578/live/antenaunolive.m3u8",
     "isHttps": true
   },
   {
@@ -6396,15 +6315,6 @@
     "language": "",
     "group": "General",
     "url": "https://ncdn.telewebion.ir/ara/live/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Arabi TV (1080p)",
-    "logo": "https://i.ibb.co/9Vp9Ghg/LOGO-WEB-ARABI-TV-3.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://streamtv2.elitecomunicacion.cloud:3628/live/arabitv2025live.m3u8",
     "isHttps": true
   },
   {
@@ -9733,7 +9643,7 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Logotip_betev%C3%A9.svg/960px-Logotip_betev%C3%A9.svg.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/1_vfibi2fe/protocol/https/format/applehttp/a.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0",
     "isHttps": true
   },
@@ -11826,15 +11736,6 @@
     "isHttps": true
   },
   {
-    "name": "Cadena Elite (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/3yeGDTP.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "https://cloudvideo.servers10.com:8081/8004/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Cadena TV (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/stvzqzd.png",
     "country": "",
@@ -12199,7 +12100,7 @@
     "logo": "https://i.imgur.com/ojQ6wzX.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://ventdelnord.tv:8080/escala/directe.m3u8",
     "isHttps": true
   },
@@ -12591,15 +12492,6 @@
     "isHttps": true
   },
   {
-    "name": "Canal 25 TV (1080p)",
-    "logo": "https://i.imgur.com/p6YA5k0.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://limited49.todostreaming.es/live/tvbarbastro-livestream.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Canal 26 (Argentina) (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/500px-Canal_26_logo_%282022%29.svg.png",
     "country": "",
@@ -12748,7 +12640,7 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Logo_Canal_33_Madrid_2025.jpg/960px-Logo_Canal_33_Madrid_2025.jpg",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8",
     "isHttps": true
   },
@@ -12811,7 +12703,7 @@
     "logo": "https://i.imgur.com/t3O3O9M.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://5924d3ad0efcf.streamlock.net/canal4/canal4live/playlist.m3u8",
     "isHttps": true
   },
@@ -12847,7 +12739,7 @@
     "logo": "https://i.imgur.com/Egymir4.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://videoserver.tmcreativos.com:19360/hkbpjryheu/hkbpjryheu.m3u8",
     "isHttps": true
   },
@@ -12867,15 +12759,6 @@
     "language": "",
     "group": "Undefined",
     "url": "https://5e50264bd6766.streamlock.net/canal442/videocanal442/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Canal 45 (576p)",
-    "logo": "https://i.imgur.com/yEfSnGt.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://nlb1-live.emitstream.com/hls/625csn5et2iszm9oze65/master.m3u8",
     "isHttps": true
   },
   {
@@ -12966,15 +12849,6 @@
     "language": "",
     "group": "General",
     "url": "https://canal.mediaserver.com.co/live/telemorisco.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Canal 56 (576p) [Not 24/7]",
-    "logo": "https://i.imgur.com/pwRVbCz.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://videos.canal56.com/directe/stream/index.m3u8",
     "isHttps": true
   },
   {
@@ -13293,15 +13167,6 @@
     "isHttps": true
   },
   {
-    "name": "Canal C (720p)",
-    "logo": "https://i.imgur.com/0ff3XdX.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://edge.teveo.net/live/AeABOlYHoQDRhjDuzE8yZuPnxYgy8KguQj3-RcKWFrJe5mP5_c8G23Jd-F0S87B3iFD1wUWAna7a3xsv51YUYPQdL1TbVkViD4q-usyf3VZoGdqRlA/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Canal C del Zulia (1080p)",
     "logo": "https://i.imgur.com/ew44KOZ.png",
     "country": "",
@@ -13317,15 +13182,6 @@
     "language": "",
     "group": "General",
     "url": "https://movil.ejeserver.com/live/calimatv.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Canal Cartagena (1080p)",
-    "logo": "https://i.imgur.com/1GSOBQO.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://edge.teveo.net/live/AeABZ8RuZMgANNctBwFHTmmkz-S1iw7OR8vjN8_sLs6rY0NNJ4IBRBcHqXbiMICuHVQBMuAXmnuHkdwJT8Z4lkjMI6rXEuefPfFSAxl80xK2Eo5ALA/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -13414,7 +13270,7 @@
     "logo": "https://i.imgur.com/uWhVKL3.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "Religious",
     "url": "https://nlb2-live.emitstream.com/hls/5i3pxfuz4az356yu22ij/master.m3u8",
     "isHttps": true
   },
@@ -13450,7 +13306,7 @@
     "logo": "https://i.imgur.com/0WrKIxm.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://secure5.todostreaming.es/live/division-alm.m3u8",
     "isHttps": true
   },
@@ -13974,15 +13830,6 @@
     "language": "",
     "group": "Sports",
     "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=126394448",
-    "isHttps": true
-  },
-  {
-    "name": "CanalCosta (1080p)",
-    "logo": "https://i.imgur.com/ap4FmYb.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -15319,7 +15166,7 @@
   },
   {
     "name": "Celeb TV UK (1080p)",
-    "logo": "https://phil.rocks/wp-content/uploads/2026/12/Logo-transparent1.png",
+    "logo": "https://phil.rocks/wp-content/uploads/2026/12/Celeb-TV-UK-IPTV.png",
     "country": "",
     "language": "",
     "group": "Entertainment;Music",
@@ -18648,15 +18495,6 @@
     "isHttps": true
   },
   {
-    "name": "Costa Noroeste TV (1080p) [Not 24/7]",
-    "logo": "https://i.imgur.com/iM9AN6Z.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://limited31.todostreaming.es/live/noroestetv-livestream.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Costa Rica Channel (576p) [Not 24/7]",
     "logo": "https://i.imgur.com/N4pFVVF.png",
     "country": "",
@@ -18906,15 +18744,6 @@
     "language": "",
     "group": "Undefined",
     "url": "https://jmp2.uk/plu-5e94cd036cc69d0007e8a1ba.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Cristiaccion Plus (720p)",
-    "logo": "https://i.imgur.com/bfVfNsw.png",
-    "country": "",
-    "language": "",
-    "group": "Religious",
-    "url": "https://edge.teveo.net/live/AeABXf-PqpGyr88FNcEJ8K1kRJ7q9_7ogXmjYN1fPNUHaVjK5j7lvpclUoaWvsvbir0EDXPiv-kOY3XcB1isVvsBzDRsRpVm3bV86-K9A6mmpw2RsQ/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -22770,20 +22599,11 @@
     "isHttps": true
   },
   {
-    "name": "ElCanal.co (720p)",
-    "logo": "https://i.imgur.com/gSZcZO5.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://edge.teveo.net/live/AeABskqaIsX1WZKZS3r45zTVRuvVFlIj3DyBnnUwbuU4zTF2AeO8WR7LUmMWN1uQvJ40x8117Npbd9NnklFPpzNXIENSbFHRowiangOw2pQiIc6lmg/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Elche 7 TV (576p)",
     "logo": "https://i.imgur.com/tjI0dLx.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://elche7tv.gestec-video.com/hls/canal2.m3u8",
     "isHttps": true
   },
@@ -23557,7 +23377,7 @@
     "logo": "https://i.imgur.com/rMAB720.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://cloudvideo.servers10.com:8081/8022/index.m3u8",
     "isHttps": true
   },
@@ -23586,15 +23406,6 @@
     "language": "",
     "group": "Entertainment",
     "url": "https://estrellatv-oando.amagi.tv/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "EsTuTele (720p)",
-    "logo": "https://i.imgur.com/bsAbcmC.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://cloud.streamingconnect.tv/hls/estutele/estutele.m3u8",
     "isHttps": true
   },
   {
@@ -25416,15 +25227,6 @@
     "isHttps": true
   },
   {
-    "name": "FM Mundo (1080p)",
-    "logo": "https://i.imgur.com/1nNnYQO.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "FM Plus TV (720p)",
     "logo": "https://i.imgur.com/1UokOyN.png",
     "country": "",
@@ -25573,7 +25375,7 @@
     "logo": "https://images.open-epg.com/18748363.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "Cooking",
     "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8",
     "isHttps": true
   },
@@ -26484,15 +26286,6 @@
     "language": "",
     "group": "Entertainment",
     "url": "https://toonixhls.wns.live/hls/stream.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "FXM (1080p)",
-    "logo": "https://cdn1.edgedatg.com/aws/v2/fxnow/Config/video/9416865/8be9fa5d44c8ad685559379159e28ae9/284x160-Q75_8be9fa5d44c8ad685559379159e28ae9.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODEiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M182Xzc1XzEzMzkiLCJ0cyI6MTc5NjkzMjYyODYzM30",
     "isHttps": true
   },
   {
@@ -27706,7 +27499,7 @@
     "logo": "https://i.imgur.com/eaLIJzK.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://zuzenean.goienamedia.eus/goiena-telebista.m3u8",
     "isHttps": true
   },
@@ -29529,6 +29322,15 @@
     "isHttps": true
   },
   {
+    "name": "HLCG-DTV",
+    "logo": "https://i.imgur.com/ABdmZMc.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "HLCN-DTV (1080p)",
     "logo": "https://i.imgur.com/wmGJgYh.png",
     "country": "",
@@ -30371,7 +30173,7 @@
     "country": "",
     "language": "",
     "group": "General",
-    "url": "https://directo.huelvatv.com/memfs/0dec2061-5983-4369-95c7-3636aa08975b.m3u8",
+    "url": "https://directo.huelvatv.com/memfs/fea7d645-d064-45ca-ae1e-31e4fdde255c.m3u8",
     "isHttps": true
   },
   {
@@ -31122,15 +30924,6 @@
     "isHttps": true
   },
   {
-    "name": "Imas TV (1080p) [Not 24/7]",
-    "logo": "https://i.imgur.com/a9hgTmM.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://secure3.todostreaming.es/live/imastv-livestream.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Imedi TV (1080p)",
     "logo": "https://i.imgur.com/94hNyxZ.png",
     "country": "",
@@ -31641,15 +31434,6 @@
     "language": "",
     "group": "General",
     "url": "https://interalmeria.tv/directo/live.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Intercomarcal TV (576p) [Not 24/7]",
-    "logo": "https://i.imgur.com/KLPSnAT.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://streamingtvi.gestec-video.com/hls/tvixa.m3u8",
     "isHttps": true
   },
   {
@@ -35550,15 +35334,6 @@
     "isHttps": true
   },
   {
-    "name": "La Nueva Radio TV 97.7 (1080p)",
-    "logo": "https://i.imgur.com/19FN4Lp.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://sv72.ecuaradiotv.net/lanuevatv/live/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "La Nuova TV (1080p)",
     "logo": "https://i.imgur.com/OHMv86A.png",
     "country": "",
@@ -35635,7 +35410,7 @@
     "logo": "https://static.wikia.nocookie.net/logopedia/images/8/8d/La_S%C3%A9ptima_2026_II.svg/revision/latest?cb=20261106050649",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://cache2.zapitv.com/live/eds_c2/la_septima/dash_live_ez/la_septima.mpd",
     "isHttps": true
   },
@@ -35898,15 +35673,6 @@
     "language": "",
     "group": "General",
     "url": "https://cdn.streamlane.tv/hls/ltv/master.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Lancelot TV (404p)",
-    "logo": "https://i.imgur.com/RlzVIJP.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://5c0956165db0b.streamlock.net:8090/directo/_definst_/lancelot.television/master.m3u8",
     "isHttps": true
   },
   {
@@ -37342,7 +37108,7 @@
   },
   {
     "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Movies\",Warner TV Asia (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c9/WarnerTV_2021.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "country": "",
     "language": "",
     "group": "Movies",
@@ -38529,33 +38295,6 @@
     "isHttps": true
   },
   {
-    "name": "like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36\" group-title=\"Movies\",CineMaraton",
-    "logo": "https://i.imgur.com/BY8UZa0.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "https://dokagents.site/live/cinemaraton/mono.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36\" group-title=\"Outdoor\",Digi Animal World",
-    "logo": "https://i.imgur.com/LUvGjAz.png",
-    "country": "",
-    "language": "",
-    "group": "Outdoor",
-    "url": "https://dokagents.site/live/digianimalw/mono.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36\" group-title=\"Undefined\",Digi Life",
-    "logo": "https://i.imgur.com/YhKpUkd.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://dokagents.site/live/digilife/mono.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0\" group-title=\"News\",Antena 3 CNN (1080p)",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/8/82/Antena_3_CNN_2022_v1.png/revision/latest/scale-to-width-down/512",
     "country": "",
@@ -38970,33 +38709,6 @@
     "isHttps": true
   },
   {
-    "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"Comedy\",Prima Comedy",
-    "logo": "https://static.wikia.nocookie.net/tvfanon6528/images/c/c6/Prima_Comedy_%282022-.n.v.%29.png",
-    "country": "",
-    "language": "",
-    "group": "Comedy",
-    "url": "https://dokagents.site/live/primacomedy/mono.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"General\",Digi World (576i)",
-    "logo": "https://i.imgur.com/pGICS9K.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://dokagents.site/live/digiworld/mono.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"Movies\",Pro Cinema (576i)",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "https://dokagents.site/live/procinema/mono.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "like Gecko) Chrome/77.0.3865.90 Safari/537.36\" group-title=\"Entertainment\",Nos Isla TV (1080p) [Not 24/7]",
     "logo": "https://i.imgur.com/sH7ZkPx.png",
     "country": "",
@@ -39078,6 +38790,15 @@
     "isHttps": true
   },
   {
+    "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",Canal Terrassa (1080p)",
+    "logo": "https://i.imgur.com/5fc5ZyI.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://ingest2-video.streaming-pro.com/canalterrassa/stream/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",etv (1080p)",
     "logo": "https://i.imgur.com/Waf1SOq.png",
     "country": "",
@@ -39114,12 +38835,12 @@
     "isHttps": true
   },
   {
-    "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",Tele 7 (720p)",
-    "logo": "https://i.imgur.com/JcuV9ZE.png",
+    "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",RTVC Cardedeu (1080p)",
+    "logo": "https://i.imgur.com/rrCJyza.png",
     "country": "",
     "language": "",
     "group": "General",
-    "url": "https://ingest2-video.streaming-pro.com/tele7_ABR/stream/playlist.m3u8",
+    "url": "https://liveingesta118.cdnmedia.tv/cardedeutvlive/smil:live.smil/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -39150,66 +38871,30 @@
     "isHttps": true
   },
   {
+    "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",TV Costa Brava (1080p)",
+    "logo": "https://i.imgur.com/i6EnVZa.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://liveingesta318.cdnmedia.tv/costabravatvlive/smil:live.smil/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",TV L'Hospitalet (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Logotip_TV_L%27H.svg/960px-Logotip_TV_L%27H.svg.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://liveingesta318.cdnmedia.tv/tvhospitaletlive/smil:tvhospitalet.smil/playlist.m3u8?DVR=",
+    "isHttps": true
+  },
+  {
     "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",TV Sabadell-Valles (1080p)",
     "logo": "https://i.imgur.com/fSTsGbG.png",
     "country": "",
     "language": "",
     "group": "General",
     "url": "https://ingest1-video.streaming-pro.com/canaltaronja/sabadell/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"News\",BDN (1080p)",
-    "logo": "https://i.imgur.com/ktasO33.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "https://liveingesta318.cdnmedia.tv/badalonatvlive/smil:live.smil/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Undefined\",Canal Terrassa (1080p)",
-    "logo": "https://i.imgur.com/5fc5ZyI.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://ingest2-video.streaming-pro.com/canalterrassa/stream/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Undefined\",RTVC Cardedeu (1080p)",
-    "logo": "https://i.imgur.com/rrCJyza.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://liveingesta118.cdnmedia.tv/cardedeutvlive/smil:live.smil/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Undefined\",TV Costa Brava (1080p)",
-    "logo": "https://i.imgur.com/i6EnVZa.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://liveingesta318.cdnmedia.tv/costabravatvlive/smil:live.smil/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Undefined\",TV L'Hospitalet (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Logotip_TV_L%27H.svg/960px-Logotip_TV_L%27H.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://liveingesta318.cdnmedia.tv/tvhospitaletlive/smil:tvhospitalet.smil/playlist.m3u8?DVR=",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Undefined\",VOTV (1080p)",
-    "logo": "https://i.imgur.com/1g2Z64L.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://ingest2-video.streaming-pro.com/votv/streaming_web/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -45522,21 +45207,21 @@
     "isHttps": true
   },
   {
-    "name": "NatureTime (1080p)",
-    "logo": "https://i.imgur.com/72JmyjM.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "NatureTime AU (1080p)",
     "logo": "https://i.imgur.com/72JmyjM.png",
     "country": "",
     "language": "",
     "group": "Documentary",
     "url": "https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "NatureTime BR (720p)",
+    "logo": "https://i.imgur.com/72JmyjM.png",
+    "country": "",
+    "language": "",
+    "group": "Documentary",
+    "url": "https://jmp2.uk/plu-681ba2ad93d3d19bcab47433.m3u8",
     "isHttps": true
   },
   {
@@ -51921,15 +51606,6 @@
     "isHttps": true
   },
   {
-    "name": "Pirineus TV",
-    "logo": "https://i.imgur.com/8b5znGY.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://s121.ipcamlive.com/streams/79kaqwjr2vmz4enfw/stream.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Pitaara (1080p)",
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PITAARA/images/LOGO_HD/image.png",
     "country": "",
@@ -53825,7 +53501,7 @@
     "country": "",
     "language": "",
     "group": "Undefined",
-    "url": "https://jmp2.uk/plu-64be745340962900080b55e7.m3u8",
+    "url": "https://jmp2.uk/plu-6245c03922d9d4000760d205.m3u8",
     "isHttps": true
   },
   {
@@ -55453,7 +55129,7 @@
     "logo": "https://i.imgur.com/amgBFmH.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://limited12.todostreaming.es/live/ptvcantabria-livestream.m3u8",
     "isHttps": true
   },
@@ -55462,7 +55138,7 @@
     "logo": "https://i.imgur.com/jFg9dGO.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://cloud.fastchannel.es/mic/manifiest/populartvrm.m3u8",
     "isHttps": true
   },
@@ -56227,7 +55903,7 @@
     "logo": "https://i.imgur.com/4eZYIX1.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://streamer.zapitv.com/PTV-malaga/index.m3u8",
     "isHttps": true
   },
@@ -56371,7 +56047,7 @@
     "logo": "https://i.imgur.com/i9tsnhD.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://bit.controlstreams.com:5443/LiveApp/streams/punt3.m3u8",
     "isHttps": true
   },
@@ -56382,15 +56058,6 @@
     "language": "",
     "group": "General",
     "url": "https://fox.hostlagarto.com:8081/puntacanatv/index.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Punto Rojo Radio (1080p)",
-    "logo": "https://i.imgur.com/x98pulH.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "https://video.makrodigital.com/radiopuntorojo/radiopuntorojo/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -57222,15 +56889,6 @@
     "isHttps": true
   },
   {
-    "name": "Radio Bonita 106.7 (720p)",
-    "logo": "https://i.imgur.com/IvZtqyz.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "https://cloudvideo.servers10.com:8081/8154/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Radio Bremen Fernsehen (1080p) [Geo-blocked]",
     "logo": "https://i.imgur.com/wsTOcuX.png",
     "country": "",
@@ -57982,7 +57640,7 @@
     "logo": "https://i.imgur.com/o9Ro8TR.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://streaming.rtvmarbella.tv/hls/streamingweb.m3u8",
     "isHttps": true
   },
@@ -62109,15 +61767,6 @@
     "isHttps": true
   },
   {
-    "name": "Sal Television",
-    "logo": "https://i.imgur.com/7ewYJ4Y.jpg",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://nimble.tuyapro.es/saltv/tv/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Salaam TV (720p)",
     "logo": "https://dtil.tmsimg.com/assets/s144466_ld_h15_aa.png?lock=720x540",
     "country": "",
@@ -64230,15 +63879,6 @@
     "language": "",
     "group": "General",
     "url": "https://hls.simon.ua/live-HD/live/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Sin tetas no hay paraiso",
-    "logo": "https://i.imgur.com/fpwU2IQ.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "https://jmp2.uk/plu-604bdf4e6d0abc0007ba77ad.m3u8",
     "isHttps": true
   },
   {
@@ -68085,15 +67725,6 @@
     "isHttps": true
   },
   {
-    "name": "Tac12 (1080p)",
-    "logo": "https://i.imgur.com/XHOVbSu.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Taevas TV7 (720p)",
     "logo": "https://i.imgur.com/usXedIj.png",
     "country": "",
@@ -68868,15 +68499,6 @@
     "isHttps": true
   },
   {
-    "name": "TEF",
-    "logo": "https://i.imgur.com/WVVIDoA.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://tef.servertv.online:3268/live/teflive.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Tehran TV (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/IRIBTV5.svg/500px-IRIBTV5.svg.png",
     "country": "",
@@ -69142,7 +68764,7 @@
     "logo": "https://i.imgur.com/EowJfr0.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://video.telesafor.com/hls/video.m3u8",
     "isHttps": true
   },
@@ -69520,7 +69142,7 @@
     "logo": "https://i.imgur.com/BXyplMX.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://nlb2-live.emitstream.com/hls/5z6oj7ziwxzfnj78vg2m/master.m3u8",
     "isHttps": true
   },
@@ -69619,7 +69241,7 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/TeleMadrid.svg/960px-TeleMadrid.svg.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General;Public",
     "url": "https://live.telemadrid.cross-media.es/6389770581112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNTgxMTEyIn0.kqriAMUkHT6m0V6wkCHJum_EUyL4PAi1zJMKlfmYHEU/playlist-hls.m3u8",
     "isHttps": true
   },
@@ -69943,7 +69565,7 @@
     "logo": "https://i.imgur.com/cHMfmO7.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://5f71743aa95e4.streamlock.net:1936/Teleonuba/endirecto/playlist.m3u8",
     "isHttps": true
   },
@@ -69999,15 +69621,6 @@
     "language": "",
     "group": "General",
     "url": "https://cloudfront44.lexanetwork.com:1344/relay02/livestream004.sdp/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Telepetroleo (720p)",
-    "logo": "https://i.imgur.com/lvlzOCs.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://edge.teveo.net/live/AeABzztR4HGO7DDwh76zg0m4PVY0CpPGiRVg5Ni5F0D18guUzoddtPfttbSg2rP9G1MvpIHXAS_RP8FjlMZNiD6tVF5bcTHDS9mhxpanRfPaY1ufAQ/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -70078,7 +69691,7 @@
     "logo": "https://pbs.twimg.com/profile_images/780539549239902208/g2MfVVuY_400x400.jpg",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://video1.lhdserver.es/teleribera/live.m3u8",
     "isHttps": true
   },
@@ -70188,15 +69801,6 @@
     "language": "",
     "group": "General",
     "url": "https://ticsbalancer.ticsecuador.com.ec:4444/TeleSucesos/streams/UIO-HD_adaptive.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "TeleSucre (1080p)",
-    "logo": "https://i.imgur.com/ho52xUP.jpeg",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://edge.teveo.net/live/AeABJJCCSJdweS6WIv5LUdM6sCAS7nLlpTST7azpzMLb66Hsq5maaw3AS2YqCH5ZRo2HqwahpZVchLRAMrR0bXAglC7EMhLOz0EEvsa0j3-MUXbwKQ/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -70339,7 +69943,7 @@
     "logo": "https://i.imgur.com/4iVmlFa.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://cloud.fastchannel.es/mic/manifiest/hls/televigo/televigo.m3u8",
     "isHttps": true
   },
@@ -70353,20 +69957,11 @@
     "isHttps": true
   },
   {
-    "name": "Television Aranda (720p)",
-    "logo": "https://i.imgur.com/FwIIdKG.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://cloud.streamingconnect.tv/hls/telearanda/telearanda.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Television Canaria (1080p)",
     "logo": "https://rtvc.es/archivos/2020/03/logo-mobilretina.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General;Public",
     "url": "https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8",
     "isHttps": true
   },
@@ -72103,7 +71698,7 @@
     "logo": "https://tvomix.com/Logos/Titotv.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "Music",
     "url": "https://cloud.tvomix.com/TITOTV/index.m3u8",
     "isHttps": true
   },
@@ -72690,15 +72285,6 @@
     "language": "",
     "group": "General",
     "url": "https://us.streaminghd.cl/torococotelevision/video.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Torrevision",
-    "logo": "https://i.imgur.com/3Kb01OO.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -73732,7 +73318,7 @@
     "logo": "https://tuyatv.com/wp-content/uploads/2023/11/Tuya-TV-La-Janda-en-directo-Online-1-400x225.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://nimble.tuyapro.es/app/tv/playlist.m3u8",
     "isHttps": true
   },
@@ -73949,7 +73535,7 @@
     "country": "",
     "language": "",
     "group": "General",
-    "url": "https://tvs.kasumay.international:8080/hls/radioalsace.m3u8",
+    "url": "https://tvs.kasumay.international/hls/radioalsace.m3u8",
     "isHttps": true
   },
   {
@@ -75191,7 +74777,7 @@
     "country": "",
     "language": "",
     "group": "General",
-    "url": "https://tvs.kasumay.international:8080/hls/radiomulhouse.m3u8",
+    "url": "https://tvs.kasumay.international/hls/radiomulhouse.m3u8",
     "isHttps": true
   },
   {
@@ -76162,7 +75748,7 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/TV3.svg/960px-TV3.svg.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General;Public",
     "url": "https://directes3-tv-cat.3catdirectes.cat/live-content/tv3-hls/master.m3u8",
     "isHttps": true
   },
@@ -76207,7 +75793,7 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/TV3CAT.svg/960px-TV3CAT.svg.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General;Public",
     "url": "https://directes3-tv-es.3catdirectes.cat/live-content/tvc-hls/master.m3u8",
     "isHttps": true
   },
@@ -76234,7 +75820,7 @@
     "logo": "https://i.imgur.com/NqjFVHp.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://valldeuxo.gestec-video.com/hls/lavall.m3u8",
     "isHttps": true
   },
@@ -76639,7 +76225,7 @@
     "logo": "https://i.ibb.co/RpKLCMvp/tve.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General;Public",
     "url": "https://barinaslive1.boldmss.com/TVE/TVE.isml/index.m3u8",
     "isHttps": true
   },
@@ -76648,7 +76234,7 @@
     "logo": "https://i.ibb.co/RpKLCMvp/tve.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General;Public",
     "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8",
     "isHttps": true
   },
@@ -76657,7 +76243,7 @@
     "logo": "https://i.ibb.co/RpKLCMvp/tve.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General;Public",
     "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_asia_main_576.m3u8",
     "isHttps": true
   },
@@ -76666,7 +76252,7 @@
     "logo": "https://i.ibb.co/RpKLCMvp/tve.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General;Public",
     "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_asia_main_1080.m3u8",
     "isHttps": true
   },
@@ -76675,7 +76261,7 @@
     "logo": "https://i.ibb.co/RpKLCMvp/tve.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General;Public",
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tve/live.livx/playlist.m3u8",
     "isHttps": true
   },
@@ -76684,7 +76270,7 @@
     "logo": "https://i.ibb.co/RpKLCMvp/tve.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General;Public",
     "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_1080.m3u8",
     "isHttps": true
   },
@@ -77071,7 +76657,7 @@
     "logo": "https://tvomix.com/Logos/Tvojesus.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "Religious",
     "url": "https://cloud.tvomix.com/TVOJESUS/index.m3u8",
     "isHttps": true
   },
@@ -77199,15 +76785,6 @@
     "language": "",
     "group": "Undefined",
     "url": "https://streamtv.cdn.dvmr.fr/TVR/ngrp:tvr.stream_all/master.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "TVR (Spain) (360p) [Not 24/7]",
-    "logo": "https://i.ibb.co/nRq3YfT/Logo-Rioja-Televisi-n-S-A.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://5924d3ad0efcf.streamlock.net/riojatv/riojatvlive/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -78484,7 +78061,7 @@
     "logo": "https://i.imgur.com/WpGR7RQ.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://streamingtvi.gestec-video.com/hls/unesd.m3u8",
     "isHttps": true
   },
@@ -79564,7 +79141,7 @@
     "logo": "https://i.imgur.com/6sUkVOd.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://ventdelnord.tv:8080/hls/directe.m3u8",
     "isHttps": true
   },
@@ -84096,15 +83673,6 @@
     "isHttps": false
   },
   {
-    "name": "Animax Asia Taiwan",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Animax.png/960px-Animax.png",
-    "country": "",
-    "language": "",
-    "group": "Animation",
-    "url": "http://125.227.210.55:3056/VideoInput/play.ts",
-    "isHttps": false
-  },
-  {
     "name": "ANT1 Cyprus (1080p)",
     "logo": "https://i.imgur.com/2KAObBt.png",
     "country": "",
@@ -84775,7 +84343,7 @@
     "logo": "https://i.imgur.com/a64hwzq.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "http://cpd.bailen.tv:8080/Playlist_CANAL_24H/playlist.m3u8",
     "isHttps": false
   },
@@ -85495,7 +85063,7 @@
     "logo": "https://i.imgur.com/9RoBASf.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "http://canal2000.berkano-systems.net/streaming/streams/canal2000.m3u8",
     "isHttps": false
   },
@@ -90207,15 +89775,6 @@
     "isHttps": false
   },
   {
-    "name": "HLCG-DTV (360p) [Not 24/7]",
-    "logo": "https://i.imgur.com/ABdmZMc.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "HLDE-DTV (540p)",
     "logo": "https://i.imgur.com/jknoVmp.png",
     "country": "",
@@ -90456,15 +90015,6 @@
     "language": "",
     "group": "Movies",
     "url": "http://176.118.197.101/Illuzion+/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Imam Hussein TV 1 (1080p)",
-    "logo": "https://i.imgur.com/pDdUvz7.png",
-    "country": "",
-    "language": "",
-    "group": "Religious",
-    "url": "http://fa.imamhossaintv.com/live/ih1.m3u8",
     "isHttps": false
   },
   {
@@ -91341,15 +90891,6 @@
     "isHttps": false
   },
   {
-    "name": "La Kalle (1080p)",
-    "logo": "https://www.tdtparatodos.tv/sites/default/files/la_kalle.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "http://200.122.223.13:55000/play/la-kalle-tdt/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "La Red (1080p)",
     "logo": "https://i.imgur.com/nJOVM6e.png",
     "country": "",
@@ -91846,7 +91387,7 @@
   },
   {
     "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Sports\",M4 Sport (1080p)",
-    "logo": "https://i.imgur.com/TQ4uJZk.png",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/d/d6/M4_Sport_2025.svg/revision/latest?cb=20250725212653",
     "country": "",
     "language": "",
     "group": "Sports",
@@ -95476,7 +95017,7 @@
     "logo": "https://i.imgur.com/C5SYw7B.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "News",
     "url": "http://amaru.dyndns.org:8870/1.m3u8",
     "isHttps": false
   },
@@ -96160,7 +95701,7 @@
     "logo": "https://i.imgur.com/R4BzwqR.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "http://51.254.47.72:1935/piera/smil:piera.smil/master.m3u8",
     "isHttps": false
   },
@@ -96939,15 +96480,6 @@
     "isHttps": false
   },
   {
-    "name": "Radio Fantastica 98.9 FM (1080p)",
-    "logo": "https://i.imgur.com/mpcIbrH.jpg",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "http://190.107.232.9:8082/livestream/stream.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Radio Iglesias (576p) [Geo-blocked]",
     "logo": "https://i.imgur.com/2OXQpZM.png",
     "country": "",
@@ -97462,7 +96994,7 @@
   },
   {
     "name": "RiC.today",
-    "logo": "",
+    "logo": "https://static.wikia.nocookie.net/tvfanon6528/images/d/d8/RiC.today_%282021-.n.v.%29.png/revision/latest?cb=20250526154046",
     "country": "",
     "language": "",
     "group": "Undefined",
@@ -101290,7 +100822,7 @@
     "logo": "https://i.imgur.com/jN5k8Ob.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "http://teledifusion.tv/cordoba/cordobalive/playlist.m3u8",
     "isHttps": false
   },
