@@ -45,12 +45,12 @@
     "isHttps": true
   },
   {
-    "name": "7 Info",
+    "name": "7 Info (1080p)",
     "logo": "https://i.imgur.com/jcl1nNR.png",
     "country": "",
     "language": "",
     "group": "News",
-    "url": "https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8",
+    "url": "https://stream.7info.net/live/7info/index.m3u8",
     "isHttps": true
   },
   {
@@ -1332,6 +1332,15 @@
     "isHttps": true
   },
   {
+    "name": "FreeTV Movies Feel Good",
+    "logo": "https://cms.freetv.tv/uploads/feelgood1_ee5753ba4b.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Frequence Novelas (1080p)",
     "logo": "https://i.imgur.com/fEjNAps.png",
     "country": "",
@@ -2025,6 +2034,15 @@
     "isHttps": true
   },
   {
+    "name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"Lifestyle\",FashionTV (India) (576p)",
+    "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Fashion%20TV.png",
+    "country": "",
+    "language": "",
+    "group": "Lifestyle",
+    "url": "https://fta.ektv.in/live/144/144_0.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"General\",Nouvelle Caledonie 1ere (1080p)",
     "logo": "https://i.imgur.com/BJgNq21.png",
     "country": "",
@@ -2220,15 +2238,6 @@
     "language": "",
     "group": "Series",
     "url": "https://jmp2.uk/plu-5f8ed6d569d2d4000864a976.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "M6 International",
-    "logo": "https://i.imgur.com/67KIo8a.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://allinonereborn2.online/xc/index.php?id=356133",
     "isHttps": true
   },
   {
@@ -3636,6 +3645,15 @@
     "isHttps": true
   },
   {
+    "name": "TV Al Bayane (1080p)",
+    "logo": "https://i.imgur.com/Xs9oEG8.png",
+    "country": "",
+    "language": "",
+    "group": "Religious",
+    "url": "https://api.albayane.ci/streams/tv/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "TV Alsace (1080p)",
     "logo": "https://academie.kasumay.international/ico/radioalsace.png",
     "country": "",
@@ -3942,6 +3960,15 @@
     "isHttps": false
   },
   {
+    "name": "4Kids TV (1080p)",
+    "logo": "https://i.imgur.com/507piHp.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Amou Yazid TV (576p)",
     "logo": "https://i.imgur.com/L8UPGPC.png",
     "country": "",
@@ -4038,15 +4065,6 @@
     "language": "",
     "group": "News",
     "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "FashionTV (India) (576p)",
-    "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Fashion%20TV.png",
-    "country": "",
-    "language": "",
-    "group": "Lifestyle",
-    "url": "http://163.61.226.31:9981/stream/channelid/943090988?profile=pass",
     "isHttps": false
   },
   {
@@ -4185,12 +4203,12 @@
     "isHttps": false
   },
   {
-    "name": "MCM Top (France)",
+    "name": "MCM Top (France) (576p)",
     "logo": "https://i.imgur.com/EVtWQLd.png",
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "http://185.228.163.146:8000/play/a00g/index.m3u8",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8",
     "isHttps": false
   },
   {

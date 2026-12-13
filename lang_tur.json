@@ -1,20 +1,20 @@
 [
   {
-    "name": "24 TV (720p)",
+    "name": "24 TV (1080p)",
     "logo": "https://i.imgur.com/8FO41es.png",
     "country": "",
     "language": "",
     "group": "News",
-    "url": "https://turkmedya-live.ercdn.net/tv24/tv24.m3u8",
+    "url": "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8",
     "isHttps": true
   },
   {
-    "name": "360 (720p) [Not 24/7]",
+    "name": "360 (1080p)",
     "logo": "https://i.imgur.com/agn47sQ.png",
     "country": "",
     "language": "",
     "group": "News",
-    "url": "https://turkmedya-live.ercdn.net/tv360/tv360.m3u8",
+    "url": "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8",
     "isHttps": true
   },
   {
@@ -465,6 +465,15 @@
     "language": "",
     "group": "Sports",
     "url": "https://andro.mangeinde4.lat/checklist/androstreamlivees2.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "EuroStar (1080p)",
+    "logo": "https://i.imgur.com/kb165Ot.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "https://parsa-tv.ya267961.workers.dev/Euro-Star",
     "isHttps": true
   },
   {
@@ -1008,6 +1017,15 @@
     "isHttps": true
   },
   {
+    "name": "OBB TV (480p)",
+    "logo": "https://obbtv.com/obbtv-yeni/assets/logo.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "https://api-tv33.yayin.com.tr/ordubeltv/video.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "OlayTurk TV (720p) [Geo-blocked]",
     "logo": "https://i.imgur.com/e9ca6gc.png",
     "country": "",
@@ -1104,6 +1122,15 @@
     "language": "",
     "group": "Undefined",
     "url": "https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Saban TV (720p)",
+    "logo": "https://www.sabantv.net/images/genel/logo_20260607_151024_1962.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://radyotelekomtv.com/player/m3u8/f602c115ad39b05b388785cd07bb0027/f602c115ad39b05b388785cd07bb0027.m3u8",
     "isHttps": true
   },
   {
@@ -1485,12 +1512,12 @@
     "isHttps": true
   },
   {
-    "name": "TV 4 (720p)",
+    "name": "TV 4 (1080p)",
     "logo": "https://i.imgur.com/UpsQsbd.png",
     "country": "",
     "language": "",
     "group": "Undefined",
-    "url": "https://turkmedya-live.ercdn.net/tv4/tv4.m3u8",
+    "url": "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8",
     "isHttps": true
   },
   {

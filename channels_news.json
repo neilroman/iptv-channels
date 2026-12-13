@@ -63,12 +63,12 @@
     "isHttps": true
   },
   {
-    "name": "24 TV (720p)",
+    "name": "24 TV (1080p)",
     "logo": "https://i.imgur.com/8FO41es.png",
     "country": "",
     "language": "",
     "group": "News",
-    "url": "https://turkmedya-live.ercdn.net/tv24/tv24.m3u8",
+    "url": "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8",
     "isHttps": true
   },
   {
@@ -126,12 +126,12 @@
     "isHttps": true
   },
   {
-    "name": "360 (720p) [Not 24/7]",
+    "name": "360 (1080p)",
     "logo": "https://i.imgur.com/agn47sQ.png",
     "country": "",
     "language": "",
     "group": "News",
-    "url": "https://turkmedya-live.ercdn.net/tv360/tv360.m3u8",
+    "url": "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8",
     "isHttps": true
   },
   {
@@ -234,12 +234,12 @@
     "isHttps": true
   },
   {
-    "name": "7 Info",
+    "name": "7 Info (1080p)",
     "logo": "https://i.imgur.com/jcl1nNR.png",
     "country": "",
     "language": "",
     "group": "News",
-    "url": "https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8",
+    "url": "https://stream.7info.net/live/7info/index.m3u8",
     "isHttps": true
   },
   {
@@ -2007,7 +2007,7 @@
     "isHttps": true
   },
   {
-    "name": "Channel 24 (1080p)",
+    "name": "Channel 24 (Ukraine) (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/24_Group_Ukraine_04.png/960px-24_Group_Ukraine_04.png",
     "country": "",
     "language": "",
@@ -2220,6 +2220,15 @@
     "language": "",
     "group": "News",
     "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-prime-dm.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "CNM Noticias (720p)",
+    "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipOfjOsgYjfzWaarTq3FyCax0aSsjE5ThltqqmLcb3Li79VQB_5BMcuUFuW9hebT1B2ikiMuaoZ_Q-bGYY-bTxmRd_ArkfNbSz5PvfKtD4qBVJz5Ty5YrRCotTiEKP4KMR9R8KJJFc1mcwtQ3KToS6CdBz5bqz44rEqkMR6it-pfAM3ghJvT1Y_lISvom-/s1600/Sin%20t%C3%ADtulo-1.png",
+    "country": "",
+    "language": "",
+    "group": "News;Outdoor;Weather",
+    "url": "https://vivo.solumedia.com:19360/moreno953/moreno953.m3u8",
     "isHttps": true
   },
   {
@@ -4500,6 +4509,15 @@
     "isHttps": true
   },
   {
+    "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"News\",BDN Badalona (1080p)",
+    "logo": "https://i.imgur.com/ktasO33.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://liveingesta318.cdnmedia.tv/badalonatvlive/smil:live.smil/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Lindell TV (720p)",
     "logo": "https://ml.globenewswire.com/Resource/Download/93a3878f-0cee-4b51-b851-bd519049af8d",
     "country": "",
@@ -5046,6 +5064,15 @@
     "language": "",
     "group": "News",
     "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Nanduti (1080p)",
+    "logo": "https://i.imgur.com/AsuVsLa.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://nanduti.b-cdn.net/Source.m3u8",
     "isHttps": true
   },
   {
@@ -9186,15 +9213,6 @@
     "language": "",
     "group": "News",
     "url": "http://htvmada.mada.ps:8888/nabluslive/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Nanduti (1080p)",
-    "logo": "https://i.imgur.com/AsuVsLa.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "http://190.128.214.97:64333/play/a02d/index.m3u8",
     "isHttps": false
   },
   {
