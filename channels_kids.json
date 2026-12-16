@@ -2430,15 +2430,6 @@
     "isHttps": true
   },
   {
-    "name": "Tooncast Brasil (480p)",
-    "logo": "https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "ToonGoggles (720p)",
     "logo": "https://i.imgur.com/JMnxswq.png",
     "country": "",
@@ -2619,6 +2610,15 @@
     "isHttps": true
   },
   {
+    "name": "Urban Kids (720p)",
+    "logo": "https://i.imgur.com/bDIeiIH.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "V gostyakh u skazki (576p)",
     "logo": "https://i.imgur.com/jNJkLHl.png",
     "country": "",
@@ -2760,6 +2760,15 @@
     "language": "",
     "group": "Kids",
     "url": "http://38.44.109.41:8003/play/a0eh",
+    "isHttps": false
+  },
+  {
+    "name": "BabyTV MENA (720p)",
+    "logo": "https://i.imgur.com/4BDJ5FT.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8",
     "isHttps": false
   },
   {

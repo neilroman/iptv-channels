@@ -2646,15 +2646,6 @@
     "isHttps": true
   },
   {
-    "name": "Sudan TV (360p)",
-    "logo": "https://i.imgur.com/XUPAYAA.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Syria TV (1080p)",
     "logo": "https://i.imgur.com/FjuVuXF.jpeg",
     "country": "",
@@ -3141,6 +3132,15 @@
     "isHttps": false
   },
   {
+    "name": "BabyTV MENA (720p)",
+    "logo": "https://i.imgur.com/4BDJ5FT.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Bahia TV (1080p)",
     "logo": "https://i.imgur.com/RvfNxIw.png",
     "country": "",
@@ -3393,6 +3393,24 @@
     "isHttps": false
   },
   {
+    "name": "DMC (720p)",
+    "logo": "https://i.imgur.com/iy70Xxr.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "DMC Drama (720p)",
+    "logo": "https://i.imgur.com/OOXylJI.png",
+    "country": "",
+    "language": "",
+    "group": "Series",
+    "url": "http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Dubai TV International (1080p)",
     "logo": "https://i.imgur.com/UMmbyHv.png",
     "country": "",
@@ -3426,6 +3444,15 @@
     "language": "",
     "group": "General",
     "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "El Hayat TV (1080p)",
+    "logo": "https://i.imgur.com/C0s1I8w.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/el_hayat_algerie/index.m3u8",
     "isHttps": false
   },
   {
@@ -3636,6 +3663,33 @@
     "isHttps": false
   },
   {
+    "name": "OSN Family (1080p)",
+    "logo": "https://i.imgur.com/UHKrdBL.png",
+    "country": "",
+    "language": "",
+    "group": "Family",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "OSN Yahala (1080p)",
+    "logo": "https://i.imgur.com/FHyYEDC.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "OSN Yahala Bil Arabi (1080p)",
+    "logo": "https://i.imgur.com/963jtZb.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Radio Albalad TV (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/7/71/Nothing_whitespace_blank.png",
     "country": "",
@@ -3690,12 +3744,39 @@
     "isHttps": false
   },
   {
+    "name": "SSBC TV (1080p)",
+    "logo": "https://i.imgur.com/QpWjbMq.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "http://edge01.cdn.omxx.net/live/ar/sd/xx/ssbc/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Star Movies Middle East (720p)",
     "logo": "https://i.imgur.com/JhT3k6R.png",
     "country": "",
     "language": "",
     "group": "Movies",
     "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Sudan TV (576p)",
+    "logo": "https://i.imgur.com/XUPAYAA.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "http://edge01.cdn.omxx.net/live/ar/sd/xx/sudan/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Tayba TV (576p)",
+    "logo": "https://user-images.githubusercontent.com/41021857/75287296-67145080-581a-11ea-8978-5e31cdd84243.jpg",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "http://edge01.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8",
     "isHttps": false
   },
   {
