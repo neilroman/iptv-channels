@@ -189,12 +189,30 @@
     "isHttps": true
   },
   {
+    "name": "7TV Bahia",
+    "logo": "https://i.imgur.com/rnzMR9R.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://streaming004.gestec-video.com/hls/7TVCADIZ.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "7TV Cordoba",
     "logo": "https://i.imgur.com/rnzMR9R.png",
     "country": "",
     "language": "",
     "group": "General",
     "url": "https://streaming004.gestec-video.com/hls/7TVCORDOBA.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "7TV Costa Noroeste",
+    "logo": "https://i.imgur.com/rnzMR9R.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://streaming004.gestec-video.com/hls/7TVROTA.m3u8",
     "isHttps": true
   },
   {
@@ -234,12 +252,30 @@
     "isHttps": true
   },
   {
+    "name": "7TV Sierra",
+    "logo": "https://i.imgur.com/rnzMR9R.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://streaming004.gestec-video.com/hls/7TVARCOS.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "8 La Marina TV (576p)",
     "logo": "https://i.imgur.com/BTJvvBK.png",
     "country": "",
     "language": "",
     "group": "General",
     "url": "https://streaming005.gestec-video.com/hls/canal24.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "8 TV Cadiz (1080p) [Not 24/7]",
+    "logo": "https://i.imgur.com/WGh5ULv.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://s.emisoras.tv:8081/sierradecadiz/index.m3u8",
     "isHttps": true
   },
   {
@@ -3321,15 +3357,6 @@
     "isHttps": true
   },
   {
-    "name": "Canal Sierra de Cadiz (1080p) [Not 24/7]",
-    "logo": "https://i.imgur.com/94rn7pb.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://s.emisoras.tv:8081/sierradecadiz/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Canal Sur (1080p)",
     "logo": "https://i.imgur.com/LMoIpU2.jpg",
     "country": "",
@@ -5031,7 +5058,7 @@
     "isHttps": true
   },
   {
-    "name": "Disney XD (United States) (1080p)",
+    "name": "Disney XD (United States) (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png",
     "country": "",
     "language": "",
@@ -5382,6 +5409,15 @@
     "isHttps": true
   },
   {
+    "name": "El Pais TV (1080p)",
+    "logo": "https://i.imgur.com/JzAzsft.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://d2epgk1fomaa1g.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9n8y4tw0bk3an/live/fast-channel-el-pais/fast-channel-el-pais.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "El Pinguino TV (720p)",
     "logo": "https://i.imgur.com/ikEs9b8.png",
     "country": "",
@@ -5454,12 +5490,12 @@
     "isHttps": true
   },
   {
-    "name": "El Toro TV (720p)",
+    "name": "El Toro TV (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/9/93/Eltorotv.png",
     "country": "",
     "language": "",
     "group": "General",
-    "url": "https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8",
+    "url": "https://edge-nodo-003.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8",
     "isHttps": true
   },
   {
@@ -6651,6 +6687,15 @@
     "isHttps": true
   },
   {
+    "name": "Hype Radio TV (1080p)",
+    "logo": "https://i.imgur.com/yYAW34T.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "https://stream.hyperadio.nl/tv/master.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "iCarly LatAm",
     "logo": "https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png",
     "country": "",
@@ -7218,12 +7263,12 @@
     "isHttps": true
   },
   {
-    "name": "La 1 (1080p) [Geo-blocked]",
+    "name": "La 1 (1080p)",
     "logo": "https://i.ibb.co/MxJNPHsn/La-1.png",
     "country": "",
     "language": "",
     "group": "General;Public",
-    "url": "https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8",
+    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=%5BLMT%5D&dnt=%5BDNS%5D&us_privacy=%5BUS_PRIVACY%5D&did=%5BDEVICE_ID%5D&ip=%5BIP%5D&ua=%5BUA%5D&ifa_type=%5BIFA_TYPE%5D&app_bundle=%5BAPP_BUNDLE%5D",
     "isHttps": true
   },
   {
@@ -8097,6 +8142,15 @@
     "language": "",
     "group": "Movies",
     "url": "https://cdnbarinas.tvzamora.com/cinemax/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36\" group-title=\"News\",El Confidencial TV (1080p)",
+    "logo": "https://i.imgur.com/W2Qqz2F.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-bmo0niz694whx.m3u8",
     "isHttps": true
   },
   {
@@ -10446,6 +10500,15 @@
     "language": "",
     "group": "Religious",
     "url": "https://s.emisoras.tv:8081/penielbibliaabierta/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Pequeradio (1080p)",
+    "logo": "https://i.imgur.com/BNqZwxS.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "https://vps-9f1e2662.vps.ovh.net/hls/antenitatv.m3u8",
     "isHttps": true
   },
   {
@@ -13536,6 +13599,15 @@
     "isHttps": true
   },
   {
+    "name": "Sony Channel (Mexico) (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "https://streaming.onnethn.com/SONY_HD/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Sony Channel Andes HD (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
     "country": "",
@@ -15471,12 +15543,12 @@
     "isHttps": true
   },
   {
-    "name": "Trece (Spain) (576p)",
+    "name": "Trece (Spain) (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Trece.svg/960px-Trece.svg.png",
     "country": "",
     "language": "",
     "group": "Religious",
-    "url": "https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/live.smil/playlist.m3u8",
+    "url": "https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -17190,12 +17262,12 @@
     "isHttps": true
   },
   {
-    "name": "Valle Nuevo TV",
+    "name": "Valle Nuevo TV (1080p)",
     "logo": "https://i.imgur.com/RvIkFxp.png",
     "country": "",
     "language": "",
     "group": "General",
-    "url": "https://stmv6.voxtvhd.com.br/vallenuevotv/vallenuevotv/playlist.m3u8",
+    "url": "https://vtm2.msinteractiva.com/vallenuevotv2/vallenuevotv2/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -17259,6 +17331,15 @@
     "language": "",
     "group": "General",
     "url": "https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Venezolana de Television (1080p)",
+    "logo": "https://i.imgur.com/FeRTDqz.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://cdnbarinas.tvzamora.com/vtv/index.m3u8",
     "isHttps": true
   },
   {
@@ -19359,15 +19440,6 @@
     "isHttps": false
   },
   {
-    "name": "Disney Channel (United States) (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://4.30.180.36:8420/disneychannel/index.m3u8?token=test",
-    "isHttps": false
-  },
-  {
     "name": "Disney Channel Latin America (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
     "country": "",
@@ -20088,7 +20160,7 @@
     "isHttps": false
   },
   {
-    "name": "HLN (720p)",
+    "name": "HLN (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/HLN_%28TV_network%29_2017_logo.svg/960px-HLN_%28TV_network%29_2017_logo.svg.png",
     "country": "",
     "language": "",
@@ -22182,15 +22254,6 @@
     "language": "",
     "group": "General",
     "url": "http://181.78.8.199:8000/play/a0if/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Venezolana de Television (480p)",
-    "logo": "https://i.imgur.com/FeRTDqz.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://200.59.191.177:8000/play/a0l5/index.m3u8",
     "isHttps": false
   },
   {

@@ -864,6 +864,15 @@
     "isHttps": true
   },
   {
+    "name": "Cinemax (Brazil) (720p)",
+    "logo": "https://i.imgur.com/cZWoJWD.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Cinemax (Czech Republic) Romania (576i)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png",
     "country": "",
@@ -888,6 +897,15 @@
     "language": "",
     "group": "Movies",
     "url": "https://tinyurl.com/44efw2rx",
+    "isHttps": true
+  },
+  {
+    "name": "Cinemax Asia HD (1080p)",
+    "logo": "https://i.imgur.com/c8crJfA.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd",
     "isHttps": true
   },
   {
@@ -1350,6 +1368,15 @@
     "isHttps": true
   },
   {
+    "name": "FreeTV Movies 10 Stars",
+    "logo": "https://antifriz.tv/storage/images/channel_logos/eea82b9c9355872e3b5d457aee38184c.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "FreeTV Movies Feel Good",
     "logo": "https://cms.freetv.tv/uploads/feelgood1_ee5753ba4b.png",
     "country": "",
@@ -1593,6 +1620,15 @@
     "isHttps": true
   },
   {
+    "name": "HBO (Brazil) HD (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Movies;Series",
+    "url": "https://streaming.sattvgo.com.br/HBO/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "HBO (Romania) (576i)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
     "country": "",
@@ -1602,12 +1638,57 @@
     "isHttps": true
   },
   {
+    "name": "HBO 2 (Brazil) (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Movies;Series",
+    "url": "https://streaming.sattvgo.com.br/HBO2/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "HBO 2 (Romania) (576i)",
     "logo": "https://i.imgur.com/53mBgZI.png",
     "country": "",
     "language": "",
     "group": "Movies;Series",
     "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/h2/usergendxn430rnd.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "HBO Asia HD (1080p)",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd",
+    "isHttps": true
+  },
+  {
+    "name": "HBO Mundi (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/960px-HBO_Mundi.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "HBO Pop (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "HBO Signature (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -4626,6 +4707,15 @@
     "isHttps": true
   },
   {
+    "name": "Warner Channel Brazil (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://streaming.sattvgo.com.br/WARNER_HD/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Watch it Scream! (720p)",
     "logo": "https://i.imgur.com/bz3Caum.png",
     "country": "",
@@ -5127,6 +5217,24 @@
     "language": "",
     "group": "Movies",
     "url": "http://flussonic.linkintel.ru/cinema/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Cinema 1 (540p)",
+    "logo": "https://i.imgur.com/qvfmqE1.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Cinema 2 (540p)",
+    "logo": "https://i.imgur.com/rOvgTZf.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8",
     "isHttps": false
   },
   {
@@ -6522,6 +6630,15 @@
     "language": "",
     "group": "Movies;Series",
     "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Star Movies Middle East (720p)",
+    "logo": "https://i.imgur.com/JhT3k6R.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8",
     "isHttps": false
   },
   {
