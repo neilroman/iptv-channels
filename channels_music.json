@@ -1404,33 +1404,6 @@
     "isHttps": true
   },
   {
-    "name": "GEM 24B",
-    "logo": "https://i.imgur.com/8LgdPst.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "https://ca-rt.onetv.app/gem24b/index-0.m3u8?token=onetv202",
-    "isHttps": true
-  },
-  {
-    "name": "GEM Mifa",
-    "logo": "https://i.imgur.com/qlI7o7V.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "https://ca-rt.onetv.app/gemmifa/index-0.m3u8?token=onetv202",
-    "isHttps": true
-  },
-  {
-    "name": "GEM Mifa +",
-    "logo": "https://i.imgur.com/8FIAqR5.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "https://ca-rt.onetv.app/gemmifaplus/index-0.m3u8?token=onetv202",
-    "isHttps": true
-  },
-  {
     "name": "Genial TV (720p)",
     "logo": "https://i.imgur.com/uBC8e96.png",
     "country": "",
@@ -1904,7 +1877,7 @@
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8",
+    "url": "https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web",
     "isHttps": true
   },
   {
@@ -3894,6 +3867,15 @@
     "language": "",
     "group": "Music",
     "url": "https://www.idealfm104-7.com/hls/0/stream.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Radio Italia TV (576p)",
+    "logo": "https://i.imgur.com/XqNhQp6.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8",
     "isHttps": true
   },
   {

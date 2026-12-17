@@ -243,7 +243,7 @@
     "isHttps": true
   },
   {
-    "name": "Cartoonito HD (720p)",
+    "name": "Cartoonito (Italy) HD (720p)",
     "logo": "https://i.imgur.com/6vYWCD0.png",
     "country": "",
     "language": "",
@@ -330,6 +330,15 @@
     "language": "",
     "group": "Animation",
     "url": "https://cdn12.178.indevs.in/163189/dreamworks",
+    "isHttps": true
+  },
+  {
+    "name": "DreamWorks Channel Latin America Brazil (720p)",
+    "logo": "https://i.imgur.com/mZnH8ep.png",
+    "country": "",
+    "language": "",
+    "group": "Animation",
+    "url": "https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8",
     "isHttps": true
   },
   {
@@ -1287,6 +1296,15 @@
     "isHttps": false
   },
   {
+    "name": "Cartoon Network (United Kingdom) (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Animation;Kids",
+    "url": "http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Cartoon Network (United States) West (1080p) [Geo-blocked]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
     "country": "",
@@ -1383,6 +1401,15 @@
     "language": "",
     "group": "Animation;Kids",
     "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Cartoonito (United Kingdom) (576p)",
+    "logo": "https://i.imgur.com/B29D2s1.png",
+    "country": "",
+    "language": "",
+    "group": "Animation;Kids",
+    "url": "http://85.237.89.70:9590/uk-s/Cartoonito-HD/index.m3u8",
     "isHttps": false
   },
   {

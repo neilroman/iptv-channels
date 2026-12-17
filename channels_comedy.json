@@ -585,15 +585,6 @@
     "isHttps": true
   },
   {
-    "name": "GEM Comedy",
-    "logo": "https://i.imgur.com/FuscfJW.png",
-    "country": "",
-    "language": "",
-    "group": "Comedy",
-    "url": "https://ca-rt.onetv.app/gemcomedy/index-0.m3u8?token=onetv202",
-    "isHttps": true
-  },
-  {
     "name": "HAHA TV",
     "logo": "",
     "country": "",
@@ -1518,6 +1509,15 @@
     "language": "",
     "group": "Comedy",
     "url": "http://team-tv.co:81/comedy/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Comedy Central (United Kingdom) (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Comedy",
+    "url": "http://85.237.89.70:9590/uk-s/Comedy-Central-HD/index.m3u8",
     "isHttps": false
   },
   {

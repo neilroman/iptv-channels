@@ -567,6 +567,15 @@
     "isHttps": true
   },
   {
+    "name": "EQUtv (576p)",
+    "logo": "https://i.imgur.com/qGwFGQ4.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://livestream-epiqa.akamaized.net/hls/live/2039453/EQUTV/master.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "ESPN (Brazil) HD (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
     "country": "",
@@ -1008,15 +1017,6 @@
     "isHttps": true
   },
   {
-    "name": "GEM Fit",
-    "logo": "https://i.imgur.com/7FQxaII.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://ca-rt.onetv.app/gemfit/index-0.m3u8?token=onetv202",
-    "isHttps": true
-  },
-  {
     "name": "Glory Kickboxing Poland (720p)",
     "logo": "https://i.imgur.com/tS7Ub7i.png",
     "country": "",
@@ -1167,6 +1167,42 @@
     "language": "",
     "group": "Sports",
     "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "KSA Sports 1 (1080p)",
+    "logo": "https://i.imgur.com/ONKNOAp.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://m3u8-byte.alwaysdata.net/live/9.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "KSA Sports 2 (1080p)",
+    "logo": "https://i.imgur.com/v8ULLqg.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://m3u8-byte.alwaysdata.net/live/10.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "KSA Sports 3 (1080p)",
+    "logo": "https://i.imgur.com/BXfCvez.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://m3u8-byte.alwaysdata.net/live/16.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "KSA Sports 4 (1080p)",
+    "logo": "https://i.imgur.com/TNZEKP6.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://m3u8-byte.alwaysdata.net/live/17.m3u8",
     "isHttps": true
   },
   {
@@ -1872,15 +1908,6 @@
     "isHttps": true
   },
   {
-    "name": "Prima PPV 3 (576p)",
-    "logo": "https://www.primaplay.ro/uploads/thumb/publisher/99e3b9471f4939aaa6acc29c2df971dc.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://rundle.tv/proxy5.php?src=https://pulse1.sanseny001.shop/puki2/usergendxpk2s6utg0l.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Prima Sport 4 HD",
     "logo": "https://i.imgur.com/lqaIIhc.png",
     "country": "",
@@ -2493,12 +2520,12 @@
     "isHttps": true
   },
   {
-    "name": "TRT Spor (720p)",
+    "name": "TRT Spor (1440p) [Geo-blocked]",
     "logo": "https://i.imgur.com/6tv0zxh.png",
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "https://corestream.siteyaptim.live/trt-spor/index.m3u8",
+    "url": "https://tv-trtspor1.medya.trt.com.tr/master.m3u8",
     "isHttps": true
   },
   {
@@ -3111,6 +3138,15 @@
     "language": "",
     "group": "Sports",
     "url": "http://178.124.179.122:8080/BT5/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Big Ten Network (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://23.237.104.106:8080/USA_BTN/index.m3u8",
     "isHttps": false
   },
   {

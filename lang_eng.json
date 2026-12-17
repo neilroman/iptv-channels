@@ -1391,7 +1391,7 @@
     "country": "",
     "language": "",
     "group": "General",
-    "url": "https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8",
+    "url": "https://edge.taksimbilisim.com/naturaltv/bant1/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -2328,15 +2328,6 @@
     "language": "",
     "group": "Documentary",
     "url": "https://d2ah48mnofquik.cloudfront.net/Backstage.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Bahrain International (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/t6Lmntr.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -9432,15 +9423,6 @@
     "isHttps": true
   },
   {
-    "name": "GZT (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/GZT_logo.svg/960px-GZT_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary;Series",
-    "url": "https://gzttv-live.lg.mncdn.com/gzttv/gzttv/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Hala London (1080p)",
     "logo": "https://i.imgur.com/bM4VZDH.png",
     "country": "",
@@ -11736,15 +11718,6 @@
     "isHttps": true
   },
   {
-    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Kids\",Nickelodeon (United States)",
-    "logo": "https://i.imgur.com/E84jnP8.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "https://cache0.wonvt.st/live/1ewxgzu023dos60vlh62k/master.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Music;Religious\",Trace Gospel Nigeria and East Africa (1080p)",
     "logo": "https://i.imgur.com/X0UmU3K.png",
     "country": "",
@@ -11844,11 +11817,11 @@
     "isHttps": true
   },
   {
-    "name": "like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36\" group-title=\"Undefined\",HBO Signature Latin America (1080p)",
+    "name": "like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36\" group-title=\"Movies\",HBO Signature Latin America (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "Movies",
     "url": "https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8",
     "isHttps": true
   },
@@ -18517,7 +18490,7 @@
     "logo": "https://i.imgur.com/HOYF8NA.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "Religious",
     "url": "https://stream6.scientology.org/master.m3u8",
     "isHttps": true
   },
@@ -18526,7 +18499,7 @@
     "logo": "https://i.imgur.com/HOYF8NA.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "Religious",
     "url": "https://stream-losangeles.scientology.org/master.m3u8",
     "isHttps": true
   },
@@ -18535,7 +18508,7 @@
     "logo": "https://i.imgur.com/HOYF8NA.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "Religious",
     "url": "https://stream-tampa.scientology.org/master.m3u8",
     "isHttps": true
   },
@@ -23733,6 +23706,15 @@
     "isHttps": false
   },
   {
+    "name": "Animal Planet (United Kingdom) (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Documentary",
+    "url": "http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Animal Planet (United States) (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
     "country": "",
@@ -23829,6 +23811,15 @@
     "language": "",
     "group": "Kids",
     "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Bahrain International (1080p)",
+    "logo": "https://i.imgur.com/t6Lmntr.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "http://edge01.cdn.omxx.net/live/ar/bh/xx/bahrain_international/index.m3u8",
     "isHttps": false
   },
   {
@@ -23944,7 +23935,7 @@
     "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "Sports",
     "url": "http://23.237.104.106:8080/USA_BTN/index.m3u8",
     "isHttps": false
   },
@@ -23955,6 +23946,15 @@
     "language": "",
     "group": "Business",
     "url": "http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Boomerang (United Kingdom) (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://85.237.89.70:9590/uk-s/Boomerang/index.m3u8",
     "isHttps": false
   },
   {
@@ -24021,6 +24021,15 @@
     "isHttps": false
   },
   {
+    "name": "Cartoon Network (United Kingdom) (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Animation;Kids",
+    "url": "http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Cartoon Network (United States) West (1080p) [Geo-blocked]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
     "country": "",
@@ -24054,6 +24063,15 @@
     "language": "",
     "group": "Animation;Kids",
     "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Cartoonito (United Kingdom) (576p)",
+    "logo": "https://i.imgur.com/B29D2s1.png",
+    "country": "",
+    "language": "",
+    "group": "Animation;Kids",
+    "url": "http://85.237.89.70:9590/uk-s/Cartoonito-HD/index.m3u8",
     "isHttps": false
   },
   {
@@ -24255,6 +24273,15 @@
     "isHttps": false
   },
   {
+    "name": "Comedy Central (United Kingdom) (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Comedy",
+    "url": "http://85.237.89.70:9590/uk-s/Comedy-Central-HD/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Comedy Central (United States) (1080p)",
     "logo": "https://images.pluto.tv/channels/64f8a408bd341e000818fcda/colorLogoPNG.png",
     "country": "",
@@ -24396,6 +24423,15 @@
     "language": "",
     "group": "Entertainment",
     "url": "http://125.227.210.55:1004/VideoInput/play.ts",
+    "isHttps": false
+  },
+  {
+    "name": "Discovery Channel (United Kingdom) (720p)",
+    "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2401.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8",
     "isHttps": false
   },
   {
@@ -24957,6 +24993,42 @@
     "isHttps": false
   },
   {
+    "name": "ITV1 (1080p)",
+    "logo": "https://i.imgur.com/xwPekCF.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "ITV2 (1080p)",
+    "logo": "https://i.imgur.com/2BpUK0W.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "ITV3 (1080p)",
+    "logo": "https://i.imgur.com/JuyM2z5.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "ITV4 (720p)",
+    "logo": "https://i.imgur.com/DYI4IA2.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Jalwa TV",
     "logo": "https://i.imgur.com/HWb5Iat.png",
     "country": "",
@@ -25470,6 +25542,15 @@
     "isHttps": false
   },
   {
+    "name": "MTV (United Kingdom) (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "MTV (United States) (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
     "country": "",
@@ -25578,15 +25659,6 @@
     "isHttps": false
   },
   {
-    "name": "Natural TV (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/rfcJ674.png",
-    "country": "",
-    "language": "",
-    "group": "Culture",
-    "url": "http://broadcasttr.com:1935/naturaltv/bant1/playlist.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "NBA TV (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png",
     "country": "",
@@ -25665,6 +25737,15 @@
     "language": "",
     "group": "Kids",
     "url": "http://185.77.12.179:9981/stream/channelid/788918401?profile=pass",
+    "isHttps": false
+  },
+  {
+    "name": "Nickelodeon (United Kingdom) (1080p)",
+    "logo": "https://i.imgur.com/E84jnP8.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8",
     "isHttps": false
   },
   {
@@ -25799,7 +25880,7 @@
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://116.90.120.151:8000/play/a0ax/index.m3u8",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8",
     "isHttps": false
   },
   {
@@ -26145,6 +26226,15 @@
     "isHttps": false
   },
   {
+    "name": "Sky Kids (720p)",
+    "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1147.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Sky Sports News (Ireland) (720p)",
     "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1314.png",
     "country": "",
@@ -26221,7 +26311,7 @@
     "logo": "https://i.imgur.com/N7oSm4d.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "Movies",
     "url": "http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8",
     "isHttps": false
   },
@@ -26421,15 +26511,6 @@
     "language": "",
     "group": "Travel",
     "url": "http://77.232.131.211/TravelAdventureHD/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Turksat Tanitim (1080p) [Geo-blocked]",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/T%C3%BCrksat_logo.svg/960px-T%C3%BCrksat_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "http://176.65.153.26:6004/play/a02s/index.m3u8",
     "isHttps": false
   },
   {

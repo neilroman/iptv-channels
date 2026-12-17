@@ -459,30 +459,12 @@
     "isHttps": true
   },
   {
-    "name": "GEM Nature",
-    "logo": "https://i.imgur.com/ENvOMDQ.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "https://ca-rt.onetv.app/gemnature/index-0.m3u8?token=onetv202",
-    "isHttps": true
-  },
-  {
     "name": "Get.factual (720p)",
     "logo": "https://i.imgur.com/4oVcjLd.png",
     "country": "",
     "language": "",
     "group": "Documentary",
     "url": "https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "GZT (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/GZT_logo.svg/960px-GZT_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary;Series",
-    "url": "https://gzttv-live.lg.mncdn.com/gzttv/gzttv/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -654,15 +636,6 @@
     "language": "",
     "group": "Documentary",
     "url": "https://nord.ayakkabiparti.lol/bbc/index.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Documentary\",Viasat History (Turkiye) (720p)",
-    "logo": "https://i.imgur.com/wRP9XA7.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "https://nord.ayakkabiparti.lol/viasathistory/index.m3u8",
     "isHttps": true
   },
   {
@@ -861,15 +834,6 @@
     "language": "",
     "group": "Documentary",
     "url": "https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv",
-    "isHttps": true
-  },
-  {
-    "name": "National Geographic Wild (Turkiye) (1080p) [Geo-blocked]",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "https://saran-live.ercdn.net/natgeowild/index.m3u8",
     "isHttps": true
   },
   {
@@ -1572,6 +1536,15 @@
     "language": "",
     "group": "Documentary",
     "url": "http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Animal Planet (United Kingdom) (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Documentary",
+    "url": "http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8",
     "isHttps": false
   },
   {

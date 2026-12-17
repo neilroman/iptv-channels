@@ -2241,33 +2241,6 @@
     "isHttps": true
   },
   {
-    "name": "GEM Entertainment",
-    "logo": "https://www.gemgroup.tv/assets/images/channels/icon_8.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://ca-rt.onetv.app/gementertainment/index-0.m3u8?token=onetv202",
-    "isHttps": true
-  },
-  {
-    "name": "GEM River",
-    "logo": "https://i.imgur.com/yJ6f1B6.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://ca-rt.onetv.app/gemriver/index-0.m3u8?token=onetv202",
-    "isHttps": true
-  },
-  {
-    "name": "GEM River +",
-    "logo": "https://gemgroup.tv/assets/images/channels/icon_29.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://ca-rt.onetv.app/gemriverplus/index-0.m3u8?token=onetv202",
-    "isHttps": true
-  },
-  {
     "name": "Geordie Shore (Germany)",
     "logo": "https://images.pluto.tv/channels/619263ee9541940007d20d60/colorLogoPNG.png",
     "country": "",
@@ -2961,12 +2934,12 @@
     "isHttps": true
   },
   {
-    "name": "Kanal 7 (720p)",
+    "name": "Kanal 7 (1080p) [Not 24/7]",
     "logo": "https://i.imgur.com/0gq9xOm.png",
     "country": "",
     "language": "",
     "group": "Entertainment",
-    "url": "https://kanal7.blutv.com/blutv_kanal7_live/live.m3u8",
+    "url": "https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8",
     "isHttps": true
   },
   {
@@ -3138,6 +3111,15 @@
     "language": "",
     "group": "Entertainment",
     "url": "https://latamvdo.com:3626/hybrid/play.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "La5 (1080p) [Geo-blocked]",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/La5_Mediaset.svg/960px-La5_Mediaset.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-ka/ka-clr.isml/index.m3u8",
     "isHttps": true
   },
   {
@@ -3678,15 +3660,6 @@
     "language": "",
     "group": "Entertainment",
     "url": "https://cdn.pishow.tv/ott/live/1013/master.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Manoto",
-    "logo": "https://i.imgur.com/8wE1Lbp.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://ca-rt.onetv.app/manototv/index-0.m3u8?token=onetv202",
     "isHttps": true
   },
   {
@@ -7191,6 +7164,15 @@
     "isHttps": false
   },
   {
+    "name": "Discovery Channel (United Kingdom) (720p)",
+    "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2401.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Discovery Channel (United States) (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
     "country": "",
@@ -7377,6 +7359,15 @@
     "language": "",
     "group": "Entertainment",
     "url": "http://192.151.150.154/live/hnyl.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "ITV3 (1080p)",
+    "logo": "https://i.imgur.com/JuyM2z5.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8",
     "isHttps": false
   },
   {
@@ -7728,6 +7719,15 @@
     "language": "",
     "group": "Entertainment",
     "url": "http://46.149.222.219:18002/mtvpolskahd",
+    "isHttps": false
+  },
+  {
+    "name": "MTV (United Kingdom) (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8",
     "isHttps": false
   },
   {

@@ -1044,15 +1044,6 @@
     "isHttps": true
   },
   {
-    "name": "GEM Series +",
-    "logo": "https://gemgroup.tv/assets/images/channels/icon_33.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "https://ca-rt.onetv.app/gemseriesplus/index-0.m3u8?token=onetv202",
-    "isHttps": true
-  },
-  {
     "name": "Ghost Dimension",
     "logo": "https://i.imgur.com/a0jOxez.png",
     "country": "",
@@ -1077,15 +1068,6 @@
     "language": "",
     "group": "Series",
     "url": "https://jmp2.uk/plu-60f75771dfc72a00071fd0e0.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "GZT (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/GZT_logo.svg/960px-GZT_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary;Series",
-    "url": "https://gzttv-live.lg.mncdn.com/gzttv/gzttv/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -3768,6 +3750,15 @@
     "language": "",
     "group": "Movies;Series",
     "url": "http://31.148.48.15/Amedia_Premium_HD/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Atreseries Internacional (1080i)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Atreseries_2020_logo.svg/960px-Atreseries_2020_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Series",
+    "url": "http://45.5.117.57:8999/play/a0gk/index.m3u8",
     "isHttps": false
   },
   {
