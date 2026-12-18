@@ -37,7 +37,7 @@
   },
   {
     "name": "3CatInfo",
-    "logo": "https://pbs.twimg.com/profile_images/1968163923477098496/blka6O_j_200x200.jpg",
+    "logo": "https://graph.facebook.com/3catinfo/picture?width=200&height=200",
     "country": "",
     "language": "",
     "group": "Radio_Cataluña",
@@ -518,7 +518,7 @@
     "country": "",
     "language": "",
     "group": "Radio_Andalucía",
-    "url": "https://radio.almunecar360.com:8230/radio",
+    "url": "https://radio.cadenaluna.com:8010/radio",
     "isHttps": true
   },
   {
@@ -2264,6 +2264,15 @@
     "country": "",
     "language": "",
     "group": "Radio_Andalucía",
+    "url": "https://radio.grupoelixir.es:9006/stream",
+    "isHttps": true
+  },
+  {
+    "name": "Elixir FM",
+    "logo": "https://graph.facebook.com/elixirfiestas/picture?width=200&height=200",
+    "country": "",
+    "language": "",
+    "group": "Radio_Andalucía",
     "url": "https://radio.grupoelixir.es:9009/stream",
     "isHttps": true
   },
@@ -2273,7 +2282,7 @@
     "country": "",
     "language": "",
     "group": "Radio_Andalucía",
-    "url": "https://radio.grupoelixir.es:9018/stream",
+    "url": "https://radio.grupoelixir.es:9012/stream",
     "isHttps": true
   },
   {
@@ -2283,15 +2292,6 @@
     "language": "",
     "group": "Radio_Andalucía",
     "url": "https://radio.grupoelixir.es:9015/stream",
-    "isHttps": true
-  },
-  {
-    "name": "Elixir FM",
-    "logo": "https://graph.facebook.com/elixirfiestas/picture?width=200&height=200",
-    "country": "",
-    "language": "",
-    "group": "Radio_Andalucía",
-    "url": "https://radio.grupoelixir.es:9006/stream",
     "isHttps": true
   },
   {
@@ -3308,7 +3308,7 @@
     "country": "",
     "language": "",
     "group": "Radio_Canarias",
-    "url": "https://5c0956165db0b.streamlock.net/radio/lancelot.stream_aac/playlist.m3u8",
+    "url": "https://live.lancelot.tv/directo/lancelot.radio/1/index.m3u8",
     "isHttps": true
   },
   {
@@ -4447,7 +4447,7 @@
   },
   {
     "name": "Onda Cero Gandia",
-    "logo": "https://graph.facebook.com/ondacerogandia/picture?width=200&height=200",
+    "logo": "https://graph.facebook.com/ondacero/picture?width=200&height=200",
     "country": "",
     "language": "",
     "group": "Radio_C. Valenciana",
@@ -5207,7 +5207,7 @@
     "country": "",
     "language": "",
     "group": "Radio_C. Valenciana",
-    "url": "https://radio1.serviciosderadio.com/listen/playradio/web.mp3",
+    "url": "https://icecast-eu-1.cdn.enetres.net/playradio",
     "isHttps": true
   },
   {
@@ -5621,7 +5621,7 @@
     "country": "",
     "language": "",
     "group": "Radio_Castilla y León",
-    "url": "https://topradio.uno/proxy/radiobriviesca/stream",
+    "url": "https://radios.blumhost.es:8034/stream",
     "isHttps": true
   },
   {
@@ -5940,7 +5940,7 @@
     "isHttps": true
   },
   {
-    "name": "Radio Exterior",
+    "name": "Radio Exterior RNE",
     "logo": "https://graph.facebook.com/RadioExterior/picture?width=200&height=200",
     "country": "",
     "language": "",
@@ -6359,7 +6359,7 @@
     "country": "",
     "language": "",
     "group": "Radio_Canarias",
-    "url": "https://5c0956165db0b.streamlock.net/radio/marca.stream_aac/playlist.m3u8",
+    "url": "https://live.lancelot.tv/directo/radio.marca/1/index.m3u8",
     "isHttps": true
   },
   {
@@ -7732,7 +7732,7 @@
   },
   {
     "name": "SER Barbastro-Ainsa",
-    "logo": "https://graph.facebook.com/RadioBarbastroyAinsa/picture?width=200&height=200",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD21wEXzaDLe_v-irv0ifK6EDrNqiUCeqWkE5XIKkrlQ&s",
     "country": "",
     "language": "",
     "group": "Radio_Aragón",

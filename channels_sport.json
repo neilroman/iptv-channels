@@ -108,15 +108,6 @@
     "isHttps": true
   },
   {
-    "name": "ADO TV (720p)",
-    "logo": "https://i.imgur.com/pxFamLr.png",
-    "country": "",
-    "language": "",
-    "group": "Kids;Sports",
-    "url": "https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Africa 24 Sport (1080p)",
     "logo": "https://i0.wp.com/africa24tv.com/wp-content/uploads/2023/12/LOGO-AFRICASPORT-4-HD-sans-fond.png?fit=512%2C107&ssl=1",
     "country": "",
@@ -306,6 +297,15 @@
     "isHttps": true
   },
   {
+    "name": "Betis TV (1080p)",
+    "logo": "https://i.imgur.com/OI7kQzs.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://betistv-live.flumotion.com/amIKPhPFcG88HBZ85cpsVg/1797551083/betistv/live_all/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Bicolor+ (720p)",
     "logo": "https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790182833200/6a8e1eb7f5d6_640_360.png",
     "country": "",
@@ -423,12 +423,12 @@
     "isHttps": true
   },
   {
-    "name": "CDN Deportes (720p) [Not 24/7]",
+    "name": "CDN Deportes (720p)",
     "logo": "https://i.imgur.com/yU5LqTL.png",
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "https://hls.tvabierta.net/hls/036.m3u8",
+    "url": "https://canalesdominicanos.live/s.php?c=036&f=stream.m3u8",
     "isHttps": true
   },
   {
@@ -1116,15 +1116,6 @@
     "isHttps": true
   },
   {
-    "name": "IRIB 3 (1082p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/IRIB_TV3_LOGO.svg/960px-IRIB_TV3_LOGO.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://ncdn.telewebion.ir/tv3/live/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "ITV Deportes (720p)",
     "logo": "https://iili.io/J1kV1Bn.png",
     "country": "",
@@ -1329,15 +1320,6 @@
     "language": "",
     "group": "Sports",
     "url": "https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN 6 Latin America (1080p)",
-    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8",
     "isHttps": true
   },
   {
@@ -2210,7 +2192,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "https://edge-001.streamup.eu/sportitalia/sihd_abr/playlist.m3u8",
+    "url": "https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -2337,6 +2319,15 @@
     "language": "",
     "group": "Sports",
     "url": "https://rightsboosterltd-scl-1-eu.rakuten.wurl.tv/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "SuperTennis (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/it/thumb/6/6a/SuperTennis_-_Logo_2016.svg/960px-SuperTennis_-_Logo_2016.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/aa3673f1-e178-44a9-a947-ef41db73211a/manifest.m3u8",
     "isHttps": true
   },
   {
@@ -2544,6 +2535,24 @@
     "language": "",
     "group": "Sports",
     "url": "https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "TUDN (Mexico) (1080p)",
+    "logo": "https://i.imgur.com/oT5CAvd.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://streaming.alwaysdata.net/tudn.php",
+    "isHttps": true
+  },
+  {
+    "name": "TUDN (United States) (1080p) [Geo-blocked]",
+    "logo": "https://i.imgur.com/oT5CAvd.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8",
     "isHttps": true
   },
   {
@@ -2889,6 +2898,15 @@
     "isHttps": false
   },
   {
+    "name": "Alkass SHOOF 3 (1080p)",
+    "logo": "https://shoof.alkass.net/assets/images/shoof3.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Alkass Six (1080p)",
     "logo": "https://i.imgur.com/CrPSPSC.png",
     "country": "",
@@ -3033,6 +3051,15 @@
     "isHttps": false
   },
   {
+    "name": "beIN Sports 1 Turk (1080p)",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "beIN Sports 2 (720p)",
     "logo": "https://i.imgur.com/vUJZSvs.png",
     "country": "",
@@ -3042,12 +3069,30 @@
     "isHttps": false
   },
   {
+    "name": "beIN Sports 2 Turk (1080p)",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/4/40/BeinSports2.svg/revision/latest?cb=20230910185720",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "beIN Sports 3 (720p)",
     "logo": "https://i.imgur.com/UYSMao3.png",
     "country": "",
     "language": "",
     "group": "Sports",
     "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "beIN Sports 3 Turk (1080p)",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/5/53/BeIN_Sports_3_2017_Rectangle.png/revision/latest/scale-to-width-down/1000?cb=20251213114000",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8",
     "isHttps": false
   },
   {
@@ -3129,6 +3174,69 @@
     "language": "",
     "group": "Sports",
     "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "beIN Sports Xtra 3 (1080p)",
+    "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/logos-_beINSPORTSXTRA3.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "beIN Sports Xtra 4 (720p)",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRclZPKBJ19uLwHVtsdzc0a_SMaxHne7MiyG8KRmB-FlkPwiEMF6YXpp5pG&s=10",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "beIN Sports Xtra 5 (720p)",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSkp6IxRtgjtowTSi2Kc4dwr7IQTWeksc74Dhwczn7xmHUdLtK78r_lVA&s=10",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "beIN Sports Xtra 6 (720p)",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTgsn6DAZ83OYm60D1GTM45z_7Gwg3Mj7hz-SXQ7kCF2bZOx2ZrOo4LnE&s=10",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "beIN Sports Xtra 7 (720p)",
+    "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_07_bein.com_.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "beIN Sports Xtra 8 (720p)",
+    "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_08_Bein.com_.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "beIN Sports Xtra 9 (720p)",
+    "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_Digital_09_Bein.com_.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -3501,6 +3609,15 @@
     "isHttps": false
   },
   {
+    "name": "ESPN 6 Latin America (1080p)",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://38.250.174.39:8199/play/a01a/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "ESPN Deportes HD (720p)",
     "logo": "https://imgx.fubo.tv/station_logos/espn-hd-deportes_c.png",
     "country": "",
@@ -3852,6 +3969,15 @@
     "isHttps": false
   },
   {
+    "name": "IRIB 3 (1082p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/IRIB_TV3_LOGO.svg/960px-IRIB_TV3_LOGO.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Jiangsu Sports & Leisure Channel (576p)",
     "logo": "https://www.tvchinese.net/uploads/tv/jsty.jpg",
     "country": "",
@@ -4185,15 +4311,6 @@
     "isHttps": false
   },
   {
-    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Sports\",SuperTennis",
-    "logo": "https://upload.wikimedia.org/wikipedia/it/thumb/6/6a/SuperTennis_-_Logo_2016.svg/960px-SuperTennis_-_Logo_2016.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://57.128.225.206/stream/7/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Loverseny kozvetites (420p)",
     "logo": "https://i.imgur.com/IGajR6G.png",
     "country": "",
@@ -4482,6 +4599,15 @@
     "isHttps": false
   },
   {
+    "name": "SEC Network (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/SEC_Network_logo.svg/960px-SEC_Network_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Setanta Sports 3 (1080p)",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/b/bc/Setanta_Sports_3_2023.svg/revision/latest?cb=20230804060013",
     "country": "",
@@ -4671,25 +4797,7 @@
     "isHttps": false
   },
   {
-    "name": "TNT Sports (Argentina)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "TNT Sports (Argentina) SD (576p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://181.78.79.131:8000/play/a0mo",
-    "isHttps": false
-  },
-  {
-    "name": "TNT Sports (Chile) (480p)",
+    "name": "TNT Sports (480p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png",
     "country": "",
     "language": "",

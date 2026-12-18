@@ -1224,12 +1224,12 @@
     "isHttps": true
   },
   {
-    "name": "TL+ Santa Ana (720p) [Not 24/7]",
+    "name": "TL+ Santa Ana (1080p) [Not 24/7]",
     "logo": "https://www.image2url.com/r2/default/images/1795924796022-1a18d099-da37-471c-b2ab-0f6da5e1a222.png",
     "country": "",
     "language": "",
     "group": "Animation;Entertainment;Family;General;Series",
-    "url": "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8",
+    "url": "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/master.m3u8",
     "isHttps": true
   },
   {
@@ -1266,6 +1266,15 @@
     "language": "",
     "group": "Animation",
     "url": "https://amg01796-amg01796c19-rakuten-gb-7486.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugioh2en-rakutengb/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Yu-Gi-Oh! en espanol (1080p)",
+    "logo": "https://i.imgur.com/VH8RiHg.png",
+    "country": "",
+    "language": "",
+    "group": "Animation",
+    "url": "https://amg01796-amg01796c18-rakuten-es-7491.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugiohees-rakutenes/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -1436,7 +1445,7 @@
     "country": "",
     "language": "",
     "group": "Animation;Kids",
-    "url": "http://15.204.246.24:8080/DisneyHD/index.m3u8",
+    "url": "http://45.171.108.253:8888/DISNEY_CHANNEL/index.m3u8",
     "isHttps": false
   },
   {
@@ -1472,7 +1481,7 @@
     "country": "",
     "language": "",
     "group": "Animation;Kids",
-    "url": "http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8",
+    "url": "http://138.59.227.20:8000/play/a06w/index.m3u8",
     "isHttps": false
   },
   {

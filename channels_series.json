@@ -657,12 +657,12 @@
     "isHttps": true
   },
   {
-    "name": "Cold Case Files (1080p)",
+    "name": "Cold Case Files (1080p) [Geo-blocked]",
     "logo": "https://i.imgur.com/mowSfj6.png",
     "country": "",
     "language": "",
     "group": "Series",
-    "url": "https://aegis-cloudfront-1.tubi.video/1e764712-0649-4946-bd7e-f1bbba3be6fa/playlist.m3u8",
+    "url": "https://pb-ab2qxzv3xf291.akamaized.net/Cold_Case_Files.m3u8",
     "isHttps": true
   },
   {
@@ -864,12 +864,12 @@
     "isHttps": true
   },
   {
-    "name": "Dog the Bounty Hunter (1080p)",
+    "name": "Dog the Bounty Hunter (720p)",
     "logo": "https://i.imgur.com/lMICupK.png",
     "country": "",
     "language": "",
     "group": "Series",
-    "url": "https://aegis-cloudfront-1.tubi.video/ff0ad399-75ed-42ba-8c60-75bb6cb8c929/playlist.m3u8",
+    "url": "https://jmp2.uk/plu-6540fee72cf13100085d5a18.m3u8",
     "isHttps": true
   },
   {
@@ -936,12 +936,12 @@
     "isHttps": true
   },
   {
-    "name": "Ebony TV by Lionsgate (1080p)",
+    "name": "Ebony TV by Lionsgate (1080p) [Geo-blocked]",
     "logo": "https://provider-static.plex.tv/epg/cms/production/234d5377-ab07-41bf-acd6-34c17c1c051a/EbonyTV_Plex_Logo_Light_1500x1000.png",
     "country": "",
     "language": "",
     "group": "Movies;Series",
-    "url": "https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8",
+    "url": "https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8",
     "isHttps": true
   },
   {
@@ -1032,6 +1032,15 @@
     "language": "",
     "group": "Series",
     "url": "https://jmp2.uk/plu-62f4f90e39183b000769f12b.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "FreeTV Series Global",
+    "logo": "https://cms.freetv.tv/uploads/series_global_0b4913dd85.webp",
+    "country": "",
+    "language": "",
+    "group": "Series",
+    "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_global/live.livx/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -1464,15 +1473,6 @@
     "language": "",
     "group": "Series",
     "url": "https://jmp2.uk/plu-5ffcc5130fd98c0007f2e216.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "La Rosa de Guadalupe (360p)",
-    "logo": "https://i.imgur.com/tK9zOgo.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "https://app.viloud.tv/hls/channel/9c88161fe675b59d4b008c776f033960.m3u8",
     "isHttps": true
   },
   {
@@ -3402,12 +3402,12 @@
     "isHttps": true
   },
   {
-    "name": "TL+ Santa Ana (720p) [Not 24/7]",
+    "name": "TL+ Santa Ana (1080p) [Not 24/7]",
     "logo": "https://www.image2url.com/r2/default/images/1795924796022-1a18d099-da37-471c-b2ab-0f6da5e1a222.png",
     "country": "",
     "language": "",
     "group": "Animation;Entertainment;Family;General;Series",
-    "url": "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8",
+    "url": "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/master.m3u8",
     "isHttps": true
   },
   {
@@ -3438,12 +3438,12 @@
     "isHttps": true
   },
   {
-    "name": "Top Crime [Geo-blocked]",
+    "name": "Top Crime (1080p) [Geo-blocked]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Top_Crime_-_Logo_2013.svg/960px-Top_Crime_-_Logo_2013.svg.png",
     "country": "",
     "language": "",
     "group": "Series",
-    "url": "https://live3-mediaset-it.akamaized.net/content/hls_h0_clr_vos/live/channel(lt)/index.m3u8",
+    "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-lt/lt-clr.isml/index.m3u8",
     "isHttps": true
   },
   {
@@ -3843,6 +3843,15 @@
     "isHttps": false
   },
   {
+    "name": "CBC Drama (720p)",
+    "logo": "https://i.imgur.com/I8YdakH.png",
+    "country": "",
+    "language": "",
+    "group": "Series",
+    "url": "http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "CTV Dla Ciebie TV",
     "logo": "https://ukrtvr.org/images/%D0%A1%D1%83%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B5/CTV%20-%20Dla%20Ciebie%20TV.png",
     "country": "",
@@ -3930,6 +3939,15 @@
     "language": "",
     "group": "Movies;Series",
     "url": "http://tvsen7.aynascope.net/hbo2/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "La Rosa de Guadalupe (576p) [Not 24/7]",
+    "logo": "https://i.imgur.com/tK9zOgo.png",
+    "country": "",
+    "language": "",
+    "group": "Series",
+    "url": "http://192.168.1.36:8080/canal.m3u8",
     "isHttps": false
   },
   {

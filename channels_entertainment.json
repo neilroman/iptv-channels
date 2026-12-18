@@ -27,15 +27,6 @@
     "isHttps": true
   },
   {
-    "name": "13E (720p)",
-    "logo": "https://i.imgur.com/utI1tJV.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://origin.dpsgo.com/ssai/event/BBp0VeP6QtOOlH8nu3bWTg/master.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "16 Anni e Incinta",
     "logo": "https://images.pluto.tv/channels/60940a07d88ba90007b9cb71/colorLogoPNG.png",
     "country": "",
@@ -54,12 +45,12 @@
     "isHttps": true
   },
   {
-    "name": "20 [Geo-blocked]",
+    "name": "20 (1080p) [Geo-blocked]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/20_Mediaset_2018.svg/960px-20_Mediaset_2018.svg.png",
     "country": "",
     "language": "",
     "group": "Entertainment",
-    "url": "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(lb)/index.m3u8",
+    "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-lb/lb-clr.isml/index.m3u8",
     "isHttps": true
   },
   {
@@ -495,21 +486,21 @@
     "isHttps": true
   },
   {
-    "name": "Antena 21 (480p)",
+    "name": "Antena 21 (720p)",
     "logo": "https://i.imgur.com/QE0XWLh.png",
     "country": "",
     "language": "",
     "group": "Entertainment",
-    "url": "https://alba-do-antena7-c21.stream.mediatiquestream.com/index.m3u8",
+    "url": "https://cdn4.wind.do/streams/antena21/antena21_master.m3u8",
     "isHttps": true
   },
   {
-    "name": "Antena 21 HD (720p) [Not 24/7]",
+    "name": "Antena 21 HD (1080p)",
     "logo": "https://i.imgur.com/QE0XWLh.png",
     "country": "",
     "language": "",
     "group": "Entertainment",
-    "url": "https://hls.tvabierta.net/hls/021.m3u8",
+    "url": "https://ddycmnicl95kp.cloudfront.net/live/g0j7tkd8z6ih/master.m3u8",
     "isHttps": true
   },
   {
@@ -1431,15 +1422,6 @@
     "isHttps": true
   },
   {
-    "name": "Claro Vision TV (720p)",
-    "logo": "https://i.imgur.com/MpTgJMJ.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://streamunoapp.com:3057/live/clarovisiontvlive.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "COCO TV (1080p) [Not 24/7]",
     "logo": "https://i.imgur.com/CnAc7jU.png",
     "country": "",
@@ -2106,6 +2088,24 @@
     "isHttps": true
   },
   {
+    "name": "FreeTV Comedy",
+    "logo": "https://cms.freetv.tv/uploads/comedy_13a7ab94fb.webp",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_comedy/live.livx/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "FreeTV Comedy 2",
+    "logo": "https://cms.freetv.tv/uploads/freetvcomedy_6415d26723.webp",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/comedy_2_channel/live.livx/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Friday! International Kazakhstan (576p)",
     "logo": "https://i.imgur.com/N2z3EZC.png",
     "country": "",
@@ -2628,15 +2628,6 @@
     "isHttps": true
   },
   {
-    "name": "Hya TV (1080p)",
-    "logo": "https://i.imgur.com/XjBIi0e.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://freem3u.xyz/api/live/play.m3u8?vid=187",
-    "isHttps": true
-  },
-  {
     "name": "IERTBCS Canal 8.2 (1080p) [Not 24/7]",
     "logo": "https://i.imgur.com/R3icGuG.png",
     "country": "",
@@ -2724,6 +2715,15 @@
     "language": "",
     "group": "Entertainment",
     "url": "https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "ION Mystery (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/ION_Mystery_logo.svg/960px-ION_Mystery_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "https://bdd9b4ef.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fSU9OTXlzdGVyeV9ITFM/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -3903,6 +3903,15 @@
     "language": "",
     "group": "Entertainment",
     "url": "https://rds3.desdeparaguay.net/mitv/mitv/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "MIXIA TV (720p)",
+    "logo": "https://www.mixiatv.com/_cdn/brand/mixiatv-app-icon-1024.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment;General",
+    "url": "https://51-170-59-73.sslip.io/tv/mixiatv.m3u8",
     "isHttps": true
   },
   {
@@ -6120,12 +6129,12 @@
     "isHttps": true
   },
   {
-    "name": "TL+ Santa Ana (720p) [Not 24/7]",
+    "name": "TL+ Santa Ana (1080p) [Not 24/7]",
     "logo": "https://www.image2url.com/r2/default/images/1795924796022-1a18d099-da37-471c-b2ab-0f6da5e1a222.png",
     "country": "",
     "language": "",
     "group": "Animation;Entertainment;Family;General;Series",
-    "url": "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8",
+    "url": "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/master.m3u8",
     "isHttps": true
   },
   {
@@ -6975,6 +6984,15 @@
     "isHttps": false
   },
   {
+    "name": "Alrai TV (1080p)",
+    "logo": "https://i.imgur.com/ZohZFuq.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://edge01.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "ANT1 Cyprus (1080p)",
     "logo": "https://i.imgur.com/2KAObBt.png",
     "country": "",
@@ -7044,6 +7062,15 @@
     "language": "",
     "group": "Entertainment",
     "url": "http://167.249.23.102:8000/play/a0a3/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Bravo (720p)",
+    "logo": "https://i.imgur.com/JmTIRLF.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment;Lifestyle",
+    "url": "http://41.205.93.154/BRAVO/index.m3u8",
     "isHttps": false
   },
   {
@@ -7218,6 +7245,15 @@
     "isHttps": false
   },
   {
+    "name": "Discovery Family Middle East (720p)",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/4/43/Discovery_Family_%E2%80%93_2024_alternate.svg/revision/latest?cb=20241004210057",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Discovery World (1080p)",
     "logo": "https://i.imgur.com/yNFmUkE.png",
     "country": "",
@@ -7359,6 +7395,15 @@
     "language": "",
     "group": "Entertainment",
     "url": "http://192.151.150.154/live/hnyl.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Hya TV (576p)",
+    "logo": "https://i.imgur.com/XjBIi0e.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8",
     "isHttps": false
   },
   {

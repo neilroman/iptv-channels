@@ -153,15 +153,6 @@
     "isHttps": true
   },
   {
-    "name": "101TV Cádiz",
-    "logo": "https://yt3.googleusercontent.com/dFDfeITvIVgSQQSNlgLw1WJ98Icuw-WlYJXNp31UhoABX3LOrJjXafo6a2H9EfhrA9Ah9e84=s200",
-    "country": "",
-    "language": "",
-    "group": "Andalucía",
-    "url": "https://liveingesta318.cdnmedia.tv/101weblive/smil:CADIZ.smil/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "101TV Costa del Sol",
     "logo": "https://yt3.googleusercontent.com/dFDfeITvIVgSQQSNlgLw1WJ98Icuw-WlYJXNp31UhoABX3LOrJjXafo6a2H9EfhrA9Ah9e84=s200",
     "country": "",
@@ -203,7 +194,7 @@
     "country": "",
     "language": "",
     "group": "Andalucía",
-    "url": "https://liveingesta360.cdnmedia.tv/101televisionlive/smil:sevillaott.smil/playlist.m3u8",
+    "url": "https://liveingesta318.cdnmedia.tv/101televisionlive/smil:sevillaott.smil/playlist.m3u8?DVR",
     "isHttps": true
   },
   {
@@ -1126,7 +1117,7 @@
   },
   {
     "name": "BOM Cine",
-    "logo": "https://pbs.twimg.com/profile_images/1450728866377568257/B8HFyLJe_200x200.jpg",
+    "logo": "https://pbs.twimg.com/profile_images/2132459019826601984/PFGgrKY6_200x200.png",
     "country": "",
     "language": "",
     "group": "Generalistas",
@@ -2008,7 +1999,7 @@
   },
   {
     "name": "Durangaldeko TV",
-    "logo": "https://graph.facebook.com/dotbDurangaldekoTelebista/picture?width=200&height=200",
+    "logo": "https://yt3.ggpht.com/zxGEbUzyvKwryf1h8V8eFKOOS_Y98GFNorUURfOm3RyF4bERAXS-MLVNDmmC00dLhrOzJ8YTJtw=s200",
     "country": "",
     "language": "",
     "group": "País Vasco",
@@ -2503,7 +2494,7 @@
   },
   {
     "name": "Guada TV Media",
-    "logo": "https://graph.facebook.com/GuadaTV.TV/picture?width=200&height=200",
+    "logo": "https://pbs.twimg.com/profile_images/1512025853068288004/vk31jxCc_200x200.jpg",
     "country": "",
     "language": "",
     "group": "Castilla-La Mancha",
@@ -2840,7 +2831,7 @@
     "country": "",
     "language": "",
     "group": "Canarias",
-    "url": "https://5c0956165db0b.streamlock.net:8090/directo/_definst_/lancelot.television/master.m3u8",
+    "url": "https://live.lancelot.tv/directo/lancelot.television/1_2/index.m3u8",
     "isHttps": true
   },
   {
@@ -3510,7 +3501,7 @@
     "isHttps": true
   },
   {
-    "name": "Radio 3 España",
+    "name": "Radio 3 RNE España",
     "logo": "https://graph.facebook.com/radio3/picture?width=200&height=200",
     "country": "",
     "language": "",
@@ -3519,7 +3510,7 @@
     "isHttps": true
   },
   {
-    "name": "Ràdio 4",
+    "name": "Ràdio 4 RNE",
     "logo": "https://pbs.twimg.com/profile_images/1849411372498530304/xy9er_VU_200x200.jpg",
     "country": "",
     "language": "",
@@ -3528,7 +3519,7 @@
     "isHttps": true
   },
   {
-    "name": "Ràdio 4",
+    "name": "Ràdio 4 RNE",
     "logo": "https://pbs.twimg.com/profile_images/1849411372498530304/xy9er_VU_200x200.jpg",
     "country": "",
     "language": "",
@@ -3537,7 +3528,7 @@
     "isHttps": true
   },
   {
-    "name": "Radio 5",
+    "name": "Radio 5 RNE",
     "logo": "https://pbs.twimg.com/profile_images/2116820353640964096/JDGVKMUL_200x200.jpg",
     "country": "",
     "language": "",
@@ -3573,7 +3564,7 @@
     "isHttps": true
   },
   {
-    "name": "Radio Nacional",
+    "name": "Radio Nacional RNE",
     "logo": "https://graph.facebook.com/radionacionalrne/picture?width=200&height=200",
     "country": "",
     "language": "",
@@ -3858,6 +3849,24 @@
     "language": "",
     "group": "Eventuales",
     "url": "https://rtvelivestream.rtve.es/eventual/gofast/playm28_main_dvr.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "RTVE Navidad (RTVE)",
+    "logo": "https://graph.facebook.com/rtveplay/picture?width=200&height=200",
+    "country": "",
+    "language": "",
+    "group": "Eventuales",
+    "url": "https://ztnr.rtve.es/ztnr/16838746.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "RTVE Navidad (RTVE)",
+    "logo": "https://graph.facebook.com/rtveplay/picture?width=200&height=200",
+    "country": "",
+    "language": "",
+    "group": "Eventuales",
+    "url": "https://rtvelivestream.rtve.es/eventual/gofast/playm25_main_dvr.m3u8",
     "isHttps": true
   },
   {
