@@ -1413,6 +1413,15 @@
     "isHttps": true
   },
   {
+    "name": "BBC News UK HD (720p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "BBC Persian (1080p)",
     "logo": "https://i.imgur.com/4uTMnPb.png",
     "country": "",
@@ -6606,15 +6615,6 @@
     "isHttps": true
   },
   {
-    "name": "Rai News 24 (720p)",
-    "logo": "https://i.imgur.com/n2u57y3.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "https://rainews1-live.akamaized.net/hls/live/598326/rainews1/rainews1/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Rai News 24 HD (1080p)",
     "logo": "https://i.imgur.com/n2u57y3.png",
     "country": "",
@@ -6810,6 +6810,15 @@
     "language": "",
     "group": "News",
     "url": "https://live.obitv.com.do/canal27.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "RNN DOS (1080p)",
+    "logo": "https://i.imgur.com/12Z9qPw.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://live.obitv.com.do/canal67.m3u8",
     "isHttps": true
   },
   {
@@ -7758,15 +7767,6 @@
     "isHttps": true
   },
   {
-    "name": "TV 2 News",
-    "logo": "https://i.imgur.com/7oFcuJd.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=937818566",
-    "isHttps": true
-  },
-  {
     "name": "TV A Folha (720p)",
     "logo": "https://i.imgur.com/I7XGMhj.png",
     "country": "",
@@ -8636,7 +8636,7 @@
     "country": "",
     "language": "",
     "group": "News",
-    "url": "http://45.171.108.253:8888/ATV/index.m3u8",
+    "url": "http://190.93.224.42/ATV-PLUS/index.m3u8",
     "isHttps": false
   },
   {
@@ -8655,15 +8655,6 @@
     "language": "",
     "group": "News",
     "url": "http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "BBC News UK HD (1080p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "http://45.153.96.44:8001",
     "isHttps": false
   },
   {
@@ -8781,6 +8772,15 @@
     "language": "",
     "group": "News",
     "url": "http://168.228.44.241:9997/play/a073/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "CNN International MENA (576p)",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "http://edge01.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8",
     "isHttps": false
   },
   {
@@ -9077,7 +9077,7 @@
     "country": "",
     "language": "",
     "group": "News",
-    "url": "http://170.83.49.66:8083/JOVEMPANNEWSHD/index.m3u8",
+    "url": "http://186.219.52.187/jp_news/index.m3u8",
     "isHttps": false
   },
   {
@@ -9195,24 +9195,6 @@
     "language": "",
     "group": "News",
     "url": "http://103.175.73.12:8080/live/607/607_0.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"News\",CNN International South Asia",
-    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "http://103.253.74.210:7070/stream/115/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"News\",Fox News International",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "http://103.253.74.210:7070/stream/124/index.m3u8",
     "isHttps": false
   },
   {
@@ -9459,6 +9441,15 @@
     "isHttps": false
   },
   {
+    "name": "Rai News 24 (1080p)",
+    "logo": "https://i.imgur.com/n2u57y3.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/rai-news-24/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Record News (720p)",
     "logo": "https://i.imgur.com/HZDRG0K.png",
     "country": "",
@@ -9618,15 +9609,6 @@
     "language": "",
     "group": "News",
     "url": "http://181.78.211.244:8005/play/a0cc/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "TN (1080p)",
-    "logo": "https://i.imgur.com/vFwPhPS.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "http://158.172.155.130:8000/play/a0dp/index.m3u8",
     "isHttps": false
   },
   {

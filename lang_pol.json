@@ -171,39 +171,12 @@
     "isHttps": true
   },
   {
-    "name": "Eurosport 3 Polska (1080p)",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/d/da/Eurosport_3_2022.svg/revision/latest?cb=20220418054130",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F5121596371c5191ed9b35",
-    "isHttps": true
-  },
-  {
-    "name": "Eurosport 4 Polska (1080p)",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/a/ae/Eurosport_4_2022.svg/revision/latest?cb=20220418053934",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2896573317d9d69e0e2d72",
-    "isHttps": true
-  },
-  {
     "name": "EWTN Poland (1080p)",
     "logo": "https://i.imgur.com/VtKYELf.png",
     "country": "",
     "language": "",
     "group": "Religious",
     "url": "https://cdn3.wowza.com/1/ZHdrMWt1NjlDSzFu/bzdDVG10/hls/live/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Film Mania Poland",
-    "logo": "https://i.imgur.com/crhsomk.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3165750608",
     "isHttps": true
   },
   {
@@ -252,24 +225,6 @@
     "isHttps": true
   },
   {
-    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Documentary\",DocuBox Polska",
-    "logo": "https://i.imgur.com/pX4U9OG.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F28937292062f43eb29b758",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Entertainment\",Gametoon Polska",
-    "logo": "https://upload.wikimedia.org/wikipedia/tr/b/b6/Gametoon_HD_logo.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3115121417365d361fa7f9",
-    "isHttps": true
-  },
-  {
     "name": "Mango (Poland) (1080p) [Geo-blocked]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/7/73/NewLogoMango.svg",
     "country": "",
@@ -294,15 +249,6 @@
     "language": "",
     "group": "General",
     "url": "https://1409502578.rsc.cdn77.org/live/stream-1/chunklist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Nickelodeon (Poland) (1080p)",
-    "logo": "https://i.imgur.com/E84jnP8.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/5189779876700e71d303b",
     "isHttps": true
   },
   {
@@ -630,6 +576,15 @@
     "isHttps": false
   },
   {
+    "name": "AMC Europe Poland (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://edge01.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "AXN Black (Poland) (576i)",
     "logo": "https://i.imgur.com/Nqvx6nz.png",
     "country": "",
@@ -945,6 +900,15 @@
     "isHttps": false
   },
   {
+    "name": "Music TV PL (576p)",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/6/69/Music_TV_PL.svg/revision/latest?cb=20261203182426",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "http://edge01.cdn.omxx.net/live/pl/pl/unit/nuta_tv/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Nat Geo People (576i)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/New_NatGeo_People_logo.svg/960px-New_NatGeo_People_logo.svg.png",
     "country": "",
@@ -987,6 +951,15 @@
     "language": "",
     "group": "General",
     "url": "http://92.114.85.87:8001/play/a013/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Paramount Network (Poland) (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Movies;Series",
+    "url": "http://edge01.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8",
     "isHttps": false
   },
   {

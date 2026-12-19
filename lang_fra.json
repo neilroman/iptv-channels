@@ -490,7 +490,7 @@
     "logo": "https://i.imgur.com/RgKaoe4.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "Kids",
     "url": "https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8",
     "isHttps": true
   },
@@ -522,7 +522,7 @@
     "isHttps": true
   },
   {
-    "name": "Canal 9 (Switzerland) (1080p)",
+    "name": "Canal 9 (1080p)",
     "logo": "https://i.imgur.com/TNciMh2.png",
     "country": "",
     "language": "",
@@ -846,15 +846,6 @@
     "isHttps": true
   },
   {
-    "name": "Comedie+ (1080p)",
-    "logo": "https://i.imgur.com/ArgX0Af.png",
-    "country": "",
-    "language": "",
-    "group": "Comedy",
-    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1928514641c723cfdf588b",
-    "isHttps": true
-  },
-  {
     "name": "Comedy Central (France) (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
     "country": "",
@@ -987,15 +978,6 @@
     "language": "",
     "group": "General",
     "url": "https://stream.digitalchannel.bj/live/ds_64de185c18c9d786a760f01e0e592348.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Disney Channel (France)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5",
     "isHttps": true
   },
   {
@@ -4326,6 +4308,15 @@
     "language": "",
     "group": "General",
     "url": "http://teleginen.srfms.com:1935/teleginen/livestream/playlist.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "RFM TV (504p)",
+    "logo": "https://i.imgur.com/FVDTJxW.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8",
     "isHttps": false
   },
   {
