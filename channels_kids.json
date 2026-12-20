@@ -450,6 +450,15 @@
     "isHttps": true
   },
   {
+    "name": "Cartoonito Latin America Mexico (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Animation;Kids",
+    "url": "https://streaming.onnethn.com/CARTOONITO/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "CBBC (720p) [Geo-blocked]",
     "logo": "https://i.imgur.com/tk8G4CU.png",
     "country": "",
@@ -465,6 +474,15 @@
     "language": "",
     "group": "Kids",
     "url": "https://cdn.stmify.com/bbc/stream/CBBC/hevc_iptv_mse_v0.mpd",
+    "isHttps": true
+  },
+  {
+    "name": "CBeebies (Poland) (360p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/1/16/CBeebies.svg/960px-CBeebies.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "https://gist.githubusercontent.com/xykt-fix/e01ce187bbad74d0a0c5a86e0fc1b885/raw/eb00491161b819c2321733e929a27aeb2972b416/cbeeb-stream.m3u8",
     "isHttps": true
   },
   {
@@ -510,15 +528,6 @@
     "language": "",
     "group": "Kids;Public",
     "url": "https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Cufo",
-    "logo": "https://i.imgur.com/GbBHtwD.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "https://digitalb-live.morescreens.com/DAL_1_005/playlist.m3u8?application_id=backoffice1&application_installation_id=1&authority_instance_id=spectar-prd-digitalb&detected_delivery_method=hls&id=DAL_1_005&playlist_template=nginx&profile_id=1&ps=94d0066599d8f74d1c090e93ac4617b6491d3629d2e2d770870fcef1f7effa25b204aa53b3821da5e9e65bee8e94331bcae2cb344d0739ca3a938b4ef2051cc8&subscriber_id=1&token=142cda7d50870275a9ca7988ff001b32ab30709b&uuid=backoffice1&vh=7ab82e63aae8510c6b37ea16da502e54e441a5a1a88bce0c8ed63da99bce948d86253d64ae00424dda8b9c8b6e2cd0f6cd79d8b0a56e10759210cdf4f6761d11&video_id=12498",
     "isHttps": true
   },
   {
@@ -603,21 +612,21 @@
     "isHttps": true
   },
   {
+    "name": "Disney Junior (United States) (720p) [Not 24/7]",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9",
+    "isHttps": true
+  },
+  {
     "name": "Disney TV (576p)",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/b/bd/Disney_TV.svg/revision/latest?cb=20260702151217",
     "country": "",
     "language": "",
     "group": "Kids",
     "url": "https://wer.hopslan.com/disneyX/index.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Disney XD (United States) (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9",
     "isHttps": true
   },
   {
@@ -888,15 +897,6 @@
     "language": "",
     "group": "Kids;Series",
     "url": "https://jmp2.uk/plu-632c6df43d2bc5000751f621.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "IRIB Omid (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/IRIB_Omid.svg/500px-IRIB_Omid.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "https://ncdn.telewebion.ir/omid/live/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -2709,6 +2709,15 @@
     "isHttps": false
   },
   {
+    "name": "Bang Bang (576p)",
+    "logo": "https://i.imgur.com/lpS2PpS.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://edge01.cdn.omxx.net/live/al/al/unit/bang_bang/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Baraem (1080p)",
     "logo": "https://i.imgur.com/7woV4Cz.png",
     "country": "",
@@ -2889,15 +2898,6 @@
     "isHttps": false
   },
   {
-    "name": "Cartoon Network CEE Poland",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Animation;Kids",
-    "url": "http://92.114.85.87:8007/play/a009",
-    "isHttps": false
-  },
-  {
     "name": "Cartoon Network CEE Ukraine (576p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
     "country": "",
@@ -2961,15 +2961,6 @@
     "isHttps": false
   },
   {
-    "name": "Cartoonito CEE Poland (1080p)",
-    "logo": "https://i.imgur.com/9MrzLb1.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://92.114.85.87:8007/play/a008",
-    "isHttps": false
-  },
-  {
     "name": "Cartoonito Latin America (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
     "country": "",
@@ -2985,15 +2976,6 @@
     "language": "",
     "group": "Animation;Kids",
     "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "CBeebies (Poland) (576p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/1/16/CBeebies.svg/960px-CBeebies.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://92.114.85.87:8017/play/a004/index.m3u8",
     "isHttps": false
   },
   {
@@ -3048,6 +3030,15 @@
     "language": "",
     "group": "Kids",
     "url": "http://88.212.15.50/live/ct_art_avc_25p/playlist.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Cufo (576p)",
+    "logo": "https://i.imgur.com/GbBHtwD.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://edge01.cdn.omxx.net/live/al/al/unit/cufo/index.m3u8",
     "isHttps": false
   },
   {
@@ -3267,16 +3258,7 @@
     "isHttps": false
   },
   {
-    "name": "Disney Junior (United States) (480p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://tvsen5.aynascope.net/disney/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Disney XD (Poland) (576p)",
+    "name": "Disney XD (576p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg",
     "country": "",
     "language": "",
@@ -3357,6 +3339,15 @@
     "isHttps": false
   },
   {
+    "name": "IRIB Omid (1082p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/IRIB_Omid.svg/500px-IRIB_Omid.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "JeemTV (1080p)",
     "logo": "https://i.imgur.com/dvCrNQ8.png",
     "country": "",
@@ -3381,15 +3372,6 @@
     "language": "",
     "group": "Kids",
     "url": "http://edge01.cdn.omxx.net/live/it/it/unit/k2/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "KidOO (1080p) [Geo-blocked]",
-    "logo": "https://digitaltv.prensariozone.com/wp-content/uploads/2022/11/Logo-KidOO.png",
-    "country": "",
-    "language": "",
-    "group": "Animation;Kids",
-    "url": "http://15.204.246.24:8080/KidooHD/index.m3u8",
     "isHttps": false
   },
   {
@@ -3573,15 +3555,6 @@
     "isHttps": false
   },
   {
-    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Kids\",Nickelodeon (Italy)",
-    "logo": "https://i.imgur.com/E84jnP8.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://185.227.34.104/stream/117/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Kids\",Nicktoons (Germany)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png",
     "country": "",
@@ -3672,15 +3645,6 @@
     "isHttps": false
   },
   {
-    "name": "Nick Jr. (Poland) (576i)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://92.114.85.87:8013/play/a004/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Nick Jr. (Romania) (576i)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
     "country": "",
@@ -3735,6 +3699,15 @@
     "isHttps": false
   },
   {
+    "name": "Nickelodeon (Italy) (720p)",
+    "logo": "https://i.imgur.com/E84jnP8.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/nickelodeon/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Nickelodeon (Netherlands)",
     "logo": "https://i.imgur.com/E84jnP8.png",
     "country": "",
@@ -3768,6 +3741,15 @@
     "language": "",
     "group": "Kids",
     "url": "http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Nickelodeon (United States) (1080p)",
+    "logo": "https://i.imgur.com/E84jnP8.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8",
     "isHttps": false
   },
   {
@@ -3831,15 +3813,6 @@
     "language": "",
     "group": "Kids",
     "url": "http://88.212.15.50/live/test_nicktoons/playlist.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Nicktoons (Poland) (576i)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/be/Nicktoons_Logo_2023.svg",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://92.114.85.87:8013/play/a008/index.m3u8",
     "isHttps": false
   },
   {
@@ -3915,12 +3888,12 @@
     "isHttps": false
   },
   {
-    "name": "Polsat JimJam (576i)",
+    "name": "Polsat JimJam (576p)",
     "logo": "https://i.imgur.com/GjppUlg.png",
     "country": "",
     "language": "",
     "group": "Kids",
-    "url": "http://92.114.85.87:8014/play/a00d/index.m3u8",
+    "url": "http://185.227.34.179:8080/jimjam/index.m3u8",
     "isHttps": false
   },
   {
@@ -4014,34 +3987,25 @@
     "isHttps": false
   },
   {
-    "name": "TeenNick (Poland) (576i)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/TeenNick_logo_2023_%28outline%29.svg/1280px-TeenNick_logo_2023_%28outline%29.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://92.114.85.87:8010/play/a009/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "TeenNick (United States) (432p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/TeenNick_logo_2023_%28outline%29.svg/1280px-TeenNick_logo_2023_%28outline%29.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://tvsen7.aynascope.net/teennick/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Teletoon+ HD (1080i)",
+    "name": "Teletoon+",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/T%C3%A9l%C3%A9toon%2B_Logo.png/960px-T%C3%A9l%C3%A9toon%2B_Logo.png",
     "country": "",
     "language": "",
     "group": "Animation;Kids",
-    "url": "http://92.114.85.87:8009/play/a006/index.m3u8",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8",
     "isHttps": false
   },
   {
-    "name": "TiJi (576p)",
+    "name": "TiJi (France)",
+    "logo": "https://i.imgur.com/ZjsfAGb.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "TiJi (Russia) (576p)",
     "logo": "https://i.imgur.com/QCOUJ30.png",
     "country": "",
     "language": "",
@@ -4074,6 +4038,15 @@
     "language": "",
     "group": "Animation;Kids",
     "url": "http://170.83.16.50/TOONCAST/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Tring Tring (720p)",
+    "logo": "https://i.imgur.com/VrXyMt5.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://edge01.cdn.omxx.net/live/al/al/unit/tring_tring/index.m3u8",
     "isHttps": false
   },
   {

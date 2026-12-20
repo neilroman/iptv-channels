@@ -441,6 +441,15 @@
     "isHttps": true
   },
   {
+    "name": "AnimationVideoPhoto WebTV (720p)",
+    "logo": "https://direct.animationvideophoto.fr/logo/logo-webtv.png",
+    "country": "",
+    "language": "",
+    "group": "Culture;Entertainment;Movies;Music",
+    "url": "https://direct.animationvideophoto.fr/avptv/auto/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Anixe + (360p)",
     "logo": "https://i.imgur.com/hvGJ2oa.png",
     "country": "",
@@ -1023,15 +1032,6 @@
     "language": "",
     "group": "Entertainment",
     "url": "https://cfatunwadigital.streamguys1.com/brilatv/brilatv/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "C Star (720p)",
-    "logo": "https://i.imgur.com/w4kAX1V.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -2142,15 +2142,6 @@
     "isHttps": true
   },
   {
-    "name": "FX (United States) (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://tvsen7.aynascope.net/fx/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "FX 1",
     "logo": "",
     "country": "",
@@ -2544,6 +2535,15 @@
     "language": "",
     "group": "Entertainment",
     "url": "https://jmp2.uk/plu-6537abf42cf1310008441686.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Hola! TV Latin America (720p)",
+    "logo": "https://i.imgur.com/i0Qexxd.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "https://streaming.onnethn.com/HOLA_TV/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -3168,15 +3168,6 @@
     "isHttps": true
   },
   {
-    "name": "Lifetime",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://tvsen7.aynascope.net/lifetime/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Lifetime Latin America Mexico (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png",
     "country": "",
@@ -3546,6 +3537,15 @@
     "isHttps": true
   },
   {
+    "name": "Maasranga TV (720p)",
+    "logo": "https://i.imgur.com/uVZJMed.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "https://tvsen5.aynaott.com/maasrangatv/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Magic PowerRadio (288p) [Not 24/7]",
     "logo": "https://i.imgur.com/sWcwIte.png",
     "country": "",
@@ -3633,15 +3633,6 @@
     "language": "",
     "group": "Entertainment",
     "url": "https://cdn.pishow.tv/ott/live/1013/master.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Mansudae Television (1080i) [Not 24/7]",
-    "logo": "https://i.imgur.com/7xowUs2.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://live.koryocdn.org/mansudae/index.m3u8",
     "isHttps": true
   },
   {
@@ -7056,6 +7047,15 @@
     "isHttps": false
   },
   {
+    "name": "BBC America (1080p)",
+    "logo": "https://imgx.fubo.tv/station_logos/bbc-america_c.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Bravo (720p)",
     "logo": "https://i.imgur.com/JmTIRLF.png",
     "country": "",
@@ -7071,6 +7071,24 @@
     "language": "",
     "group": "Entertainment",
     "url": "http://23.237.104.106:8080/USA_BUZZR/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "C Star (1080p)",
+    "logo": "https://i.imgur.com/w4kAX1V.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/c_star/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Canal+ (720p)",
+    "logo": "https://i.imgur.com/5HcyMnW.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8",
     "isHttps": false
   },
   {
@@ -7164,6 +7182,15 @@
     "isHttps": false
   },
   {
+    "name": "Discovery Channel (France)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Discovery Channel (Hungary)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
     "country": "",
@@ -7179,6 +7206,15 @@
     "language": "",
     "group": "Entertainment",
     "url": "http://102.129.186.182:81/discovery/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Discovery Channel (Norway) (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://edge02.cdn.omxx.net/live/no/no/discovery/discovery_channel_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -7341,15 +7377,6 @@
     "language": "",
     "group": "Entertainment",
     "url": "http://103.215.194.93:8282/hls/fortunetv/vmix.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Fox (Poland) (576i)",
-    "logo": "https://i.imgur.com/hSDN9YQ.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "http://92.114.85.87:8015/play/a00a/index.m3u8",
     "isHttps": false
   },
   {
@@ -7632,30 +7659,12 @@
     "isHttps": false
   },
   {
-    "name": "like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Entertainment\",MTV Global",
-    "logo": "https://i.imgur.com/n2BoU7Q.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "http://85.14.32.26:8800/udp/239.100.10.67:5000",
-    "isHttps": false
-  },
-  {
     "name": "like Gecko) Chrome/149.0.0.0 Safari/537.36\" group-title=\"Entertainment\",Star Channel (Portugal)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",
     "country": "",
     "language": "",
     "group": "Entertainment",
     "url": "http://znty.dyndns.org:5010/hls/fox.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Entertainment\",Antena HD",
-    "logo": "https://i.imgur.com/obwYQZC.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "http://92.114.85.87:8010/play/a00g/index.m3u8",
     "isHttps": false
   },
   {
@@ -7683,15 +7692,6 @@
     "language": "",
     "group": "Entertainment",
     "url": "http://88.212.7.14/live/m2_hun/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Maasranga TV (720p)",
-    "logo": "https://i.imgur.com/uVZJMed.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "http://tvsen5.aynascope.net/maasrangatv/index.m3u8",
     "isHttps": false
   },
   {
@@ -7764,6 +7764,24 @@
     "language": "",
     "group": "Entertainment",
     "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Mix Bel Araby (720p)",
+    "logo": "https://i.imgur.com/KucgM9c.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Mix One (576p)",
+    "logo": "https://scontent.floo1-1.fna.fbcdn.net/v/t39.30808-6/277225837_134631645766228_3889156647454421731_n.jpg?stp=dst-webp_fr_q70&_nc_cat=1&ccb=1-7&_nc_sid=cc3e7e&_nc_ohc=kFRrEz9jc2UQ7kNvwGIAtX_&_nc_oc=AdoHsQx7tz23W4REn45miRcK4oo42U7AMq5U2EBpL9724IBXmEeb2XELQuG5Mng42n0&_nc_zt=23&_nc_ht=scontent.floo1-1.fna&_nc_gid=VmNZ5nyt-Lof-U1DQMyf_A&_nc_ss=7b389&oh=00_AQV0xoPjQzhlEKZ3hlWeevvqvWecFjA4gBqbBdf48z27Iw&oe=6B2A0875",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8",
     "isHttps": false
   },
   {

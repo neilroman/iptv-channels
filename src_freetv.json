@@ -954,6 +954,15 @@
     "isHttps": true
   },
   {
+    "name": "Alawla TV",
+    "logo": "https://alawla.tv/logo.png",
+    "country": "IQ",
+    "language": "",
+    "group": "Iraq",
+    "url": "https://live.alawla.tv/hls/stream.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "AlbKanale Music TV Ⓢ",
     "logo": "https://i.imgur.com/JdKxscs.png",
     "country": "AL",
@@ -978,6 +987,15 @@
     "language": "",
     "group": "Finland",
     "url": "https://irrtv2.digitacdn.net/live/ott/irrtv/playlist.m3u8?organizationId=229401409&suiteItemId=230439940",
+    "isHttps": true
+  },
+  {
+    "name": "AlföldTV",
+    "logo": "http://www.dealood.com/content/uploads/images/March2019/5c9721a07ea87-images-large.png",
+    "country": "HU",
+    "language": "",
+    "group": "Hungary",
+    "url": "https://cloudfront41.lexanetwork.com:1344/relay01/livestream006.sdp/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -1527,6 +1545,15 @@
     "language": "",
     "group": "Italy",
     "url": "https://ed05.top-ix.org/avtvlive/azzurra/streaming/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Bajai TV",
+    "logo": "https://i.imgur.com/cyReGWh.png",
+    "country": "HU",
+    "language": "",
+    "group": "Hungary",
+    "url": "https://cloudfront41.lexanetwork.com:1344/relay01/livestream002.sdp/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -2220,6 +2247,15 @@
     "language": "",
     "group": "Poland",
     "url": "https://emisja2.btb.j00r.us/iptv/session/4/hls.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Budakalász Ⓨ",
+    "logo": "https://i.imgur.com/MGkvVQg.png",
+    "country": "HU",
+    "language": "",
+    "group": "Hungary",
+    "url": "https://www.youtube.com/tvbudakalasz/live",
     "isHttps": true
   },
   {
@@ -3636,6 +3672,15 @@
     "isHttps": true
   },
   {
+    "name": "DikhTv Ⓨ",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/34/Dikhtv.png",
+    "country": "HU",
+    "language": "",
+    "group": "Hungary",
+    "url": "https://www.youtube.com/c/DikhTvGipsyTv/live",
+    "isHttps": true
+  },
+  {
     "name": "DION",
     "logo": "https://i.imgur.com/13MverN.png",
     "country": "GR",
@@ -4290,15 +4335,6 @@
     "language": "",
     "group": "Greece",
     "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports4/default/index.mpd",
-    "isHttps": true
-  },
-  {
-    "name": "ES TV (Esztergom)",
-    "logo": "",
-    "country": "HU",
-    "language": "",
-    "group": "Hungary",
-    "url": "https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE040.sdp/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -6030,15 +6066,6 @@
     "isHttps": true
   },
   {
-    "name": "Jászsági Térségi TV",
-    "logo": "",
-    "country": "HU",
-    "language": "",
-    "group": "Hungary",
-    "url": "https://cloudfront44.lexanetwork.com:1344/relay01/broadcast007.sdp/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Jazz TV",
     "logo": "https://i.imgur.com/4U6Ju5G.png",
     "country": "MK",
@@ -6837,6 +6864,15 @@
     "language": "",
     "group": "North Macedonia",
     "url": "https://stream.nasatv.com.mk/lovetv/hls/lovetv_live.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Lóverseny közvetítés",
+    "logo": "https://kincsempark.hu/wp-content/uploads/2016/11/fejlec_logo_f-1.png",
+    "country": "HU",
+    "language": "",
+    "group": "Hungary",
+    "url": "https://cloudfront41.lexanetwork.com:1344/xrelay/loverseny2.sdp/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -7875,6 +7911,33 @@
     "isHttps": true
   },
   {
+    "name": "News18 Bangla",
+    "logo": "https://dtil.tmsimg.com/assets/s143607_ld_h15_aa.png",
+    "country": "IN",
+    "language": "",
+    "group": "India",
+    "url": "https://nw18live.cdn.jio.com/bpk-tv/News18_Bangla_NW18_MOB/output01/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "News18 Bihar Jharkhand",
+    "logo": "https://dtil.tmsimg.com/assets/s143608_ld_h9_aa.png",
+    "country": "IN",
+    "language": "",
+    "group": "India",
+    "url": "https://nw18live.cdn.jio.com/bpk-tv/News18_Bihar_Jharkhand_NW18_MOB/output01/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "News18 Gujarati",
+    "logo": "https://dtil.tmsimg.com/assets/s143609_ld_h15_aa.png",
+    "country": "IN",
+    "language": "",
+    "group": "India",
+    "url": "https://nw18live.cdn.jio.com/bpk-tv/News18_Gujarati_NW18_MOB/output01/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "News18 India Ⓨ",
     "logo": "https://i.imgur.com/BR4BUAw.png",
     "country": "IN",
@@ -7890,6 +7953,15 @@
     "language": "",
     "group": "India",
     "url": "https://nw18live.cdn.jio.com/bpk-tv/News18_Kannada_NW18_MOB/output01/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "News18 Kerala",
+    "logo": "https://dtil.tmsimg.com/assets/s143613_ld_h15_aa.png",
+    "country": "IN",
+    "language": "",
+    "group": "India",
+    "url": "https://nw18live.cdn.jio.com/bpk-tv/News18_Kerala_NW18_MOB/output01/index.m3u8",
     "isHttps": true
   },
   {
@@ -7911,6 +7983,24 @@
     "isHttps": true
   },
   {
+    "name": "News18 Odia",
+    "logo": "https://dtil.tmsimg.com/assets/s143616_ld_h15_aa.png",
+    "country": "IN",
+    "language": "",
+    "group": "India",
+    "url": "https://nw18live.cdn.jio.com/bpk-tv/News18_Odia_NW18_MOB/output01/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "News18 Rajasthan",
+    "logo": "https://dtil.tmsimg.com/assets/s143618_ld_h9_aa.png",
+    "country": "IN",
+    "language": "",
+    "group": "India",
+    "url": "https://nw18live.cdn.jio.com/bpk-tv/News18_Rajasthan_NW18_MOB/output01/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "News18 Telugu Ⓨ",
     "logo": "https://i.imgur.com/NsieorM.jpeg",
     "country": "IN",
@@ -7920,12 +8010,12 @@
     "isHttps": true
   },
   {
-    "name": "News18 UP Uttarakhand Ⓨ",
+    "name": "News18 UP Uttarakhand",
     "logo": "https://i.imgur.com/nKwoe8n.png",
     "country": "IN",
     "language": "",
     "group": "India",
-    "url": "https://www.youtube.com/@News18UPUttarakhand/live",
+    "url": "https://nw18live.cdn.jio.com/bpk-tv/News18_UP_Uttarakhand_NW18_MOB/output01/index.m3u8",
     "isHttps": true
   },
   {
@@ -8385,6 +8475,15 @@
     "language": "",
     "group": "Korea",
     "url": "https://allanf181.github.io/adaptive-streams/streams/kr/OBSGyeonginTV.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "OcioNews TV",
+    "logo": "https://tv.ocionews.com/core/modules/ocionews-tv-platform/assets/channel-logos-cwv/OcioNews-TV-150i.webp?v=20261022",
+    "country": "ES",
+    "language": "",
+    "group": "Spain",
+    "url": "https://stream.ocionews.com/ocionews/index.m3u8",
     "isHttps": true
   },
   {
@@ -10248,6 +10347,15 @@
     "language": "",
     "group": "USA",
     "url": "https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/Revn/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Riah TV",
+    "logo": "https://riahstudio.github.io/riah-tv/logo-512.png",
+    "country": "US",
+    "language": "",
+    "group": "USA",
+    "url": "https://tv.riahstudio.com/live.m3u8",
     "isHttps": true
   },
   {
@@ -13392,21 +13500,21 @@
     "isHttps": true
   },
   {
+    "name": "The pet collective – Pluto TV",
+    "logo": "https://i.imgur.com/034PrSz.png",
+    "country": "",
+    "language": "",
+    "group": "VOD Italy",
+    "url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60801317a0ccef00072aaf75/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
+    "isHttps": true
+  },
+  {
     "name": "The Pet Collective Poland (720p)",
     "logo": "https://i.imgur.com/yH7n2dF.png",
     "country": "PL",
     "language": "",
     "group": "Poland",
     "url": "https://6ec8627d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1RoZVBldENvbGxlY3RpdmVfSExT/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "The pet collective �� Pluto TV",
-    "logo": "https://i.imgur.com/034PrSz.png",
-    "country": "",
-    "language": "",
-    "group": "VOD Italy",
-    "url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60801317a0ccef00072aaf75/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
     "isHttps": true
   },
   {
@@ -14067,6 +14175,24 @@
     "isHttps": true
   },
   {
+    "name": "TV Alsace",
+    "logo": "https://i.imgur.com/zaJDEOv.png",
+    "country": "FR",
+    "language": "",
+    "group": "France",
+    "url": "https://tvs.kasumay.international/hls/radioalsace.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "TV Alsace International",
+    "logo": "https://i.imgur.com/Xk7g2bW.png",
+    "country": "FR",
+    "language": "",
+    "group": "France",
+    "url": "https://tvs.kasumay.international/hls/radioalsaceintl.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "TV Apollon Ⓢ",
     "logo": "https://i.imgur.com/gUz2AjM.png",
     "country": "AL",
@@ -14163,6 +14289,15 @@
     "language": "",
     "group": "Monaco",
     "url": "https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-3619daefb66b/b702b2b9-aebd-436c-be69-2118f56f3d86/master.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "TV Mulhouse",
+    "logo": "https://i.imgur.com/4esQG8H.png",
+    "country": "FR",
+    "language": "",
+    "group": "France",
+    "url": "https://tvs.kasumay.international/hls/radiomulhouse.m3u8",
     "isHttps": true
   },
   {
@@ -16974,15 +17109,6 @@
     "isHttps": false
   },
   {
-    "name": "DikhTv Ⓨ",
-    "logo": "TV.h",
-    "country": "HU",
-    "language": "",
-    "group": "Hungary",
-    "url": "http://88.212.7.14/live/dikh/playlist.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Disco Polo Music (1080p)",
     "logo": "https://i.imgur.com/ZZbuTv7.png",
     "country": "PL",
@@ -17439,6 +17565,15 @@
     "language": "",
     "group": "France",
     "url": "http://99.27.51.147:8080/Gulli/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Halom TV",
+    "logo": "https://www.halomtv.hu/sites/all/themes/gfx_zen/logo.png",
+    "country": "HU",
+    "language": "",
+    "group": "Hungary",
+    "url": "http://212.92.13.108:8080/live/livestream1.m3u8",
     "isHttps": false
   },
   {
@@ -19008,15 +19143,6 @@
     "isHttps": false
   },
   {
-    "name": "TV Alsace",
-    "logo": "https://i.imgur.com/zaJDEOv.png",
-    "country": "FR",
-    "language": "",
-    "group": "France",
-    "url": "http://194.163.157.137:8080/hls/radioalsace.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "TV Eger",
     "logo": "https://i.imgur.com/GUVW073.png",
     "country": "HU",
@@ -19032,15 +19158,6 @@
     "language": "",
     "group": "Poland",
     "url": "http://stream.tvkujawy.pl:8080/live/broadcast.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "TV Mulhouse",
-    "logo": "https://i.imgur.com/4esQG8H.png",
-    "country": "FR",
-    "language": "",
-    "group": "France",
-    "url": "http://194.163.157.137:8080/hls/radiomulhouse.m3u8",
     "isHttps": false
   },
   {

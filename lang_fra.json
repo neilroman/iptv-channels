@@ -279,6 +279,15 @@
     "isHttps": true
   },
   {
+    "name": "AnimationVideoPhoto WebTV (720p)",
+    "logo": "https://direct.animationvideophoto.fr/logo/logo-webtv.png",
+    "country": "",
+    "language": "",
+    "group": "Culture;Entertainment;Movies;Music",
+    "url": "https://direct.animationvideophoto.fr/avptv/auto/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Animaux (720p)",
     "logo": "https://i.imgur.com/FM9FVAG.png",
     "country": "",
@@ -474,15 +483,6 @@
     "language": "",
     "group": "Undefined",
     "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/7ec67c8d/index.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "C Star (720p)",
-    "logo": "https://i.imgur.com/w4kAX1V.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -1498,7 +1498,7 @@
     "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master.m3u8",
     "isHttps": true
   },
@@ -1507,7 +1507,7 @@
     "logo": "https://i.imgur.com/pFCJGj4.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8",
     "isHttps": true
   },
@@ -1516,7 +1516,7 @@
     "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master.m3u8",
     "isHttps": true
   },
@@ -1525,7 +1525,7 @@
     "logo": "https://i.imgur.com/1f798e8.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://rcavlive.akamaized.net/hls/live/704022/cancblft/master.m3u8",
     "isHttps": true
   },
@@ -1534,7 +1534,7 @@
     "logo": "https://i.imgur.com/373Y8Py.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://rcavlive.akamaized.net/hls/live/664046/cancboft/master.m3u8",
     "isHttps": true
   },
@@ -1543,7 +1543,7 @@
     "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://rcavlive.akamaized.net/hls/live/704017/cancbuft/master.m3u8",
     "isHttps": true
   },
@@ -1552,7 +1552,7 @@
     "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://rcavlive.akamaized.net/hls/live/664045/cancbvt/master.m3u8",
     "isHttps": true
   },
@@ -1561,7 +1561,7 @@
     "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://rcavlive.akamaized.net/hls/live/704018/cancbwft/master.m3u8",
     "isHttps": true
   },
@@ -1570,7 +1570,7 @@
     "logo": "https://i.imgur.com/xN4Valg.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master.m3u8",
     "isHttps": true
   },
@@ -1579,7 +1579,7 @@
     "logo": "https://i.imgur.com/1B3d8Jc.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://rcavlive.akamaized.net/hls/live/704024/cancjbr/master.m3u8",
     "isHttps": true
   },
@@ -1588,7 +1588,7 @@
     "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://rcavlive.akamaized.net/hls/live/704016/cancksh/master.m3u8",
     "isHttps": true
   },
@@ -1597,7 +1597,7 @@
     "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://rcavlive.akamaized.net/hls/live/704021/cancktm/master.m3u8",
     "isHttps": true
   },
@@ -1606,7 +1606,7 @@
     "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://rcavlive.akamaized.net/hls/live/704023/cancktv/master.m3u8",
     "isHttps": true
   },
@@ -1873,7 +1873,7 @@
   },
   {
     "name": "Legislative Assembly of Ontario",
-    "logo": "https://i.imgur.com/n24MrsX.png",
+    "logo": "https://i.imgur.com/xKXs6ER.png",
     "country": "",
     "language": "",
     "group": "Legislative",
@@ -2641,7 +2641,7 @@
     "logo": "https://i.imgur.com/xmwKS1g.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "Documentary",
     "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902110",
     "isHttps": true
   },
@@ -3172,7 +3172,7 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/9/97/Savoir_m%C3%A9dia_logo_3.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "Education",
     "url": "https://hls.savoir.media/live/stream.m3u8",
     "isHttps": true
   },
@@ -3766,7 +3766,7 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/TVA_logo_2020.svg/960px-TVA_logo_2020.svg.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8",
     "isHttps": true
   },
@@ -4014,6 +4014,15 @@
     "isHttps": false
   },
   {
+    "name": "Berbere TV (720p)",
+    "logo": "https://i.imgur.com/Uc2PAmL.png",
+    "country": "",
+    "language": "",
+    "group": "Culture",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Boomerang (France) HD (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png",
     "country": "",
@@ -4032,12 +4041,84 @@
     "isHttps": false
   },
   {
+    "name": "C Star (1080p)",
+    "logo": "https://i.imgur.com/w4kAX1V.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/c_star/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Canal+ (720p)",
+    "logo": "https://i.imgur.com/5HcyMnW.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Canal+ Box Office (720p)",
+    "logo": "https://i.imgur.com/RPZFpcH.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Canal+ Docs (720p)",
+    "logo": "https://i.imgur.com/WFXhE8f.png",
+    "country": "",
+    "language": "",
+    "group": "Documentary",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Canal+ Foot",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Canal%2BFoot.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Cine+ Emotion (1080p)",
+    "logo": "https://i.imgur.com/upYjPvc.jpeg",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Cine+ Frisson (720p)",
+    "logo": "https://i.imgur.com/MwFtbnR.jpeg",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Digital Congo TV",
     "logo": "https://i.imgur.com/uz2Rsu7.png",
     "country": "",
     "language": "",
     "group": "General",
     "url": "http://51.254.199.122:8080/DigitalCongoTV/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Discovery Channel (France)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8",
     "isHttps": false
   },
   {
@@ -4092,15 +4173,6 @@
     "language": "",
     "group": "General",
     "url": "http://5.180.164.197:8080/FRANCE3/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Golf + (1080p) [Geo-blocked]",
-    "logo": "https://i.imgur.com/WHnddkg.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/49.m3u8",
     "isHttps": false
   },
   {
@@ -4266,6 +4338,51 @@
     "isHttps": false
   },
   {
+    "name": "Novelas TV (504p)",
+    "logo": "https://i.imgur.com/HZw19jM.png",
+    "country": "",
+    "language": "",
+    "group": "Series",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/novelas_tv_hd/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Piwi+ (720p)",
+    "logo": "https://i.imgur.com/Ahckjj2.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Planete+ (1080p)",
+    "logo": "https://i.imgur.com/RMbMGMg.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/planete/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Planete+ Aventure (1080p)",
+    "logo": "https://i.imgur.com/h09sbN0.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/planete_a_e_hd/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Planete+ Crime (504p)",
+    "logo": "https://i.imgur.com/xGGBbun.png",
+    "country": "",
+    "language": "",
+    "group": "Series",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Play TV (Cameroon) (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/1dmBqpf.png",
     "country": "",
@@ -4317,6 +4434,15 @@
     "language": "",
     "group": "Undefined",
     "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "RMC Sport 1 (1080p)",
+    "logo": "https://i.imgur.com/NsFTG7u.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8",
     "isHttps": false
   },
   {
@@ -4374,6 +4500,24 @@
     "isHttps": false
   },
   {
+    "name": "Teletoon+",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/T%C3%A9l%C3%A9toon%2B_Logo.png/960px-T%C3%A9l%C3%A9toon%2B_Logo.png",
+    "country": "",
+    "language": "",
+    "group": "Animation;Kids",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "TiJi (France)",
+    "logo": "https://i.imgur.com/ZjsfAGb.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "TM1 TV (360p) [Not 24/7]",
     "logo": "https://i.imgur.com/83BgaBa.png",
     "country": "",
@@ -4392,12 +4536,12 @@
     "isHttps": false
   },
   {
-    "name": "TMC HD (1080p) [Geo-blocked]",
-    "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/5/54/TMC_logo.svg/960px-TMC_logo.svg.png",
+    "name": "Tunisna TV (576p)",
+    "logo": "https://i.imgur.com/EePmh2R.png",
     "country": "",
     "language": "",
     "group": "General",
-    "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/13.m3u8",
+    "url": "http://edge01.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8",
     "isHttps": false
   },
   {
@@ -4410,11 +4554,20 @@
     "isHttps": false
   },
   {
+    "name": "TV5 Monde (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Logo_TV5_Monde_-_2021.svg/960px-Logo_TV5_Monde_-_2021.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "TV5 Quebec Canada (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TV5_%28logo%29.svg/960px-TV5_%28logo%29.svg.png",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "Culture;General",
     "url": "http://23.133.220.149/TV5/index.m3u8",
     "isHttps": false
   },
@@ -4423,7 +4576,7 @@
     "logo": "https://static.wikia.nocookie.net/logopedia/images/3/3a/TV5_Unis.svg",
     "country": "",
     "language": "",
-    "group": "Undefined",
+    "group": "General",
     "url": "http://23.133.220.149/Unis_TV/index.m3u8",
     "isHttps": false
   },
