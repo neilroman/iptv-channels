@@ -441,7 +441,7 @@
     "isHttps": true
   },
   {
-    "name": "BET",
+    "name": "BET (Sweden)",
     "logo": "https://images.pluto.tv/channels/61c1939b8929e40007ff6382/colorLogoPNG.png",
     "country": "",
     "language": "",
@@ -450,7 +450,7 @@
     "isHttps": true
   },
   {
-    "name": "BET DK",
+    "name": "BET (Sweden) DK",
     "logo": "https://images.pluto.tv/channels/61c1939b8929e40007ff6382/colorLogoPNG.png",
     "country": "",
     "language": "",
@@ -459,7 +459,7 @@
     "isHttps": true
   },
   {
-    "name": "BET NO",
+    "name": "BET (Sweden) NO",
     "logo": "https://images.pluto.tv/channels/61c1939b8929e40007ff6382/colorLogoPNG.png",
     "country": "",
     "language": "",
@@ -4092,6 +4092,15 @@
     "language": "",
     "group": "Series",
     "url": "http://77.232.131.211/Sapfir/manifest.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Showtime 2 (480p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Showtime_2.svg/960px-Showtime_2.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Movies;Series",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8",
     "isHttps": false
   },
   {

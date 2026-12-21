@@ -423,33 +423,6 @@
     "isHttps": true
   },
   {
-    "name": "Digi Animal World (480p)",
-    "logo": "https://i.imgur.com/LUvGjAz.png",
-    "country": "",
-    "language": "",
-    "group": "Outdoor",
-    "url": "https://live.colatvromania.com/digianimalw/manifest",
-    "isHttps": true
-  },
-  {
-    "name": "Digi Life (480p)",
-    "logo": "https://i.imgur.com/YhKpUkd.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://live.colatvromania.com/digilife/manifest",
-    "isHttps": true
-  },
-  {
-    "name": "Digi World (480p)",
-    "logo": "https://i.imgur.com/pGICS9K.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://live.colatvromania.com/digiworld/manifest",
-    "isHttps": true
-  },
-  {
     "name": "Disney Channel (Romania) (576i)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
     "country": "",
@@ -1044,15 +1017,6 @@
     "isHttps": true
   },
   {
-    "name": "Prima Comedy (480p)",
-    "logo": "https://static.wikia.nocookie.net/tvfanon6528/images/c/c6/Prima_Comedy_%282022-.n.v.%29.png",
-    "country": "",
-    "language": "",
-    "group": "Comedy",
-    "url": "https://live.colatvromania.com/primacomedy/manifest",
-    "isHttps": true
-  },
-  {
     "name": "Prima News",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Prima_News_logo_2022.svg/1280px-Prima_News_logo_2022.svg.png",
     "country": "",
@@ -1077,15 +1041,6 @@
     "language": "",
     "group": "Legislative",
     "url": "https://cachestar.privesc.eu/liniar/moldova/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Pro Cinema (480p)",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "https://live.colatvromania.com/procinema/manifest",
     "isHttps": true
   },
   {
@@ -2034,6 +1989,15 @@
     "isHttps": false
   },
   {
+    "name": "Prima Sport 5 HD (1080i)",
+    "logo": "https://www.media-max.ro/wp-content/uploads/2022/11/Prima-Sport-5-HD-disponibil-in-grila-Vodafone.jpg",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://edge01.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Prima TV (Romania)",
     "logo": "https://i.imgur.com/p2umWAT.png",
     "country": "",
@@ -2049,6 +2013,15 @@
     "language": "",
     "group": "Undefined",
     "url": "http://91.235.165.117:8001/play/a082/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Pro Cinema (576i)",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://edge01.cdn.omxx.net/live/ro/ro/unit/pro_cinema/index.m3u8",
     "isHttps": false
   },
   {

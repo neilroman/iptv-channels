@@ -468,7 +468,7 @@
     "isHttps": true
   },
   {
-    "name": "FX [Geo-blocked]",
+    "name": "FX (Turkiye) [Geo-blocked]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",
     "country": "",
     "language": "",
@@ -1491,6 +1491,15 @@
     "language": "",
     "group": "Sports",
     "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "beIN Sports 4 Turk (1080p)",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/9/96/Logo_bein_sports_4.png/revision/latest/scale-to-width-down/1000?cb=20251213115820",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8",
     "isHttps": false
   },
   {

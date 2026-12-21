@@ -2160,15 +2160,6 @@
     "isHttps": true
   },
   {
-    "name": "FXX (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/FXX_Logo.svg/960px-FXX_Logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIyOTgiLCJjaGFpbiI6InIyIiwiZWdyZXNzSWQiOiIxOTVfNjNfMTlfMjUwXzEzMzkiLCJ0cyI6MTc5NjkzMzAxOTc3NH0",
-    "isHttps": true
-  },
-  {
     "name": "GalaxiATeVe (360p)",
     "logo": "https://grupomediosdelnorte.com/iptv/galaxia.png",
     "country": "",
@@ -3951,6 +3942,15 @@
     "isHttps": true
   },
   {
+    "name": "MTV Ava (720p)",
+    "logo": "https://i.imgur.com/WxNCiAk.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "https://live-fi.tvkaista.net/ava/live.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "MTV Catfish",
     "logo": "https://images.pluto.tv/channels/626c2a3502d84a0007cec817/colorLogoPNG.png",
     "country": "",
@@ -5706,6 +5706,15 @@
     "isHttps": true
   },
   {
+    "name": "STAR RADIO SHOW TV (1080p)",
+    "logo": "https://cbox.im/i/kE0Bz.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment;Music",
+    "url": "https://novacasthd.com/hls/straradioshowtv/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Star Vijay UK (396p)",
     "logo": "https://i.imgur.com/dZtJHAe.png",
     "country": "",
@@ -6063,6 +6072,24 @@
     "language": "",
     "group": "Entertainment",
     "url": "https://jmp2.uk/plu-64c220e15dc1660008a79c96.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "TheGrio TV (720p)",
+    "logo": "https://i.imgur.com/8nqbi9b.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "https://a-cdn.klowdtv.com/live2/thegrio_720p/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "TheGrio TV FAST (1080p)",
+    "logo": "https://i.imgur.com/8nqbi9b.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "https://blacknewschannel-xumo-us.amagi.tv/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -6984,6 +7011,15 @@
     "isHttps": false
   },
   {
+    "name": "AMC Break (540p)",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.svg/revision/latest/scale-to-width-down/512",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/blaze/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "ANT1 Cyprus (1080p)",
     "logo": "https://i.imgur.com/2KAObBt.png",
     "country": "",
@@ -7053,6 +7089,24 @@
     "language": "",
     "group": "Entertainment",
     "url": "http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "BET (United States) (720p)",
+    "logo": "https://i.imgur.com/copIbc9.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/bet_hd/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Bounce (720p)",
+    "logo": "https://m.media-amazon.com/images/I/718bHckb8eL.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://23.237.104.106:8080/USA_BOUNCE/index.m3u8",
     "isHttps": false
   },
   {
@@ -7398,12 +7452,30 @@
     "isHttps": false
   },
   {
+    "name": "FX (United States) (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://23.237.104.27:8080/USA_FX/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "FX Latin America (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",
     "country": "",
     "language": "",
     "group": "Entertainment",
     "url": "http://15.204.246.24:8080/FXHD/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "FXX (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/FXX_Logo.svg/960px-FXX_Logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://23.237.104.27:8080/USA_FXX/index.m3u8",
     "isHttps": false
   },
   {
@@ -7503,6 +7575,15 @@
     "language": "",
     "group": "Entertainment",
     "url": "http://197.243.19.131:1935/kc2/kc2/chunklist.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "La Sexta (1080p)",
+    "logo": "https://i.imgur.com/aKV5voq.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/la_sexta_fhd/index.m3u8",
     "isHttps": false
   },
   {
@@ -7641,7 +7722,7 @@
     "isHttps": false
   },
   {
-    "name": "like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Entertainment\",AXN White (United States) CzechRepublic",
+    "name": "like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Entertainment\",AXN White (United States) Czech Republic",
     "logo": "https://i.imgur.com/47IKxmt.png",
     "country": "",
     "language": "",
@@ -7746,6 +7827,15 @@
     "language": "",
     "group": "Entertainment",
     "url": "http://146.88.62.69:1935/Transcoder/มายาHD.stream_576p/playlist.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "MBC Action (1080p)",
+    "logo": "https://i.imgur.com/OWZAghw.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://185.9.2.18/chid_378/index.m3u8",
     "isHttps": false
   },
   {
@@ -7854,6 +7944,15 @@
     "language": "",
     "group": "Entertainment",
     "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/DigitalTV/playlist.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Neox (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Neox_2023_logo.svg/500px-Neox_2023_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/neox_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -8115,6 +8214,15 @@
     "language": "",
     "group": "Entertainment",
     "url": "http://cloud.logichost.in:1935/SWANTHAM/live/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Tele Maroc (1080p)",
+    "logo": "https://freebox.cdn.scw.iliad.fr/medium_Tele_Maroc_900x800_ffdee4d2e4.png",
+    "country": "",
+    "language": "",
+    "group": "Culture;Entertainment;News",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8",
     "isHttps": false
   },
   {

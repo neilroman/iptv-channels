@@ -189,15 +189,6 @@
     "isHttps": true
   },
   {
-    "name": "FILMBOX+ Hits (720p)",
-    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "https://cdn.bulgariatv.workers.dev/filmboxplus.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Grjngo (720p)",
     "logo": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/22c730ab-2e9f-47dc-b35a-ad8c081fec40-width200-quality90.jpeg",
     "country": "",
@@ -657,7 +648,7 @@
     "isHttps": false
   },
   {
-    "name": "Disney XD (576p)",
+    "name": "Disney XD (Poland) (576p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg",
     "country": "",
     "language": "",
@@ -708,6 +699,15 @@
     "language": "",
     "group": "Sports",
     "url": "http://57.128.210.196:8080/263/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "FILMBOX+ Hits",
+    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_premium_hd/index.m3u8",
     "isHttps": false
   },
   {

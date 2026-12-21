@@ -1220,7 +1220,7 @@
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://d3q3jhzdhmsx48.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index.m3u8",
+    "url": "https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -1773,12 +1773,12 @@
     "isHttps": true
   },
   {
-    "name": "Juice TV (1080p) [Not 24/7]",
+    "name": "Juice TV (1080p)",
     "logo": "https://i.imgur.com/WaaaW0w.png",
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://juicex.nz/hls/mystream.m3u8",
+    "url": "https://ptvlive.kordia.net.nz/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8",
     "isHttps": true
   },
   {
@@ -2615,7 +2615,7 @@
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-wanasah/13e82ea6232fa647c43b26e8a41f173d/index.m3u8",
     "isHttps": true
   },
   {
@@ -3870,6 +3870,15 @@
     "isHttps": true
   },
   {
+    "name": "Radio Italia Trend TV (720p)",
+    "logo": "https://i.imgur.com/HNrKqGM.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "https://amg00745-radioitailaspa-radioitalia-rakuten-sucsc.amagi.tv/hls/amagi_hls_data_rakutenAA-radioitalia-rakuten/CDN/master.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Radio Italia TV (576p)",
     "logo": "https://i.imgur.com/XqNhQp6.png",
     "country": "",
@@ -4734,12 +4743,30 @@
     "isHttps": true
   },
   {
+    "name": "STAR RADIO SHOW TV (1080p)",
+    "logo": "https://cbox.im/i/kE0Bz.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment;Music",
+    "url": "https://novacasthd.com/hls/straradioshowtv/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Steelbird Music (720p) [Not 24/7]",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Steelbird_Music.png",
     "country": "",
     "language": "",
     "group": "Music",
     "url": "https://cdn2.in/SteelbirdMusicTVhls/live.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Stingray Alternative (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8",
     "isHttps": true
   },
   {
@@ -4920,15 +4947,6 @@
     "language": "",
     "group": "Music",
     "url": "https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/68cc5f97-cf6c-4ff7-9125-f56f272dbcb6/1.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Stingray Rock Alternative (1080p)",
-    "logo": "https://i.imgur.com/mt8ulVX.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8",
     "isHttps": true
   },
   {
@@ -6399,15 +6417,6 @@
     "isHttps": false
   },
   {
-    "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Music\",Mezzo Live",
-    "logo": "https://i.imgur.com/H9ytKPN.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "http://45.84.187.172:3001/udp/239.10.10.76:5000",
-    "isHttps": false
-  },
-  {
     "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Music\",Muzsika TV",
     "logo": "https://i.imgur.com/kmQ5vYC.png",
     "country": "",
@@ -6459,15 +6468,6 @@
     "language": "",
     "group": "Music",
     "url": "http://777905.live.tvstitch.com/playlist.m3u8?master=57&source=aHR0cHM6Ly9obHMtY2RuMS5keXZ5YXBwLmNvbS9NdXNpYy1Cb3gvdHJhY2tzLXYxYTEvbW9uby50cy5tM3U4P3Rva2VuPWV5SmhiR2NpT2lKSVV6STFOaUlzSW5SNWNDSTZJa3BYVkNKOS5leUpqYUdGdWJtVnNYMmxrSWpvMU55d2lZMmhoYm01bGJGOXVZVzFsSWpvaVRYVnphV01nUW05NElpd2lhWEFpT2lJeE56Z3VNVE0yTGpReUxqSXlNQ0lzSW1OdmRXNTBjbmtpT2lKVmEzSmhhVzVsSWl3aWRYTmxjbDlwWkNJNk56UXdOeXdpZFhObGNsOXdhRzl1WlNJNklpc3pPREE1TXpBNU5qYzBNak1pTENKMWMyVnlYM0p2YkdWeklqcGJJbU5zYVdWdWRDSmRMQ0p3Y205bWFXeGxYMmxrSWpvMk5EY3hMQ0p6WlhOemFXOXVYMmxrSWpvaVpEQXdPVFppWmpndE1qTmxOUzAwWldVMkxXSmxNelV0Wmpnd09ETTVaV1k1WkRnMElpd2laVzUyYVhKdmJtMWxiblFpT2lKd2NtOWtkV04wYVc5dUlpd2ljR3hoZEdadmNtMGlPaUpFWlhOcmRHOXdJaXdpZFhObGNsOWhaMlZ1ZENJNklrMXZlbWxzYkdGY0x6VXVNQ0FvVjJsdVpHOTNjeUJPVkNBeE1DNHdPeUJYYVc0Mk5Ec2dlRFkwS1NCQmNIQnNaVmRsWWt0cGRGd3ZOVE0zTGpNMklDaExTRlJOVEN3Z2JHbHJaU0JIWldOcmJ5a2dRMmh5YjIxbFhDOHhOVEl1TUM0d0xqQWdVMkZtWVhKcFhDODFNemN1TXpZaUxDSmxlSEFpT2pFM09EZ3hPRFV4TmpkOS5nYUo1WGRxTjJ3djY2SnFxYldnX0dGUzY3V3lZVEVOc0JQa3VpcU1sNTVN",
-    "isHttps": false
-  },
-  {
-    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Music\",Mezzo",
-    "logo": "https://i.imgur.com/auNdGeW.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "http://92.180.26.103/stream/62/index.m3u8",
     "isHttps": false
   },
   {
@@ -6549,6 +6549,15 @@
     "language": "",
     "group": "Music",
     "url": "http://190.60.41.52:25000/play/a055/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Mezzo (1080p)",
+    "logo": "https://i.imgur.com/auNdGeW.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/mezzo/index.m3u8",
     "isHttps": false
   },
   {
@@ -6792,6 +6801,15 @@
     "language": "",
     "group": "Music",
     "url": "http://181.78.12.119:16123/play/ch15/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Revolt (720p)",
+    "logo": "https://i.imgur.com/eaYnGpH.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "http://23.237.104.106:8080/USA_REVOLT/index.m3u8",
     "isHttps": false
   },
   {
