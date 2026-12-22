@@ -2529,6 +2529,15 @@
     "isHttps": true
   },
   {
+    "name": "TVP Sport (1080p)",
+    "logo": "https://i.imgur.com/JUZDOCO.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://tvpi.bartek.lol/tvpsport.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "TVR Sport (1440p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png",
     "country": "",
@@ -3222,12 +3231,12 @@
     "isHttps": false
   },
   {
-    "name": "Canal+ Foot",
+    "name": "Canal+ Foot (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Canal%2BFoot.png",
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8",
     "isHttps": false
   },
   {
@@ -3723,6 +3732,15 @@
     "language": "",
     "group": "Sports",
     "url": "http://46.32.176.50/extremesport/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "FanDuel TV (720p)",
+    "logo": "https://i.imgur.com/YPHrFU0.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/fox_sports_racing/index.m3u8",
     "isHttps": false
   },
   {
@@ -4374,24 +4392,6 @@
     "isHttps": false
   },
   {
-    "name": "Polsat Sport Premium 1",
-    "logo": "https://i.imgur.com/hy1SKE0.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://46.149.222.219:18002/polsatsportpremium1",
-    "isHttps": false
-  },
-  {
-    "name": "Polsat Sport Premium 2",
-    "logo": "https://i.imgur.com/myyWeXY.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://46.149.222.219:18002/polsatsportpremium2",
-    "isHttps": false
-  },
-  {
     "name": "Premier Sports 1 (1080p)",
     "logo": "https://i.imgur.com/eOybZMU.png",
     "country": "",
@@ -4496,7 +4496,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8",
     "isHttps": false
   },
   {
@@ -4830,15 +4830,6 @@
     "language": "",
     "group": "Sports",
     "url": "http://cdn.tvmatic.net/fight.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "TVP Sport (720p)",
-    "logo": "https://i.imgur.com/JUZDOCO.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://91.226.96.110:5555/tvpsport/index.m3u8",
     "isHttps": false
   },
   {

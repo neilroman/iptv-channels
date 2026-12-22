@@ -801,15 +801,6 @@
     "isHttps": true
   },
   {
-    "name": "Amman TV (720p)",
-    "logo": "https://i.imgur.com/5l7kw0b.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Anwar TV2 (720p)",
     "logo": "https://i.imgur.com/yHZXPcn.png",
     "country": "",
@@ -2876,7 +2867,7 @@
     "country": "",
     "language": "",
     "group": "Kids",
-    "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8",
     "isHttps": false
   },
   {
@@ -2961,12 +2952,12 @@
     "isHttps": false
   },
   {
-    "name": "Al Mamlaka TV (720p)",
+    "name": "Al Mamlaka TV (1080p)",
     "logo": "https://i.imgur.com/UeTseMV.png",
     "country": "",
     "language": "",
     "group": "News",
-    "url": "http://edge01.cdn.omxx.net/live/ar/jo/xx/almamlaka/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/jo/xx/almamlaka/index.m3u8",
     "isHttps": false
   },
   {
@@ -2984,7 +2975,7 @@
     "country": "",
     "language": "",
     "group": "News",
-    "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8",
     "isHttps": false
   },
   {
@@ -3213,6 +3204,15 @@
     "isHttps": false
   },
   {
+    "name": "Amman TV (1080p)",
+    "logo": "https://i.imgur.com/5l7kw0b.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "http://edge02.cdn.omxx.net/live/ar/jo/xx/amman/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Amou Yazid TV (576p)",
     "logo": "https://i.imgur.com/L8UPGPC.png",
     "country": "",
@@ -3258,21 +3258,12 @@
     "isHttps": false
   },
   {
-    "name": "Bahia TV (1080p)",
-    "logo": "https://i.imgur.com/RvfNxIw.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Bahrain International (1080p)",
     "logo": "https://i.imgur.com/t6Lmntr.png",
     "country": "",
     "language": "",
     "group": "General",
-    "url": "http://edge01.cdn.omxx.net/live/ar/bh/xx/bahrain_international/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain_international/index.m3u8",
     "isHttps": false
   },
   {
@@ -3281,7 +3272,7 @@
     "country": "",
     "language": "",
     "group": "General",
-    "url": "http://edge01.cdn.omxx.net/live/ar/bh/xx/bahrain/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain/index.m3u8",
     "isHttps": false
   },
   {
@@ -3555,12 +3546,12 @@
     "isHttps": false
   },
   {
-    "name": "Berbere TV (720p)",
+    "name": "Berbere TV (1080p)",
     "logo": "https://i.imgur.com/Uc2PAmL.png",
     "country": "",
     "language": "",
     "group": "Culture",
-    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8",
     "isHttps": false
   },
   {
@@ -3587,25 +3578,25 @@
     "country": "",
     "language": "",
     "group": "General",
-    "url": "http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8",
     "isHttps": false
   },
   {
-    "name": "CBC Drama (720p)",
+    "name": "CBC Drama (1080p)",
     "logo": "https://i.imgur.com/I8YdakH.png",
     "country": "",
     "language": "",
     "group": "Series",
-    "url": "http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8",
     "isHttps": false
   },
   {
-    "name": "CBC Sofra (720p)",
+    "name": "CBC Sofra (1080p)",
     "logo": "https://i.imgur.com/YAdk2WR.png",
     "country": "",
     "language": "",
     "group": "Lifestyle",
-    "url": "http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8",
     "isHttps": false
   },
   {
@@ -3636,21 +3627,21 @@
     "isHttps": false
   },
   {
-    "name": "DMC (720p)",
+    "name": "DMC (1080p)",
     "logo": "https://i.imgur.com/iy70Xxr.png",
     "country": "",
     "language": "",
     "group": "General",
-    "url": "http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8",
     "isHttps": false
   },
   {
-    "name": "DMC Drama (720p)",
+    "name": "DMC Drama (1080p)",
     "logo": "https://i.imgur.com/OOXylJI.png",
     "country": "",
     "language": "",
     "group": "Series",
-    "url": "http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8",
     "isHttps": false
   },
   {
@@ -3668,7 +3659,7 @@
     "country": "",
     "language": "",
     "group": "News",
-    "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8",
     "isHttps": false
   },
   {
@@ -3686,7 +3677,7 @@
     "country": "",
     "language": "",
     "group": "General",
-    "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8",
     "isHttps": false
   },
   {
@@ -3695,7 +3686,7 @@
     "country": "",
     "language": "",
     "group": "General",
-    "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/el_hayat_algerie/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/el_hayat_algerie/index.m3u8",
     "isHttps": false
   },
   {
@@ -3722,7 +3713,7 @@
     "country": "",
     "language": "",
     "group": "News",
-    "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8",
     "isHttps": false
   },
   {
@@ -3731,7 +3722,7 @@
     "country": "",
     "language": "",
     "group": "News",
-    "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8",
     "isHttps": false
   },
   {
@@ -3740,7 +3731,7 @@
     "country": "",
     "language": "",
     "group": "News",
-    "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8",
     "isHttps": false
   },
   {
@@ -3780,12 +3771,12 @@
     "isHttps": false
   },
   {
-    "name": "Hya TV (576p)",
+    "name": "Hya TV (1080p)",
     "logo": "https://i.imgur.com/XjBIi0e.png",
     "country": "",
     "language": "",
     "group": "Entertainment",
-    "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8",
     "isHttps": false
   },
   {
@@ -3798,12 +3789,12 @@
     "isHttps": false
   },
   {
-    "name": "Investigation Discovery Europe (720p)",
+    "name": "Investigation Discovery Europe (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
     "country": "",
     "language": "",
     "group": "Documentary",
-    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8",
     "isHttps": false
   },
   {
@@ -3915,21 +3906,21 @@
     "isHttps": false
   },
   {
-    "name": "Mix Bel Araby (720p)",
+    "name": "Mix Bel Araby (1080p)",
     "logo": "https://i.imgur.com/KucgM9c.png",
     "country": "",
     "language": "",
     "group": "Entertainment",
-    "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8",
     "isHttps": false
   },
   {
-    "name": "Mix One (576p)",
+    "name": "Mix One (1080p)",
     "logo": "https://scontent.floo1-1.fna.fbcdn.net/v/t39.30808-6/277225837_134631645766228_3889156647454421731_n.jpg?stp=dst-webp_fr_q70&_nc_cat=1&ccb=1-7&_nc_sid=cc3e7e&_nc_ohc=kFRrEz9jc2UQ7kNvwGIAtX_&_nc_oc=AdoHsQx7tz23W4REn45miRcK4oo42U7AMq5U2EBpL9724IBXmEeb2XELQuG5Mng42n0&_nc_zt=23&_nc_ht=scontent.floo1-1.fna&_nc_gid=VmNZ5nyt-Lof-U1DQMyf_A&_nc_ss=7b389&oh=00_AQV0xoPjQzhlEKZ3hlWeevvqvWecFjA4gBqbBdf48z27Iw&oe=6B2A0875",
     "country": "",
     "language": "",
     "group": "Entertainment",
-    "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8",
     "isHttps": false
   },
   {
@@ -4001,7 +3992,7 @@
     "country": "",
     "language": "",
     "group": "Entertainment",
-    "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8",
     "isHttps": false
   },
   {
@@ -4199,7 +4190,7 @@
     "country": "",
     "language": "",
     "group": "News",
-    "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8",
     "isHttps": false
   },
   {

@@ -2642,7 +2642,7 @@
     "country": "",
     "language": "",
     "group": "Kids",
-    "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8",
     "isHttps": false
   },
   {
@@ -2705,7 +2705,7 @@
     "country": "",
     "language": "",
     "group": "Kids",
-    "url": "http://edge01.cdn.omxx.net/live/al/al/unit/bang_bang/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/al/al/unit/bang_bang/index.m3u8",
     "isHttps": false
   },
   {
@@ -3038,7 +3038,7 @@
     "country": "",
     "language": "",
     "group": "Kids",
-    "url": "http://edge01.cdn.omxx.net/live/al/al/unit/cufo/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/al/al/unit/cufo/index.m3u8",
     "isHttps": false
   },
   {
@@ -3141,12 +3141,12 @@
     "isHttps": false
   },
   {
-    "name": "Disney Channel (United States) (1080p)",
+    "name": "Disney Channel (United States) (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png",
     "country": "",
     "language": "",
     "group": "Kids",
-    "url": "http://edge01.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8",
     "isHttps": false
   },
   {
@@ -3267,12 +3267,12 @@
     "isHttps": false
   },
   {
-    "name": "Disney Junior (United States) (576p) [Geo-blocked]",
+    "name": "Disney Junior (United States) (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png",
     "country": "",
     "language": "",
     "group": "Kids",
-    "url": "http://212.5.144.156/disneyjr/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8",
     "isHttps": false
   },
   {
@@ -3290,7 +3290,16 @@
     "country": "",
     "language": "",
     "group": "Kids",
-    "url": "http://edge01.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Duck TV",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/b/bc/Duck_TV.svg/revision/latest?cb=20191212111607",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://91.235.165.117:8002/play/a014/index.m3u8",
     "isHttps": false
   },
   {
@@ -3816,15 +3825,6 @@
     "isHttps": false
   },
   {
-    "name": "Nickelodeon (United States) (1080p)",
-    "logo": "https://i.imgur.com/E84jnP8.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Nickelodeon Arabia (1080i)",
     "logo": "https://i.imgur.com/E84jnP8.png",
     "country": "",
@@ -4059,21 +4059,21 @@
     "isHttps": false
   },
   {
-    "name": "Teletoon+",
+    "name": "Teletoon+ (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/T%C3%A9l%C3%A9toon%2B_Logo.png/960px-T%C3%A9l%C3%A9toon%2B_Logo.png",
     "country": "",
     "language": "",
     "group": "Animation;Kids",
-    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8",
     "isHttps": false
   },
   {
-    "name": "TiJi (France)",
+    "name": "TiJi (France) (1080p)",
     "logo": "https://i.imgur.com/ZjsfAGb.png",
     "country": "",
     "language": "",
     "group": "Kids",
-    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8",
     "isHttps": false
   },
   {
@@ -4113,12 +4113,12 @@
     "isHttps": false
   },
   {
-    "name": "Tring Tring (720p)",
+    "name": "Tring Tring (1080p)",
     "logo": "https://i.imgur.com/VrXyMt5.png",
     "country": "",
     "language": "",
     "group": "Kids",
-    "url": "http://edge01.cdn.omxx.net/live/al/al/unit/tring_tring/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/al/al/unit/tring_tring/index.m3u8",
     "isHttps": false
   },
   {
