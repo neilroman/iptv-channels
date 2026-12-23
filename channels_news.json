@@ -81,15 +81,6 @@
     "isHttps": true
   },
   {
-    "name": "24KZ (576p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/24KZ_logo.svg/1280px-24KZ_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "https://fs.uplink.kz/24KZ/mono.m3u8?token=onlinetv",
-    "isHttps": true
-  },
-  {
     "name": "2GB (1080p)",
     "logo": "https://i.ibb.co/jwM8DFG/2GB-1.png",
     "country": "",
@@ -1188,24 +1179,6 @@
     "isHttps": true
   },
   {
-    "name": "Arirang TV HD (1080p)",
-    "logo": "https://i.imgur.com/Asu5pE9.png",
-    "country": "",
-    "language": "",
-    "group": "General;News",
-    "url": "https://freem3u.xyz/api/live/play.m3u8?vid=111",
-    "isHttps": true
-  },
-  {
-    "name": "Arirang UN (1080p)",
-    "logo": "https://i.imgur.com/Jdy3WNm.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Army TV (1080p)",
     "logo": "https://i.imgur.com/pGByjbh.png",
     "country": "",
@@ -2031,6 +2004,15 @@
     "language": "",
     "group": "News",
     "url": "https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Changsha News Channel",
+    "logo": "https://www.tvchinese.net/uploads/tv/csxwpd.jpg",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo",
     "isHttps": true
   },
   {
@@ -3042,12 +3024,12 @@
     "isHttps": true
   },
   {
-    "name": "Fox News Channel (1080p)",
+    "name": "Fox News Channel",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png",
     "country": "",
     "language": "",
     "group": "News",
-    "url": "https://tvsen6.aynaott.com/foxnews/index.m3u8",
+    "url": "https://p14.usnlive.com/stream/foxnews.m3u8",
     "isHttps": true
   },
   {
@@ -7200,7 +7182,7 @@
     "isHttps": true
   },
   {
-    "name": "Sky News Extra 1 (540p)",
+    "name": "Sky News Extra 1 (540p) [Not 24/7]",
     "logo": "https://i.imgur.com/ZsPb8nL.png",
     "country": "",
     "language": "",
@@ -7218,7 +7200,7 @@
     "isHttps": true
   },
   {
-    "name": "Sky News Extra 3 (1080p)",
+    "name": "Sky News Extra 3 (540p) [Not 24/7]",
     "logo": "https://i.imgur.com/ZsPb8nL.png",
     "country": "",
     "language": "",
@@ -8636,7 +8618,7 @@
     "country": "",
     "language": "",
     "group": "Culture;News",
-    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8",
     "isHttps": false
   },
   {
@@ -8664,15 +8646,6 @@
     "language": "",
     "group": "News",
     "url": "http://alwifaklive.info:1935/live/myStream/playlist.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Arirang TV (1080p)",
-    "logo": "https://i.imgur.com/Asu5pE9.png",
-    "country": "",
-    "language": "",
-    "group": "General;News",
-    "url": "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
     "isHttps": false
   },
   {
@@ -9018,6 +8991,15 @@
     "isHttps": false
   },
   {
+    "name": "Fox News International (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "http://138.59.177.78:9999/play/a0fx/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Fresh News (720p)",
     "logo": "https://i.imgur.com/bV6sawt.png",
     "country": "",
@@ -9266,7 +9248,7 @@
     "country": "",
     "language": "",
     "group": "News",
-    "url": "http://edge01.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8",
     "isHttps": false
   },
   {
@@ -9500,7 +9482,7 @@
     "country": "",
     "language": "",
     "group": "News",
-    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/rai-news-24/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/it/it/unit/rai-news-24/index.m3u8",
     "isHttps": false
   },
   {
@@ -9644,7 +9626,7 @@
     "country": "",
     "language": "",
     "group": "News",
-    "url": "http://edge01.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8",
     "isHttps": false
   },
   {

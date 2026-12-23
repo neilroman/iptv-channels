@@ -603,15 +603,6 @@
     "isHttps": true
   },
   {
-    "name": "BRIDGE Classic (576p)",
-    "logo": "https://i.imgur.com/JJTQq81.png",
-    "country": "",
-    "language": "",
-    "group": "Classic;Music",
-    "url": "https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv",
-    "isHttps": true
-  },
-  {
     "name": "BRIDGE Dance (720p) [Geo-blocked]",
     "logo": "https://bridgemusic.ru/s/img/channels/dance-white.svg",
     "country": "",
@@ -825,15 +816,6 @@
     "language": "",
     "group": "Music",
     "url": "https://jmp2.uk/plu-5f779951372da90007fd45e8.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Clubbing TV France",
-    "logo": "https://i.imgur.com/MyiA92q.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "https://d1j2csarxnwazk.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uze1m6xh4fiyr-ssai-prd/master.m3u8",
     "isHttps": true
   },
   {
@@ -1311,15 +1293,6 @@
     "language": "",
     "group": "Music",
     "url": "https://v2.tustreaming.cl/fmplus/index.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "FMTV [Not 24/7]",
-    "logo": "https://i.imgur.com/vPxvbVv.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "https://s2.tvdatta.com:3307/hybrid/play.m3u8",
     "isHttps": true
   },
   {
@@ -2615,7 +2588,7 @@
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-wanasah/13e82ea6232fa647c43b26e8a41f173d/index.m3u8",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8",
     "isHttps": true
   },
   {
@@ -4599,15 +4572,6 @@
     "isHttps": true
   },
   {
-    "name": "ShowVen TV (720p)",
-    "logo": "https://i.imgur.com/AJIN8Dc.png",
-    "country": "",
-    "language": "",
-    "group": "Culture;Music",
-    "url": "https://cdnbarinas.tvzamora.com/showven/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Siembra TV (Dominican Republic) (720p)",
     "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3226-294x165-FFFFFF.jpg",
     "country": "",
@@ -6120,6 +6084,15 @@
     "isHttps": false
   },
   {
+    "name": "BRIDGE Classic (576p)",
+    "logo": "https://i.imgur.com/JJTQq81.png",
+    "country": "",
+    "language": "",
+    "group": "Classic;Music",
+    "url": "http://31.148.48.15/Bridge_TV_Classic/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "BRIDGE Deluxe (1080p)",
     "logo": "https://i.imgur.com/EazL8w7.png",
     "country": "",
@@ -6183,12 +6156,12 @@
     "isHttps": false
   },
   {
-    "name": "CMT (720p)",
+    "name": "CMT (1080p)",
     "logo": "https://i.imgur.com/S7DOpdY.png",
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "http://23.237.104.106:8080/USA_CMT/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/cmt/index.m3u8",
     "isHttps": false
   },
   {
@@ -6837,6 +6810,15 @@
     "language": "",
     "group": "Music",
     "url": "http://catchup.videoline.ru/shanson/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "ShowVen TV (480p)",
+    "logo": "https://i.imgur.com/AJIN8Dc.png",
+    "country": "",
+    "language": "",
+    "group": "Culture;Music",
+    "url": "http://200.59.191.177:8000/play/a0lf/index.m3u8",
     "isHttps": false
   },
   {

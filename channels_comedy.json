@@ -693,15 +693,6 @@
     "isHttps": true
   },
   {
-    "name": "Kinokomedija (576p)",
-    "logo": "https://i.imgur.com/dVjtth0.png",
-    "country": "",
-    "language": "",
-    "group": "Comedy",
-    "url": "https://fs.uplink.kz/kinokomedia/mono.m3u8?token=onlinetv",
-    "isHttps": true
-  },
-  {
     "name": "Klovn",
     "logo": "https://images.pluto.tv/channels/65a63ff00d9ab400080b101c/colorLogoPNG.png",
     "country": "",
@@ -726,15 +717,6 @@
     "language": "",
     "group": "Comedy",
     "url": "https://amg01438-amg01438c45-vizio-us-9921.playouts.now.amagi.tv/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36\" group-title=\"Comedy\",HBO Pop Latin America (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Comedy",
-    "url": "https://cdnbarinas.tvzamora.com/hbopop/index.m3u8",
     "isHttps": true
   },
   {
@@ -1436,7 +1418,7 @@
     "country": "",
     "language": "",
     "group": "Comedy;Series",
-    "url": "https://amg00426-littledotstudio-thechatshow-samsungnz-uqmtt.amagi.tv/playlist/amg00426-littledotstudio-thechatshow-samsungnz/playlist.m3u8",
+    "url": "https://amg00426-lds-amg00426c11-rakuten-uk-3888.playouts.now.amagi.tv/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -1554,6 +1536,15 @@
     "language": "",
     "group": "Comedy",
     "url": "http://edge02.cdn.omxx.net/live/en/us/unit/hbo_comedy/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "HBO Pop Latin America (1080p) [Geo-blocked]",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Comedy",
+    "url": "http://15.204.246.24:8080/HBOPOPHD/index.m3u8",
     "isHttps": false
   },
   {

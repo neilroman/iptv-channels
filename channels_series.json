@@ -1125,30 +1125,12 @@
     "isHttps": true
   },
   {
-    "name": "HBO (Brazil) HD (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Movies;Series",
-    "url": "https://streaming.sattvgo.com.br/HBO/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "HBO (Romania) (576i)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
     "country": "",
     "language": "",
     "group": "Movies;Series",
     "url": "https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/h1/usergendx172s9rnd.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "HBO 2 (Brazil) (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Movies;Series",
-    "url": "https://streaming.sattvgo.com.br/HBO2/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -1554,15 +1536,6 @@
     "language": "",
     "group": "Series",
     "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/TNTseries.stream/chunks.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36\" group-title=\"Movies;Series\",HBO Xtreme Latin America (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Movies;Series",
-    "url": "https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8",
     "isHttps": true
   },
   {
@@ -3209,7 +3182,7 @@
     "country": "",
     "language": "",
     "group": "Comedy;Series",
-    "url": "https://amg00426-littledotstudio-thechatshow-samsungnz-uqmtt.amagi.tv/playlist/amg00426-littledotstudio-thechatshow-samsungnz/playlist.m3u8",
+    "url": "https://amg00426-lds-amg00426c11-rakuten-uk-3888.playouts.now.amagi.tv/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -3426,24 +3399,6 @@
     "language": "",
     "group": "Animation;Entertainment;Family;General;Series",
     "url": "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/master.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "TNT Novelas Brazil (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/TNT_Novelas_2025.svg/1920px-TNT_Novelas_2025.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "https://streaming.sattvgo.com.br/TNT_NOVELAS/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "TNT Series Latin America Brazil (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "https://streaming.sattvgo.com.br/TNT_SERIES/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -3726,6 +3681,15 @@
     "isHttps": true
   },
   {
+    "name": "Zee Alwan (1080p)",
+    "logo": "https://i.imgur.com/OLuCox7.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment;Series",
+    "url": "https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "A2 (576p)",
     "logo": "https://i.imgur.com/NqHla2V.png",
     "country": "",
@@ -3812,7 +3776,7 @@
     "country": "",
     "language": "",
     "group": "Series",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -3821,7 +3785,7 @@
     "country": "",
     "language": "",
     "group": "Series",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8",
     "isHttps": false
   },
   {
@@ -3830,7 +3794,7 @@
     "country": "",
     "language": "",
     "group": "Series",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8",
     "isHttps": false
   },
   {
@@ -3912,6 +3876,15 @@
     "language": "",
     "group": "Movies;Series",
     "url": "http://141.94.193.53/HBO3_HD/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "HBO Xtreme Latin America",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Movies;Series",
+    "url": "http://181.78.61.202:8000/play/a02a",
     "isHttps": false
   },
   {
@@ -4037,7 +4010,7 @@
     "country": "",
     "language": "",
     "group": "Series",
-    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8",
     "isHttps": false
   },
   {
@@ -4055,7 +4028,7 @@
     "country": "",
     "language": "",
     "group": "Movies;Series",
-    "url": "http://edge01.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -4109,7 +4082,7 @@
     "country": "",
     "language": "",
     "group": "Series",
-    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8",
     "isHttps": false
   },
   {
@@ -4118,7 +4091,7 @@
     "country": "",
     "language": "",
     "group": "Series",
-    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-serie/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-serie/index.m3u8",
     "isHttps": false
   },
   {
@@ -4158,12 +4131,12 @@
     "isHttps": false
   },
   {
-    "name": "SYFY (720p)",
+    "name": "SYFY (1080p)",
     "logo": "https://i.imgur.com/4fMWhUE.png",
     "country": "",
     "language": "",
     "group": "Movies;Series",
-    "url": "http://23.237.104.106:8080/USA_SYFY/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/syfy/index.m3u8",
     "isHttps": false
   },
   {

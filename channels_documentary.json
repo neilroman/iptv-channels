@@ -9,15 +9,6 @@
     "isHttps": true
   },
   {
-    "name": "365 days TV (576p)",
-    "logo": "https://i.imgur.com/NfnAiTR.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "https://fs.uplink.kz/365_dney/mono.m3u8?token=onlinetv",
-    "isHttps": true
-  },
-  {
     "name": "Adventure Earth (1080p)",
     "logo": "https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/adventureearth_white.png",
     "country": "",
@@ -51,24 +42,6 @@
     "language": "",
     "group": "Culture;Documentary;Entertainment;General;Movies;Music",
     "url": "https://tv.alterna.ar/web/live.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Animal Planet (Brazil) HD (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Animal Planet Latin America HD (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8",
     "isHttps": true
   },
   {
@@ -135,12 +108,12 @@
     "isHttps": true
   },
   {
-    "name": "BBC Four",
+    "name": "BBC Four (720p) [Not 24/7]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/BBC_Four_logo_2021.svg/960px-BBC_Four_logo_2021.svg.png",
     "country": "",
     "language": "",
     "group": "Culture;Documentary",
-    "url": "https://cdn.stmify.com/bbc/stream/BBC_FOUR/hevc_iptv_mse_v0.mpd",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -369,15 +342,6 @@
     "isHttps": true
   },
   {
-    "name": "Docurama (1080p)",
-    "logo": "https://i.imgur.com/2248nxX.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "https://docurama-plex-ingest.cinedigm.com/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Dokusat (1080p)",
     "logo": "https://i.imgur.com/GadfTwF.png",
     "country": "",
@@ -567,30 +531,12 @@
     "isHttps": true
   },
   {
-    "name": "Investigation Discovery (Brazil) (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "INWILD (1080p)",
     "logo": "https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png",
     "country": "",
     "language": "",
     "group": "Documentary",
     "url": "https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Istoriya (576p)",
-    "logo": "https://i.imgur.com/eEjPail.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "https://fs.uplink.kz/istoriya/mono.m3u8?token=onlinetv",
     "isHttps": true
   },
   {
@@ -834,15 +780,6 @@
     "language": "",
     "group": "Documentary",
     "url": "https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "National Geographic Wild (Russia) (576p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv",
     "isHttps": true
   },
   {
@@ -1476,33 +1413,6 @@
     "isHttps": true
   },
   {
-    "name": "Urban Docs (720p)",
-    "logo": "https://i.imgur.com/hOSHO1T.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "viju Explore (576p)",
-    "logo": "https://i.imgur.com/EGIpLPu.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "https://fs.uplink.kz/viju_explore/mono.m3u8?token=onlinetv",
-    "isHttps": true
-  },
-  {
-    "name": "viju Nature (576p)",
-    "logo": "https://i.imgur.com/8BPZ18l.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "https://fs.uplink.kz/viju_nature/mono.m3u8?token=onlinetv",
-    "isHttps": true
-  },
-  {
     "name": "WaterBear (1080p)",
     "logo": "https://framerusercontent.com/images/41VQQ7F0fYlp1MX1N4Ixog5QnPI.png",
     "country": "",
@@ -1528,6 +1438,15 @@
     "group": "Documentary;Education;Outdoor;Relax",
     "url": "https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8",
     "isHttps": true
+  },
+  {
+    "name": "365 days TV (576p)",
+    "logo": "https://i.imgur.com/NfnAiTR.png",
+    "country": "",
+    "language": "",
+    "group": "Documentary",
+    "url": "http://31.148.48.15/365_dney/index.m3u8",
+    "isHttps": false
   },
   {
     "name": "American Heroes Channel (1080p)",
@@ -1562,7 +1481,16 @@
     "country": "",
     "language": "",
     "group": "Documentary",
-    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Animal Planet Latin America HD (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Documentary",
+    "url": "http://200.50.155.180:8010/play/animal/index.m3u8",
     "isHttps": false
   },
   {
@@ -1580,7 +1508,7 @@
     "country": "",
     "language": "",
     "group": "Documentary",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -1779,6 +1707,15 @@
     "language": "",
     "group": "Documentary",
     "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Istoriya (576p)",
+    "logo": "https://i.imgur.com/eEjPail.png",
+    "country": "",
+    "language": "",
+    "group": "Documentary",
+    "url": "http://31.148.48.15/Istoriya/index.m3u8",
     "isHttps": false
   },
   {
@@ -2048,7 +1985,7 @@
     "country": "",
     "language": "",
     "group": "Documentary",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -2084,7 +2021,7 @@
     "country": "",
     "language": "",
     "group": "Documentary",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -2102,7 +2039,7 @@
     "country": "",
     "language": "",
     "group": "Documentary",
-    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8",
     "isHttps": false
   },
   {
@@ -2138,7 +2075,7 @@
     "country": "",
     "language": "",
     "group": "Documentary",
-    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-documentaries/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-documentaries/index.m3u8",
     "isHttps": false
   },
   {

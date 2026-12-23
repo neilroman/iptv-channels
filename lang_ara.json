@@ -1868,7 +1868,7 @@
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-wanasah/13e82ea6232fa647c43b26e8a41f173d/index.m3u8",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8",
     "isHttps": true
   },
   {
@@ -2043,12 +2043,12 @@
     "isHttps": true
   },
   {
-    "name": "MTV Lebanon (540p)",
+    "name": "MTV Lebanon (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/7/75/Murr_tv.png",
     "country": "",
     "language": "",
     "group": "General",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv_lebanon/live.livx/playlist.m3u8",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8",
     "isHttps": true
   },
   {
@@ -2844,6 +2844,24 @@
     "isHttps": true
   },
   {
+    "name": "Zee Aflam (1080p) [Geo-blocked]",
+    "logo": "https://i.imgur.com/ZxknutA.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://amg01117-amg01117c7-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c7-amgplt0643/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&coppa=0&network_name=REPLACE_ME",
+    "isHttps": true
+  },
+  {
+    "name": "Zee Alwan (1080p)",
+    "logo": "https://i.imgur.com/OLuCox7.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment;Series",
+    "url": "https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "2M (576p)",
     "logo": "https://i.imgur.com/PJYTfHi.png",
     "country": "",
@@ -2876,7 +2894,7 @@
     "country": "",
     "language": "",
     "group": "General",
-    "url": "http://edge01.cdn.omxx.net/live/ar/ye/xx/aden/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ye/xx/aden/index.m3u8",
     "isHttps": false
   },
   {
@@ -2894,7 +2912,7 @@
     "country": "",
     "language": "",
     "group": "General",
-    "url": "http://edge01.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8",
     "isHttps": false
   },
   {
@@ -2984,7 +3002,7 @@
     "country": "",
     "language": "",
     "group": "Culture;News",
-    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8",
     "isHttps": false
   },
   {
@@ -3002,7 +3020,7 @@
     "country": "",
     "language": "",
     "group": "Undefined",
-    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/alyawm/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/alyawm/index.m3u8",
     "isHttps": false
   },
   {
@@ -3011,7 +3029,7 @@
     "country": "",
     "language": "",
     "group": "General",
-    "url": "http://edge01.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8",
     "isHttps": false
   },
   {
@@ -3020,7 +3038,7 @@
     "country": "",
     "language": "",
     "group": "Undefined",
-    "url": "http://edge01.cdn.omxx.net/live/ar/ye/xx/alhawyah/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ye/xx/alhawyah/index.m3u8",
     "isHttps": false
   },
   {
@@ -3065,7 +3083,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8",
     "isHttps": false
   },
   {
@@ -3074,7 +3092,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8",
     "isHttps": false
   },
   {
@@ -3083,7 +3101,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8",
     "isHttps": false
   },
   {
@@ -3092,7 +3110,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8",
     "isHttps": false
   },
   {
@@ -3101,7 +3119,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8",
     "isHttps": false
   },
   {
@@ -3110,7 +3128,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8",
     "isHttps": false
   },
   {
@@ -3119,7 +3137,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8",
     "isHttps": false
   },
   {
@@ -3128,7 +3146,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8",
     "isHttps": false
   },
   {
@@ -3137,7 +3155,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8",
     "isHttps": false
   },
   {
@@ -3146,7 +3164,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8",
     "isHttps": false
   },
   {
@@ -3155,7 +3173,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8",
     "isHttps": false
   },
   {
@@ -3164,7 +3182,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8",
     "isHttps": false
   },
   {
@@ -3173,7 +3191,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8",
     "isHttps": false
   },
   {
@@ -3182,7 +3200,7 @@
     "country": "",
     "language": "",
     "group": "Entertainment",
-    "url": "http://edge01.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8",
     "isHttps": false
   },
   {
@@ -3191,7 +3209,7 @@
     "country": "",
     "language": "",
     "group": "Undefined",
-    "url": "http://edge01.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8",
     "isHttps": false
   },
   {
@@ -3245,7 +3263,7 @@
     "country": "",
     "language": "",
     "group": "General",
-    "url": "http://edge01.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8",
     "isHttps": false
   },
   {
@@ -3254,7 +3272,7 @@
     "country": "",
     "language": "",
     "group": "Kids",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8",
     "isHttps": false
   },
   {
@@ -3281,7 +3299,7 @@
     "country": "",
     "language": "",
     "group": "Kids",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8",
     "isHttps": false
   },
   {
@@ -3290,7 +3308,7 @@
     "country": "",
     "language": "",
     "group": "General",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8",
     "isHttps": false
   },
   {
@@ -3299,7 +3317,7 @@
     "country": "",
     "language": "",
     "group": "Series",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -3308,7 +3326,7 @@
     "country": "",
     "language": "",
     "group": "Cooking",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -3317,7 +3335,7 @@
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8",
     "isHttps": false
   },
   {
@@ -3326,7 +3344,7 @@
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8",
     "isHttps": false
   },
   {
@@ -3335,7 +3353,7 @@
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8",
     "isHttps": false
   },
   {
@@ -3344,7 +3362,7 @@
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8",
     "isHttps": false
   },
   {
@@ -3353,7 +3371,7 @@
     "country": "",
     "language": "",
     "group": "Series",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8",
     "isHttps": false
   },
   {
@@ -3362,7 +3380,7 @@
     "country": "",
     "language": "",
     "group": "Series",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8",
     "isHttps": false
   },
   {
@@ -3371,7 +3389,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -3380,7 +3398,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8",
     "isHttps": false
   },
   {
@@ -3389,7 +3407,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8",
     "isHttps": false
   },
   {
@@ -3398,7 +3416,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8",
     "isHttps": false
   },
   {
@@ -3407,7 +3425,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8",
     "isHttps": false
   },
   {
@@ -3416,7 +3434,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8",
     "isHttps": false
   },
   {
@@ -3425,7 +3443,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8",
     "isHttps": false
   },
   {
@@ -3434,7 +3452,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8",
     "isHttps": false
   },
   {
@@ -3443,7 +3461,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8",
     "isHttps": false
   },
   {
@@ -3452,7 +3470,7 @@
     "country": "",
     "language": "",
     "group": "Undefined",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8",
     "isHttps": false
   },
   {
@@ -3461,7 +3479,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8",
     "isHttps": false
   },
   {
@@ -3470,7 +3488,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -3479,7 +3497,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -3488,7 +3506,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -3497,7 +3515,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -3506,7 +3524,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -3515,7 +3533,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -3524,7 +3542,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -3533,7 +3551,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -3542,7 +3560,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -3569,7 +3587,7 @@
     "country": "",
     "language": "",
     "group": "Animation;Kids",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -3605,7 +3623,7 @@
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8",
     "isHttps": false
   },
   {
@@ -3614,7 +3632,7 @@
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8",
     "isHttps": false
   },
   {
@@ -3668,7 +3686,7 @@
     "country": "",
     "language": "",
     "group": "General",
-    "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8",
     "isHttps": false
   },
   {
@@ -3704,7 +3722,7 @@
     "country": "",
     "language": "",
     "group": "General",
-    "url": "http://edge01.cdn.omxx.net/live/ar/tn/xx/elhiwar_ettounsi/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/tn/xx/elhiwar_ettounsi/index.m3u8",
     "isHttps": false
   },
   {
@@ -3740,7 +3758,7 @@
     "country": "",
     "language": "",
     "group": "Entertainment",
-    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8",
     "isHttps": false
   },
   {
@@ -3749,7 +3767,7 @@
     "country": "",
     "language": "",
     "group": "Cooking",
-    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8",
     "isHttps": false
   },
   {
@@ -3758,7 +3776,7 @@
     "country": "",
     "language": "",
     "group": "General",
-    "url": "http://edge01.cdn.omxx.net/live/ar/tn/xx/hannibal/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/tn/xx/hannibal/index.m3u8",
     "isHttps": false
   },
   {
@@ -3803,7 +3821,7 @@
     "country": "",
     "language": "",
     "group": "Animation;Kids",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -3848,7 +3866,7 @@
     "country": "",
     "language": "",
     "group": "News",
-    "url": "http://edge01.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8",
     "isHttps": false
   },
   {
@@ -3875,7 +3893,7 @@
     "country": "",
     "language": "",
     "group": "Kids",
-    "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8",
     "isHttps": false
   },
   {
@@ -3893,7 +3911,16 @@
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "MBC+ Etisalat (720p)",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/6/62/Mbcpetis.png/revision/latest/scale-to-width-down/250?cb=20261111200648",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_elife/index.m3u8",
     "isHttps": false
   },
   {
@@ -3902,7 +3929,7 @@
     "country": "",
     "language": "",
     "group": "Entertainment",
-    "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8",
     "isHttps": false
   },
   {
@@ -3947,7 +3974,7 @@
     "country": "",
     "language": "",
     "group": "Documentary",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -4001,7 +4028,7 @@
     "country": "",
     "language": "",
     "group": "Family",
-    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8",
     "isHttps": false
   },
   {
@@ -4010,7 +4037,7 @@
     "country": "",
     "language": "",
     "group": "Entertainment",
-    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8",
     "isHttps": false
   },
   {
@@ -4019,7 +4046,7 @@
     "country": "",
     "language": "",
     "group": "Undefined",
-    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8",
     "isHttps": false
   },
   {
@@ -4082,7 +4109,7 @@
     "country": "",
     "language": "",
     "group": "General",
-    "url": "http://edge01.cdn.omxx.net/live/ar/sd/xx/ssbc/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/sd/xx/ssbc/index.m3u8",
     "isHttps": false
   },
   {
@@ -4091,7 +4118,7 @@
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -4100,7 +4127,7 @@
     "country": "",
     "language": "",
     "group": "Undefined",
-    "url": "http://edge01.cdn.omxx.net/live/ar/sd/xx/sudan/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/sd/xx/sudan/index.m3u8",
     "isHttps": false
   },
   {
@@ -4109,7 +4136,7 @@
     "country": "",
     "language": "",
     "group": "News",
-    "url": "http://edge01.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8",
     "isHttps": false
   },
   {
@@ -4127,7 +4154,7 @@
     "country": "",
     "language": "",
     "group": "General",
-    "url": "http://edge01.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8",
     "isHttps": false
   },
   {
@@ -4145,7 +4172,7 @@
     "country": "",
     "language": "",
     "group": "General",
-    "url": "http://edge01.cdn.omxx.net/live/ar/tn/xx/telvza/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/tn/xx/telvza/index.m3u8",
     "isHttps": false
   },
   {
@@ -4163,11 +4190,11 @@
     "country": "",
     "language": "",
     "group": "General",
-    "url": "http://edge01.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8",
     "isHttps": false
   },
   {
-    "name": "TV1 (Algeria) (1080p)",
+    "name": "TV1 (Algeria) (720p)",
     "logo": "https://i.imgur.com/F0DOrxX.png",
     "country": "",
     "language": "",
@@ -4208,7 +4235,7 @@
     "country": "",
     "language": "",
     "group": "Culture",
-    "url": "http://edge01.cdn.omxx.net/live/ar/ye/xx/sheba/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ye/xx/sheba/index.m3u8",
     "isHttps": false
   }
 ]
