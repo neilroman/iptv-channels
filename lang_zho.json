@@ -378,15 +378,6 @@
     "isHttps": true
   },
   {
-    "name": "Harbin Movie Channel",
-    "logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "https://stream.hrbtv.net/yspd/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Hebei TV (540p)",
     "logo": "https://i.imgur.com/Z5Ppzbi.png",
     "country": "",
@@ -726,15 +717,6 @@
     "language": "",
     "group": "Entertainment",
     "url": "https://live3.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "TDM Information (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/h7HfsLx.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -1509,6 +1491,15 @@
     "language": "",
     "group": "General;Travel",
     "url": "http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1",
+    "isHttps": false
+  },
+  {
+    "name": "Harbin Movie Channel",
+    "logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8",
     "isHttps": false
   },
   {

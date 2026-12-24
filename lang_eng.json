@@ -9558,15 +9558,6 @@
     "isHttps": true
   },
   {
-    "name": "His Grace TV (480p) [Not 24/7]",
-    "logo": "https://i.imgur.com/uIlU5im.jpg",
-    "country": "",
-    "language": "",
-    "group": "Religious",
-    "url": "https://goliveafrica.media:9998/live/6593c35f9c090/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "History Asia (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",
     "country": "",
@@ -11475,24 +11466,6 @@
     "isHttps": true
   },
   {
-    "name": "like Gecko) Chrome/155.0.0.0 Safari/537.36\" group-title=\"Sports\",Sky Sports F1 (720p)",
-    "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1306.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/155.0.0.0 Safari/537.36\" group-title=\"Sports\",Sky Sports NFL (720p)",
-    "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1333.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_ACTION/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Music;Religious\",Trace Gospel Nigeria and East Africa (1080p)",
     "logo": "https://i.imgur.com/X0UmU3K.png",
     "country": "",
@@ -11571,15 +11544,6 @@
     "language": "",
     "group": "Music",
     "url": "https://channels.trace.plus/Traceprod/URBAN_INTER_hd/index.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Sports\",Sky Sports News (576p)",
-    "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1314.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8",
     "isHttps": true
   },
   {
@@ -13380,15 +13344,6 @@
     "language": "",
     "group": "Music",
     "url": "https://streams.adapto.kz/hls/live/muzzone/main_stream.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Mwangaza TV (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/GjXfuSh.png",
-    "country": "",
-    "language": "",
-    "group": "Religious",
-    "url": "https://goliveafrica.media:9998/live/6516be24a6bac/index.m3u8",
     "isHttps": true
   },
   {
@@ -18171,15 +18126,6 @@
     "isHttps": true
   },
   {
-    "name": "Sayare TV (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/M2Fnxj7.png",
-    "country": "",
-    "language": "",
-    "group": "Religious",
-    "url": "https://goliveafrica.media:9998/live/636dedfa327d7/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "SBN TV (720p)",
     "logo": "https://i.imgur.com/XLGIz2O.png",
     "country": "",
@@ -19482,15 +19428,6 @@
     "language": "",
     "group": "Music",
     "url": "https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Stockton Gov TV (720p)",
-    "logo": "https://i.imgur.com/Ko4m4iw.png",
-    "country": "",
-    "language": "",
-    "group": "Legislative",
-    "url": "https://cdn3.wowza.com/5/dk84U1p2UUdoMGxT/stockton/G0044_008/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -22374,6 +22311,15 @@
     "isHttps": true
   },
   {
+    "name": "VH010 Robot Music Television (1080p)",
+    "logo": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "https://hls.botflix.tv/vh010/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "VH1 Queens of Reality",
     "logo": "https://images.pluto.tv/channels/66abefe5d2d50d00082c7d12/colorLogoPNG.png",
     "country": "",
@@ -24135,6 +24081,24 @@
     "language": "",
     "group": "Entertainment",
     "url": "http://125.227.210.55:1004/VideoInput/play.ts",
+    "isHttps": false
+  },
+  {
+    "name": "Discovery Channel (India) (576p)",
+    "logo": "https://dtil.tmsimg.com/assets/GNLZZGG002E9L1W.png?lock=720x540",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://45.251.32.131:8096/DISCOVERY_CHANNEL/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Discovery Channel (India) HD (1080p)",
+    "logo": "https://dtil.tmsimg.com/assets/s159106_ld_h15_aa.png?lock=720x540",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8",
     "isHttps": false
   },
   {
@@ -25989,15 +25953,6 @@
     "language": "",
     "group": "Sports",
     "url": "http://85.117.61.84/setanta2/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Sheffield Live TV (360p) [Not 24/7]",
-    "logo": "https://i.imgur.com/p0QzCFs.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "http://tv.sheffieldlive.org/hls/main.m3u8",
     "isHttps": false
   },
   {
