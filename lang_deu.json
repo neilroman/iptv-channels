@@ -414,15 +414,6 @@
     "isHttps": true
   },
   {
-    "name": "DMAX (Germany) HD (576p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Lifestyle",
-    "url": "https://wer.hopslan.com/dmaxX/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "DMF (1080p) [Not 24/7]",
     "logo": "https://i.imgur.com/sJaBU7X.jpeg",
     "country": "",
@@ -816,6 +807,33 @@
     "language": "",
     "group": "Undefined",
     "url": "https://wzstreaming.rai.it/TVlive/smil:liveStream.smil/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"News\",WELT (576p)",
+    "logo": "https://i.imgur.com/s4TZoxx.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://s5.hopslan.com/N240/tracks-v1a1/rewind-150.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"Undefined\",Radio Bremen Fernsehen HD (360p) [Geo-blocked]",
+    "logo": "https://i.imgur.com/wsTOcuX.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master-360p-1200.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"Undefined\",RTLup (576p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/RTLup_Logo_2021.svg/960px-RTLup_Logo_2021.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "https://w1.hopslan.com/RTLup0/tracks-v1a1/mono.m3u8",
     "isHttps": true
   },
   {
@@ -1773,15 +1791,6 @@
     "isHttps": true
   },
   {
-    "name": "RTL Super HD (576p)",
-    "logo": "https://i.imgur.com/KbdK8t9.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://wer.hopslan.com/superX/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "RTL Zwee (1080p)",
     "logo": "https://i.imgur.com/7SmCtyy.png",
     "country": "",
@@ -1815,15 +1824,6 @@
     "language": "",
     "group": "Undefined",
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtlzwei_ch/live.livx/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "RTLup (576p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/RTLup_Logo_2021.svg/960px-RTLup_Logo_2021.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://wer.hopslan.com/2/index.m3u8",
     "isHttps": true
   },
   {
@@ -1905,6 +1905,15 @@
     "language": "",
     "group": "Undefined",
     "url": "https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "SAT.1 Gold HD (576p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Sat.1_Gold_Logo_2019.svg/960px-Sat.1_Gold_Logo_2019.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "https://s5.hopslan.com/SAT1GOLD0/index.m3u8",
     "isHttps": true
   },
   {
@@ -2421,15 +2430,6 @@
     "isHttps": true
   },
   {
-    "name": "WELT",
-    "logo": "https://i.imgur.com/s4TZoxx.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Welt der Wunder TV (576p)",
     "logo": "https://i.imgur.com/DLXssJe.png",
     "country": "",
@@ -2526,6 +2526,15 @@
     "language": "",
     "group": "General",
     "url": "http://badentv-stream2.siebnich.info/rtplive/btv.stream/live.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Cartoonito CEE Germany (576p)",
+    "logo": "https://i.imgur.com/9MrzLb1.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://edge02.cdn.omxx.net/live/de/de/unit/cartoonito/index.m3u8",
     "isHttps": false
   },
   {

@@ -882,6 +882,15 @@
     "isHttps": false
   },
   {
+    "name": "Arirang TV (1080p)",
+    "logo": "https://i.imgur.com/Asu5pE9.png",
+    "country": "",
+    "language": "",
+    "group": "General;News",
+    "url": "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Beijing Satellite TV [Not 24/7]",
     "logo": "https://i.imgur.com/vsktAez.png",
     "country": "",
@@ -1206,6 +1215,15 @@
     "isHttps": false
   },
   {
+    "name": "Celestial Classic Movies",
+    "logo": "https://i.imgur.com/1VhXilw.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Acccm",
+    "isHttps": false
+  },
+  {
     "name": "Celestial Movies (576i)",
     "logo": "https://i.imgur.com/Mb5ssnu.png",
     "country": "",
@@ -1332,6 +1350,15 @@
     "isHttps": false
   },
   {
+    "name": "CTi Entertainment",
+    "logo": "https://i.imgur.com/FLzDLMv.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule",
+    "isHttps": false
+  },
+  {
     "name": "CTi Variety (720p)",
     "logo": "https://i.imgur.com/tqsKObw.png",
     "country": "",
@@ -1404,12 +1431,30 @@
     "isHttps": false
   },
   {
+    "name": "EBC Movie",
+    "logo": "https://i.imgur.com/wCHFqoD.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie",
+    "isHttps": false
+  },
+  {
     "name": "EBC News (1080p) [Not 24/7]",
     "logo": "https://i.imgur.com/QFZs80p.png",
     "country": "",
     "language": "",
     "group": "News",
     "url": "http://seb.sason.top/sc/dsxw_fhd.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "EBC Variety",
+    "logo": "https://i.imgur.com/H0lfVpg.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro",
     "isHttps": false
   },
   {
@@ -1737,6 +1782,24 @@
     "isHttps": false
   },
   {
+    "name": "now Baogu Movies",
+    "logo": "https://i.imgur.com/3BnztrM.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y",
+    "isHttps": false
+  },
+  {
+    "name": "now Chinese Drama Channel",
+    "logo": "https://i.imgur.com/yNPdhWu.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama",
+    "isHttps": false
+  },
+  {
     "name": "Phoenix Chinese Channel (720p)",
     "logo": "https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Phoenix1.png",
     "country": "",
@@ -2007,12 +2070,57 @@
     "isHttps": false
   },
   {
+    "name": "Videoland Drama",
+    "logo": "https://drama.videoland.com.tw/images/drama_logo.png",
+    "country": "",
+    "language": "",
+    "group": "Series",
+    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama",
+    "isHttps": false
+  },
+  {
+    "name": "Videoland Max TV",
+    "logo": "https://i.imgur.com/YGOpkiy.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-yule",
+    "isHttps": false
+  },
+  {
+    "name": "Videoland Movie",
+    "logo": "https://i.imgur.com/nrurO3e.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie",
+    "isHttps": false
+  },
+  {
+    "name": "Videoland Sports",
+    "logo": "https://i.imgur.com/9FCjq5E.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport",
+    "isHttps": false
+  },
+  {
     "name": "ViuTV (1080i)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/ViuTV_logo.svg/960px-ViuTV_logo.svg.png",
     "country": "",
     "language": "",
     "group": "Undefined",
     "url": "http://php.jdshipin.com/TVOD/iptv.php?id=viutv",
+    "isHttps": false
+  },
+  {
+    "name": "ViuTVsix",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ViuTVsix-logo.svg/960px-ViuTVsix-logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6",
     "isHttps": false
   },
   {

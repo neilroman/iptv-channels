@@ -2070,6 +2070,15 @@
     "isHttps": true
   },
   {
+    "name": "Friday! (576p)",
+    "logo": "https://i.imgur.com/UfmlXxe.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "https://vod.tuva.ru/friday/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Friends TV (1080p)",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Friends_TV.png",
     "country": "",
@@ -2139,15 +2148,6 @@
     "language": "",
     "group": "Entertainment",
     "url": "https://d56be438.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fR2FtZVNob3dDZW50cmFsX0hMUw/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Game Show Network (720p) [Not 24/7]",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Game_Show_Network_2018.svg/960px-Game_Show_Network_2018.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -2463,15 +2463,6 @@
     "language": "",
     "group": "Entertainment",
     "url": "https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Historia HD (1080p)",
-    "logo": "https://i.imgur.com/VUy8xIG.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://d1k3vzh2ivy22k.cloudfront.net/Historia1080.m3u8",
     "isHttps": true
   },
   {
@@ -3741,6 +3732,15 @@
     "language": "",
     "group": "Entertainment",
     "url": "https://s.emisoras.tv:8081/metrotv/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "MeTV",
+    "logo": "https://play-lh.googleusercontent.com/PO0C2_-FdOtMVn1rw_Q0_iystfcf6Ab8h1Q37P8fEgSLuAkQJBCI9kax_FIkUgXppgs4",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "https://sr-live-weigel1.akamaized.net/out/v1/ec1a82ca1e6b438daf35445bfbec9ad8/index_5.m3u8",
     "isHttps": true
   },
   {
@@ -6201,15 +6201,6 @@
     "isHttps": true
   },
   {
-    "name": "TV Paraense (720p)",
-    "logo": "https://duckduckgo.com/i/e408ea02.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment;Family;General;News",
-    "url": "https://video09.logicahost.com.br/tvparaense/tvparaense/playlist.m3u",
-    "isHttps": true
-  },
-  {
     "name": "TV Today Janakpur",
     "logo": "https://i.imgur.com/5fZF69m.png",
     "country": "",
@@ -6804,6 +6795,15 @@
     "isHttps": false
   },
   {
+    "name": "13 Ulica (1080p)",
+    "logo": "https://i.imgur.com/0gCNnLq.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/13_ulica_hd/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "13eme Rue (1080p)",
     "logo": "https://i.imgur.com/k0DCMTL.png",
     "country": "",
@@ -6846,6 +6846,15 @@
     "language": "",
     "group": "Entertainment",
     "url": "http://115.42.65.142:9981/stream/channelid/113328724",
+    "isHttps": false
+  },
+  {
+    "name": "A&E (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/a_and_e/index.m3u8",
     "isHttps": false
   },
   {
@@ -6909,6 +6918,15 @@
     "language": "",
     "group": "Entertainment",
     "url": "http://l2.cloudskep.com/ant1cm2/abr/playlist.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Antena Stars (576i)",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/7/7e/A_Stars_2022.png/revision/latest/scale-to-width-down/300",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://edge02.cdn.omxx.net/live/ro/ro/unit/antena_stars/index.m3u8",
     "isHttps": false
   },
   {
@@ -6993,7 +7011,16 @@
     "isHttps": false
   },
   {
-    "name": "Bravo (720p)",
+    "name": "Bravo (Canada) (1080p)",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bravo_2024.svg/960px-Bravo_2024.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment;Lifestyle",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/bravo/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Bravo (United States) (720p)",
     "logo": "https://i.imgur.com/JmTIRLF.png",
     "country": "",
     "language": "",
@@ -7061,7 +7088,7 @@
     "country": "",
     "language": "",
     "group": "Entertainment",
-    "url": "http://flussonic.linkintel.ru/che/index.m3u8",
+    "url": "http://31.148.48.15/Che/index.m3u8",
     "isHttps": false
   },
   {
@@ -7098,6 +7125,15 @@
     "language": "",
     "group": "Entertainment",
     "url": "http://185.227.34.179:8080/ci_polsat_hd/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "CTi Entertainment",
+    "logo": "https://i.imgur.com/FLzDLMv.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule",
     "isHttps": false
   },
   {
@@ -7254,15 +7290,6 @@
     "isHttps": false
   },
   {
-    "name": "Diva (1080i)",
-    "logo": "https://i.imgur.com/bgBZgW0.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "http://92.83.151.161:8808/play/a052/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "E! East (1080p)",
     "logo": "https://i.imgur.com/TWFDkap.png",
     "country": "",
@@ -7308,6 +7335,15 @@
     "isHttps": false
   },
   {
+    "name": "Energy (Spain) (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Energy.svg/960px-Energy.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/energy/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Extra ProNews (576p)",
     "logo": "https://i.imgur.com/VKW9xw6.png",
     "country": "",
@@ -7335,12 +7371,12 @@
     "isHttps": false
   },
   {
-    "name": "Friday! (576p)",
-    "logo": "https://i.imgur.com/UfmlXxe.png",
+    "name": "Fox (Poland)",
+    "logo": "https://i.imgur.com/hSDN9YQ.png",
     "country": "",
     "language": "",
     "group": "Entertainment",
-    "url": "http://31.148.5.241/kanal_16/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/pl/pl/fox/fox_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -7350,6 +7386,24 @@
     "language": "",
     "group": "Entertainment",
     "url": "http://23.237.104.106:8080/USA_FUSE/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "FX (Canada) (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/fxx_hd/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "FX (Mexico) (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/fxm/index.m3u8",
     "isHttps": false
   },
   {
@@ -7380,12 +7434,30 @@
     "isHttps": false
   },
   {
+    "name": "Game Show Network (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Game_Show_Network_2018.svg/960px-Game_Show_Network_2018.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/game_show_network/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Good Idea TV (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/ETgVyTy.png",
     "country": "",
     "language": "",
     "group": "Entertainment",
     "url": "http://stream1.ai-net.net:1935/gtv1/_definst_/smil:gtv.smil/playlist.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Historia HD (576p)",
+    "logo": "https://i.imgur.com/VUy8xIG.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/historia/index.m3u8",
     "isHttps": false
   },
   {
@@ -7530,6 +7602,15 @@
     "language": "",
     "group": "Entertainment",
     "url": "http://41.205.93.154/LA-UNE/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Lifetime (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/lifetime/index.m3u8",
     "isHttps": false
   },
   {
@@ -7902,6 +7983,15 @@
     "isHttps": false
   },
   {
+    "name": "now Chinese Drama Channel",
+    "logo": "https://i.imgur.com/yNPdhWu.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama",
+    "isHttps": false
+  },
+  {
     "name": "ON Sports+ (720p)",
     "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/On%20Sports%2B.png",
     "country": "",
@@ -8159,7 +8249,7 @@
     "country": "",
     "language": "",
     "group": "Entertainment",
-    "url": "http://31.148.5.241/kanal_19/index.m3u8",
+    "url": "http://176.118.197.101/THT/index.m3u8",
     "isHttps": false
   },
   {
@@ -8258,16 +8348,7 @@
     "country": "",
     "language": "",
     "group": "Entertainment",
-    "url": "http://31.148.5.241/kanal_15/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "TV-3 Belarus (576p)",
-    "logo": "https://i.imgur.com/JLAvq8O.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "http://178.124.179.122:8080/TB-3/index.m3u8",
+    "url": "http://176.118.197.101/TB3/index.m3u8",
     "isHttps": false
   },
   {

@@ -2439,15 +2439,6 @@
     "isHttps": true
   },
   {
-    "name": "Roya TV (Jordan) (1080p)",
-    "logo": "https://i.imgur.com/WX80rty.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://live.kwikmotion.com/royatvpublic/royatv.smil/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "RT Arabic (1080p) [Geo-blocked]",
     "logo": "https://i.imgur.com/G8vGrn1.png",
     "country": "",
@@ -2961,6 +2952,24 @@
     "isHttps": false
   },
   {
+    "name": "Al Kahera Wal Nas (576p)",
+    "logo": "https://i.ibb.co/SD0YYqYW/alkahera-welnas.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Al Kahera Wal Nas 2 (576p)",
+    "logo": "https://i.imgur.com/5GVcS8t.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas_2/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Al Maghribia (1080p)",
     "logo": "https://i.imgur.com/7GaahYh.png",
     "country": "",
@@ -3249,6 +3258,15 @@
     "isHttps": false
   },
   {
+    "name": "Arirang TV (1080p)",
+    "logo": "https://i.imgur.com/Asu5pE9.png",
+    "country": "",
+    "language": "",
+    "group": "General;News",
+    "url": "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Arryadia (720p)",
     "logo": "https://i.imgur.com/XjzK3gZ.png",
     "country": "",
@@ -3273,6 +3291,15 @@
     "language": "",
     "group": "Kids",
     "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Bahia TV (1080p)",
+    "logo": "https://i.imgur.com/RvfNxIw.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8",
     "isHttps": false
   },
   {
@@ -4173,6 +4200,15 @@
     "language": "",
     "group": "General",
     "url": "http://edge02.cdn.omxx.net/live/ar/tn/xx/telvza/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "TeN (576p)",
+    "logo": "https://i.imgur.com/gMnn6PD.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/ten/index.m3u8",
     "isHttps": false
   },
   {

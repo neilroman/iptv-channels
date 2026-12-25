@@ -1179,6 +1179,24 @@
     "isHttps": true
   },
   {
+    "name": "Arirang TV Korea (1080p)",
+    "logo": "https://i.imgur.com/Asu5pE9.png",
+    "country": "",
+    "language": "",
+    "group": "General;News",
+    "url": "https://amdlive-ch04-ctnd-com.akamaized.net/arirang_4ch/smil:arirang_4ch.smil/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Arirang TV UN (1080p)",
+    "logo": "https://i.imgur.com/Asu5pE9.png",
+    "country": "",
+    "language": "",
+    "group": "General;News",
+    "url": "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Army TV (1080p)",
     "logo": "https://i.imgur.com/pGByjbh.png",
     "country": "",
@@ -1590,15 +1608,6 @@
     "language": "",
     "group": "News",
     "url": "https://hls.botflix.tv/bnn/index.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "BR8 TV",
-    "logo": "https://i.ibb.co/1QZv2q1/Br8-fb-graph.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "https://cdn.live.br1.jmvstream.com/w/LVW-11668/ngrp:LVW11668_wiJpjbMrks_all/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -4554,6 +4563,15 @@
     "isHttps": true
   },
   {
+    "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"News\",WELT (576p)",
+    "logo": "https://i.imgur.com/s4TZoxx.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://s5.hopslan.com/N240/tracks-v1a1/rewind-150.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"News\",BDN Badalona (1080p)",
     "logo": "https://i.imgur.com/ktasO33.png",
     "country": "",
@@ -4644,12 +4662,12 @@
     "isHttps": true
   },
   {
-    "name": "Local Now (720p) [Geo-blocked]",
+    "name": "Local Now",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/LocalNow_logo_2020.png/500px-LocalNow_logo_2020.png",
     "country": "",
     "language": "",
     "group": "News",
-    "url": "https://localnow-vizio.amagi.tv/playlist.m3u8",
+    "url": "https://3d09ae6be3ae489c9c7886da2331f0a5.mediatailor.us-east-1.amazonaws.com/v1/manifest/385c85a93929f94966d0fb186fc33b431e6f1eb9/DIST_LocalNow_SelectTV/4a923a6e-b992-41f0-9dd0-aa780f95d0c3/0.m3u8",
     "isHttps": true
   },
   {
@@ -7722,6 +7740,15 @@
     "isHttps": true
   },
   {
+    "name": "TSi (720p)",
+    "logo": "https://i.imgur.com/GEyxDnf.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://streaming.onnethn.com/TSI/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "TSN TeleSondrio News (480p) [Not 24/7]",
     "logo": "https://i.imgur.com/eE37h7Q.png",
     "country": "",
@@ -7758,15 +7785,6 @@
     "isHttps": true
   },
   {
-    "name": "TV A Folha (720p)",
-    "logo": "https://i.imgur.com/I7XGMhj.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "TV Arta (720p)",
     "logo": "https://i.imgur.com/MAhJkK9.png",
     "country": "",
@@ -7794,39 +7812,12 @@
     "isHttps": true
   },
   {
-    "name": "TV Paraense (720p)",
-    "logo": "https://duckduckgo.com/i/e408ea02.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment;Family;General;News",
-    "url": "https://video09.logicahost.com.br/tvparaense/tvparaense/playlist.m3u",
-    "isHttps": true
-  },
-  {
     "name": "TV Punjab (720p) [Geo-blocked]",
     "logo": "https://en.tvpunjab.com/storage/2022/03/logo-2022.png",
     "country": "",
     "language": "",
     "group": "News",
     "url": "https://932y483pdjv8-hls-live.5centscdn.com/stream/deb10bae362f810630ec3abedcae5894.sdp/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "TV Sim Cachoeiro (720p)",
-    "logo": "https://i.imgur.com/t5oUK3C.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "https://5cf4a2c2512a2.streamlock.net/8104/8104/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "TV Sim Sao Mateus (720p)",
-    "logo": "https://i.imgur.com/t5oUK3C.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -8289,15 +8280,6 @@
     "isHttps": true
   },
   {
-    "name": "WELT",
-    "logo": "https://i.imgur.com/s4TZoxx.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "WFTS-TV 32.1 (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/2/27/WWAY_logo.png",
     "country": "",
@@ -8619,6 +8601,15 @@
     "language": "",
     "group": "News",
     "url": "http://alwifaklive.info:1935/live/myStream/playlist.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Arirang TV (1080p)",
+    "logo": "https://i.imgur.com/Asu5pE9.png",
+    "country": "",
+    "language": "",
+    "group": "General;News",
+    "url": "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
     "isHttps": false
   },
   {
@@ -9051,6 +9042,15 @@
     "language": "",
     "group": "News",
     "url": "http://23.237.104.106:8080/USA_HLN/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "HOY 78",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/4/44/HOY_78_%282026%29.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78",
     "isHttps": false
   },
   {
@@ -9645,15 +9645,6 @@
     "language": "",
     "group": "News",
     "url": "http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "TSi",
-    "logo": "https://i.imgur.com/GEyxDnf.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "http://181.114.57.246:4000/play/9w2G3HTtuTmrtgPZ/index.m3u8",
     "isHttps": false
   },
   {

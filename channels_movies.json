@@ -846,15 +846,6 @@
     "isHttps": true
   },
   {
-    "name": "CineMaraton (480p)",
-    "logo": "https://i.imgur.com/BY8UZa0.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "https://live.colatvromania.com/cinemaraton/manifest",
-    "isHttps": true
-  },
-  {
     "name": "Cinemaraton Plus (1080i)",
     "logo": "https://assets.antenaplay.ro/2026/03/10/RMNdkVBCTNfsogsYqHaB.png",
     "country": "",
@@ -1517,7 +1508,7 @@
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "https://amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatmovies-lggb/playlist.m3u8",
+    "url": "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/playlist/amg01753-narrativeentert-greatmovies-samsunguk/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -1526,7 +1517,7 @@
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "https://amg01753-narrativeuk-amg01753c2-lg-gb-1832.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatchristmas-lggb/playlist.m3u8",
+    "url": "https://amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv/playlist/amg01753-narrativeentert-greatchristmas-samsunguk/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -4518,12 +4509,12 @@
     "isHttps": false
   },
   {
-    "name": "AMC Europe Spain (720p)",
+    "name": "AMC Europe Spain (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/amc_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -4779,15 +4770,6 @@
     "isHttps": false
   },
   {
-    "name": "Canal+ Action Europe Czechia",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Canal%2B_Action_2024.svg/1920px-Canal%2B_Action_2024.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://46.149.191.219:9106/play/a01g",
-    "isHttps": false
-  },
-  {
     "name": "Canal+ Action Europe Slovakia (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Canal%2B_Action_2024.svg/1920px-Canal%2B_Action_2024.svg.png",
     "country": "",
@@ -4830,6 +4812,15 @@
     "language": "",
     "group": "Movies",
     "url": "http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub",
+    "isHttps": false
+  },
+  {
+    "name": "Celestial Classic Movies",
+    "logo": "https://i.imgur.com/1VhXilw.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Acccm",
     "isHttps": false
   },
   {
@@ -4950,12 +4941,12 @@
     "isHttps": false
   },
   {
-    "name": "Cinema (Russia) (576p)",
+    "name": "Cinema (Russia)",
     "logo": "https://i.imgur.com/b5e9qUA.png",
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://flussonic.linkintel.ru/cinema/index.m3u8",
+    "url": "http://catchup.videoline.ru/cinema/playlist.m3u8",
     "isHttps": false
   },
   {
@@ -5022,15 +5013,6 @@
     "isHttps": false
   },
   {
-    "name": "Cinemax 2 Central Europe",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://193.33.39.108:9009/play/a024",
-    "isHttps": false
-  },
-  {
     "name": "Cinemax Asia Taiwan (1080p)",
     "logo": "https://i.imgur.com/c8crJfA.png",
     "country": "",
@@ -5046,15 +5028,6 @@
     "language": "",
     "group": "Movies",
     "url": "http://antm.dynu.net:14285/rtp/232.84.1.20:8094",
-    "isHttps": false
-  },
-  {
-    "name": "Cinemax Central Europe",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://193.33.39.108:9023/play/a01b",
     "isHttps": false
   },
   {
@@ -5166,6 +5139,15 @@
     "isHttps": false
   },
   {
+    "name": "EBC Movie",
+    "logo": "https://i.imgur.com/wCHFqoD.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie",
+    "isHttps": false
+  },
+  {
     "name": "Evrokino (576p)",
     "logo": "https://i.imgur.com/8LPtPf6.png",
     "country": "",
@@ -5208,6 +5190,33 @@
     "language": "",
     "group": "Movies",
     "url": "http://103.250.28.74:8000/play/a02k/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "FILMBOX+ Action (720p)",
+    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Baction.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_action/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "FILMBOX+ Comedy",
+    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_family/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "FILMBOX+ Emotion",
+    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_extra/index.m3u8",
     "isHttps": false
   },
   {
@@ -6255,6 +6264,24 @@
     "isHttps": false
   },
   {
+    "name": "now Baogu Movies",
+    "logo": "https://i.imgur.com/3BnztrM.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y",
+    "isHttps": false
+  },
+  {
+    "name": "now Baogu Superstars",
+    "logo": "https://i.imgur.com/d2atGOi.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Anow-superstars-y",
+    "isHttps": false
+  },
+  {
     "name": "OSN Movies Action (1080p)",
     "logo": "https://i.imgur.com/uOzyKup.png",
     "country": "",
@@ -6427,7 +6454,7 @@
   },
   {
     "name": "Sky Cinema Comedy (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Sky_Cinema_Comedy_-_Logo_2021.svg/960px-Sky_Cinema_Comedy_-_Logo_2021.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/c/cc/Sky_Cinema_Comedy_-_2021_logo.svg",
     "country": "",
     "language": "",
     "group": "Movies",
@@ -6436,7 +6463,7 @@
   },
   {
     "name": "Sky Cinema Drama (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Sky_Cinema_Drama_-_Logo_2021.svg/960px-Sky_Cinema_Drama_-_Logo_2021.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/1/14/Sky_Cinema_Drama_-_2021_logo.svg",
     "country": "",
     "language": "",
     "group": "Movies",
@@ -6504,6 +6531,15 @@
     "language": "",
     "group": "Movies",
     "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-5/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Somos",
+    "logo": "https://i.imgur.com/xAyOKCB.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/somos/index.m3u8",
     "isHttps": false
   },
   {
@@ -6768,12 +6804,12 @@
     "isHttps": false
   },
   {
-    "name": "USA Network (720p)",
+    "name": "USA Network (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png",
     "country": "",
     "language": "",
     "group": "Comedy;Movies;Series;Sports",
-    "url": "http://200.32.231.178/USA_NETWORK/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8",
     "isHttps": false
   },
   {
@@ -6810,6 +6846,15 @@
     "language": "",
     "group": "Movies",
     "url": "http://176.61.157.250/TV1000/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Videoland Movie",
+    "logo": "https://i.imgur.com/nrurO3e.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie",
     "isHttps": false
   },
   {
@@ -6900,6 +6945,15 @@
     "language": "",
     "group": "Movies",
     "url": "http://91.235.165.117:8001/play/a08h/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "XTRM (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/XTRM_Espa%C3%B1a.png/960px-XTRM_Espa%C3%B1a.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/xtrm_hd/index.m3u8",
     "isHttps": false
   }
 ]

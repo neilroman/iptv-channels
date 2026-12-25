@@ -702,6 +702,15 @@
     "isHttps": true
   },
   {
+    "name": "KVN TV (576p)",
+    "logo": "https://i.imgur.com/Vw3LFLX.png",
+    "country": "",
+    "language": "",
+    "group": "Comedy",
+    "url": "https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv",
+    "isHttps": true
+  },
+  {
     "name": "Laff (576p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/LAFF_logo.png/960px-LAFF_logo.png",
     "country": "",
@@ -1557,15 +1566,6 @@
     "isHttps": false
   },
   {
-    "name": "KVN TV (576p)",
-    "logo": "https://i.imgur.com/Vw3LFLX.png",
-    "country": "",
-    "language": "",
-    "group": "Comedy",
-    "url": "http://178.124.179.122:8080/KVN-TV/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "like Gecko) Chrome/124.0.0.0 Safari/537.36\" group-title=\"Comedy;Movies;Series\",Universal Comedy (1080p)",
     "logo": "https://i.imgur.com/avBL8pQ.png",
     "country": "",
@@ -1647,12 +1647,12 @@
     "isHttps": false
   },
   {
-    "name": "USA Network (720p)",
+    "name": "USA Network (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png",
     "country": "",
     "language": "",
     "group": "Comedy;Movies;Series;Sports",
-    "url": "http://200.32.231.178/USA_NETWORK/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8",
     "isHttps": false
   }
 ]

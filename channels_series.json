@@ -4185,12 +4185,12 @@
     "isHttps": false
   },
   {
-    "name": "USA Network (720p)",
+    "name": "USA Network (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png",
     "country": "",
     "language": "",
     "group": "Comedy;Movies;Series;Sports",
-    "url": "http://200.32.231.178/USA_NETWORK/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8",
     "isHttps": false
   },
   {
@@ -4203,12 +4203,39 @@
     "isHttps": false
   },
   {
+    "name": "Viasat Epic Drama Poland (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg",
+    "country": "",
+    "language": "",
+    "group": "Series",
+    "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/epic_drama_hd/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Viasat Epic Drama Ukraine (576p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg",
     "country": "",
     "language": "",
     "group": "Series",
     "url": "http://195.189.60.253/118/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Videoland Drama",
+    "logo": "https://drama.videoland.com.tw/images/drama_logo.png",
+    "country": "",
+    "language": "",
+    "group": "Series",
+    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama",
+    "isHttps": false
+  },
+  {
+    "name": "VinTV",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Logo_de_VinTV.png/960px-Logo_de_VinTV.png",
+    "country": "",
+    "language": "",
+    "group": "Series",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/enfamilia/index.m3u8",
     "isHttps": false
   },
   {
