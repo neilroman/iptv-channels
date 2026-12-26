@@ -473,7 +473,7 @@
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8",
+    "url": "https://mcncdndigital.com/BalleBalle/livestream/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -2421,15 +2421,6 @@
     "isHttps": true
   },
   {
-    "name": "M6 Music (1080p)",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/6/68/M6music-95cde0867d.svg/revision/latest?cb=20200412210630",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Madras FM TV (1080p)",
     "logo": "https://i.imgur.com/spGg1CZ.png",
     "country": "",
@@ -2664,7 +2655,7 @@
     "isHttps": true
   },
   {
-    "name": "Metropolitana del Cuzco",
+    "name": "Metropolitana del Cuzco (768p)",
     "logo": "https://i.imgur.com/0B04qgM.png",
     "country": "",
     "language": "",
@@ -3456,6 +3447,15 @@
     "isHttps": true
   },
   {
+    "name": "Pleasant Programming – The Robot Meditation Channel (1080p)",
+    "logo": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
+    "country": "",
+    "language": "",
+    "group": "Music;Relax",
+    "url": "https://hls.botflix.tv/pleasant-programming/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Pluto TV Shows por Stingray (720p)",
     "logo": "https://images.pluto.tv/channels/604b91e0692f770007d9f33f/colorLogoPNG.png",
     "country": "",
@@ -3465,7 +3465,7 @@
     "isHttps": true
   },
   {
-    "name": "PMC",
+    "name": "PMC (1080p)",
     "logo": "https://i.imgur.com/AbrHI7K.png",
     "country": "",
     "language": "",
@@ -4347,7 +4347,7 @@
     "isHttps": true
   },
   {
-    "name": "Rotana Music",
+    "name": "Rotana Music (540p)",
     "logo": "https://i.imgur.com/2zFQbQi.png",
     "country": "",
     "language": "",
@@ -5571,12 +5571,12 @@
     "isHttps": true
   },
   {
-    "name": "Vantage Music (720p) [Geo-blocked]",
+    "name": "Vantage Music (1080p) [Geo-blocked]",
     "logo": "https://vantagetv.ee/vantage_music.png",
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://cdn-backup.lulzy.eu/vmusic_stream/index.m3u8",
+    "url": "https://hls.lulzy.eu/vmusic_1080/index.m3u8",
     "isHttps": true
   },
   {
@@ -5594,7 +5594,7 @@
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://hls.vantagetv.ee/vrock_stream/index.m3u8",
+    "url": "https://hls.lulzy.eu/vrock_1080/index.m3u8",
     "isHttps": true
   },
   {
@@ -5751,7 +5751,7 @@
     "isHttps": true
   },
   {
-    "name": "Video Tour Channel",
+    "name": "Video Tour Channel (1080p)",
     "logo": "https://i.imgur.com/zEi8eMC.png",
     "country": "",
     "language": "",
@@ -6080,7 +6080,7 @@
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "http://178.134.1.158:8081/BRIDGE/index.m3u8",
+    "url": "http://58.147.140.106:8000/play/a0hw/index.m3u8",
     "isHttps": false
   },
   {
@@ -6450,6 +6450,15 @@
     "language": "",
     "group": "Music",
     "url": "http://dtv.vol.net.ua/M1-HD/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "M6 Music (1080p)",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/6/68/M6music-95cde0867d.svg/revision/latest?cb=20200412210630",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/m6/index.m3u8",
     "isHttps": false
   },
   {

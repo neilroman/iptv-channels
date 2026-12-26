@@ -369,15 +369,6 @@
     "isHttps": true
   },
   {
-    "name": "Harbin Comprehensive News Channel",
-    "logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594",
-    "isHttps": true
-  },
-  {
     "name": "Hebei TV (540p)",
     "logo": "https://i.imgur.com/Z5Ppzbi.png",
     "country": "",
@@ -1220,7 +1211,7 @@
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Acccm",
+    "url": "http://70.39.201.210/gatt?id=gat%3A%3Acccm",
     "isHttps": false
   },
   {
@@ -1355,7 +1346,7 @@
     "country": "",
     "language": "",
     "group": "Entertainment",
-    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule",
+    "url": "http://70.39.201.210/gatt?id=gat%3A%3Acti-yule",
     "isHttps": false
   },
   {
@@ -1436,7 +1427,7 @@
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie",
+    "url": "http://70.39.201.210/gatt?id=gat%3A%3Aebc-movie",
     "isHttps": false
   },
   {
@@ -1454,7 +1445,7 @@
     "country": "",
     "language": "",
     "group": "Undefined",
-    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro",
+    "url": "http://70.39.201.210/gatt?id=gat%3A%3Aebc-metro",
     "isHttps": false
   },
   {
@@ -1536,6 +1527,15 @@
     "language": "",
     "group": "General;Travel",
     "url": "http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1",
+    "isHttps": false
+  },
+  {
+    "name": "Harbin Comprehensive News Channel",
+    "logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8",
     "isHttps": false
   },
   {
@@ -1787,7 +1787,7 @@
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y",
+    "url": "http://70.39.201.210/gatt?id=gat%3A%3Anow-baogu-y",
     "isHttps": false
   },
   {
@@ -1796,7 +1796,7 @@
     "country": "",
     "language": "",
     "group": "Entertainment",
-    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama",
+    "url": "http://70.39.201.210/gatt?id=gat%3A%3Anow-chinese-drama",
     "isHttps": false
   },
   {
@@ -2075,7 +2075,7 @@
     "country": "",
     "language": "",
     "group": "Series",
-    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama",
+    "url": "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-drama",
     "isHttps": false
   },
   {
@@ -2084,7 +2084,7 @@
     "country": "",
     "language": "",
     "group": "Undefined",
-    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-yule",
+    "url": "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-yule",
     "isHttps": false
   },
   {
@@ -2093,7 +2093,7 @@
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie",
+    "url": "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-movie",
     "isHttps": false
   },
   {
@@ -2102,7 +2102,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport",
+    "url": "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport",
     "isHttps": false
   },
   {
@@ -2120,7 +2120,7 @@
     "country": "",
     "language": "",
     "group": "Undefined",
-    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6",
+    "url": "http://70.39.201.210/gatt?id=gat%3A%3Aviutv6",
     "isHttps": false
   },
   {

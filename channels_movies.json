@@ -1341,7 +1341,7 @@
     "isHttps": true
   },
   {
-    "name": "FreeTV Movies Drama",
+    "name": "FreeTV Movies Drama (1080p)",
     "logo": "https://cms.freetv.tv/uploads/movies_drama_a61206165b.webp",
     "country": "",
     "language": "",
@@ -1368,7 +1368,7 @@
     "isHttps": true
   },
   {
-    "name": "FreeTV Movies Horror",
+    "name": "FreeTV Movies Horror (1080p)",
     "logo": "https://cms.freetv.tv/uploads/movies_horror_c9da326579.webp",
     "country": "",
     "language": "",
@@ -1377,7 +1377,7 @@
     "isHttps": true
   },
   {
-    "name": "FreeTV Movies Israeli",
+    "name": "FreeTV Movies Israeli (1080p)",
     "logo": "https://cms.freetv.tv/uploads/movies_israeli_cba89b2f95.webp",
     "country": "",
     "language": "",
@@ -1728,7 +1728,7 @@
     "isHttps": true
   },
   {
-    "name": "KCM",
+    "name": "KCM (1080p)",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/KCM.png",
     "country": "",
     "language": "",
@@ -2112,15 +2112,6 @@
     "language": "",
     "group": "Movies",
     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "MBC+ Drama (1080p)",
-    "logo": "https://i.imgur.com/lxWdjXG.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8",
     "isHttps": true
   },
   {
@@ -4446,15 +4437,6 @@
     "isHttps": true
   },
   {
-    "name": "Zee Aflam (1080p) [Geo-blocked]",
-    "logo": "https://i.imgur.com/ZxknutA.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "https://amg01117-amg01117c7-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c7-amgplt0643/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&coppa=0&network_name=REPLACE_ME",
-    "isHttps": true
-  },
-  {
     "name": "Zee Cinema HD (1080p)",
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png",
     "country": "",
@@ -4685,7 +4667,7 @@
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://181.78.8.199:8000/play/a0cu/index.m3u8",
+    "url": "http://38.250.174.39:8199/play/a03e/index.m3u8",
     "isHttps": false
   },
   {
@@ -4820,7 +4802,7 @@
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Acccm",
+    "url": "http://70.39.201.210/gatt?id=gat%3A%3Acccm",
     "isHttps": false
   },
   {
@@ -4919,7 +4901,7 @@
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://138.121.15.230:9002/CINECANAL/index.m3u8",
+    "url": "http://38.250.174.39:8199/play/a03c/index.m3u8",
     "isHttps": false
   },
   {
@@ -5144,7 +5126,7 @@
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie",
+    "url": "http://70.39.201.210/gatt?id=gat%3A%3Aebc-movie",
     "isHttps": false
   },
   {
@@ -5202,7 +5184,7 @@
     "isHttps": false
   },
   {
-    "name": "FILMBOX+ Comedy",
+    "name": "FILMBOX+ Comedy (576p)",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png",
     "country": "",
     "language": "",
@@ -5211,7 +5193,7 @@
     "isHttps": false
   },
   {
-    "name": "FILMBOX+ Emotion",
+    "name": "FILMBOX+ Emotion (720p)",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png",
     "country": "",
     "language": "",
@@ -5220,7 +5202,7 @@
     "isHttps": false
   },
   {
-    "name": "FILMBOX+ Hits",
+    "name": "FILMBOX+ Hits (1080p)",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png",
     "country": "",
     "language": "",
@@ -5477,7 +5459,7 @@
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://188.113.190.12/329/index.m3u8",
+    "url": "http://185.121.1.163:8083/IndiyskoeKino/index.m3u8",
     "isHttps": false
   },
   {
@@ -6174,6 +6156,15 @@
     "isHttps": false
   },
   {
+    "name": "MBC+ Drama (1080p)",
+    "logo": "https://i.imgur.com/lxWdjXG.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_drama_plus/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Mei Ah Movie Channel (1080p)",
     "logo": "https://i.imgur.com/laGiFM1.png",
     "country": "",
@@ -6269,7 +6260,7 @@
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y",
+    "url": "http://70.39.201.210/gatt?id=gat%3A%3Anow-baogu-y",
     "isHttps": false
   },
   {
@@ -6278,7 +6269,7 @@
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Anow-superstars-y",
+    "url": "http://70.39.201.210/gatt?id=gat%3A%3Anow-superstars-y",
     "isHttps": false
   },
   {
@@ -6534,7 +6525,7 @@
     "isHttps": false
   },
   {
-    "name": "Somos",
+    "name": "Somos (720p)",
     "logo": "https://i.imgur.com/xAyOKCB.png",
     "country": "",
     "language": "",
@@ -6719,7 +6710,7 @@
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8",
     "isHttps": false
   },
   {
@@ -6854,7 +6845,7 @@
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie",
+    "url": "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-movie",
     "isHttps": false
   },
   {
@@ -6930,7 +6921,7 @@
     "isHttps": false
   },
   {
-    "name": "Warner TV (France)",
+    "name": "Warner TV (France) (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png",
     "country": "",
     "language": "",
@@ -6954,6 +6945,15 @@
     "language": "",
     "group": "Movies",
     "url": "http://edge02.cdn.omxx.net/live/es/es/unit/xtrm_hd/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Zee Aflam (576p)",
+    "logo": "https://i.imgur.com/ZxknutA.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_aflam/index.m3u8",
     "isHttps": false
   }
 ]

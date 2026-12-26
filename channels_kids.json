@@ -198,15 +198,6 @@
     "isHttps": true
   },
   {
-    "name": "BabyTV Turkiye [Geo-blocked]",
-    "logo": "https://i.imgur.com/4BDJ5FT.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "https://saran-live.ercdn.net/babytv/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Balapan HD (1080p)",
     "logo": "https://vote.rtrk.kz/img/balapan-logo.png",
     "country": "",
@@ -248,7 +239,7 @@
     "country": "",
     "language": "",
     "group": "Kids",
-    "url": "https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8",
+    "url": "https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8",
     "isHttps": true
   },
   {
@@ -1503,15 +1494,6 @@
     "isHttps": true
   },
   {
-    "name": "ON BiBi (1080p)",
-    "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab8%20-%20ON%20BiBi.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "https://freem3u.xyz/api/live/play.m3u8?vid=178",
-    "isHttps": true
-  },
-  {
     "name": "ON Kids (720p)",
     "logo": "https://i.ibb.co/RGsg8XfM/IMG-2512.webp",
     "country": "",
@@ -1935,7 +1917,7 @@
     "isHttps": true
   },
   {
-    "name": "Reino Infantil",
+    "name": "Reino Infantil (1080p)",
     "logo": "https://i.imgur.com/oAygpDw.png",
     "country": "",
     "language": "",
@@ -2601,7 +2583,7 @@
     "isHttps": false
   },
   {
-    "name": "BabyTV Netherlands",
+    "name": "BabyTV Netherlands (480p)",
     "logo": "https://i.imgur.com/4BDJ5FT.png",
     "country": "",
     "language": "",
@@ -2616,6 +2598,15 @@
     "language": "",
     "group": "Kids",
     "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/baby_tv/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "BabyTV Turkiye (1080p)",
+    "logo": "https://i.imgur.com/4BDJ5FT.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/baby_tv/index.m3u8",
     "isHttps": false
   },
   {
@@ -2799,7 +2790,7 @@
     "isHttps": false
   },
   {
-    "name": "Cartoon Network CEE",
+    "name": "Cartoon Network CEE (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
     "country": "",
     "language": "",
@@ -3164,7 +3155,7 @@
     "country": "",
     "language": "",
     "group": "Animation;Kids",
-    "url": "http://45.185.163.75:8000/play/a02j/index.m3u8",
+    "url": "http://38.250.174.39:8199/play/a03h/index.m3u8",
     "isHttps": false
   },
   {
@@ -3258,7 +3249,7 @@
     "isHttps": false
   },
   {
-    "name": "Disney Junior (Bulgaria)",
+    "name": "Disney Junior (Bulgaria) (576p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
     "country": "",
     "language": "",
@@ -3623,7 +3614,7 @@
     "country": "",
     "language": "",
     "group": "Kids",
-    "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8",
+    "url": "http://185.9.2.18/chid_376/index.m3u8",
     "isHttps": false
   },
   {
@@ -3875,7 +3866,7 @@
     "country": "",
     "language": "",
     "group": "Kids",
-    "url": "http://217.131.2.164:9999/stream/test/nickth/master.m3u8",
+    "url": "http://62.210.114.45:4321/stream/nickth/master.m3u8",
     "isHttps": false
   },
   {
@@ -3978,12 +3969,21 @@
     "isHttps": false
   },
   {
+    "name": "ON BiBi (1080p)",
+    "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab8%20-%20ON%20BiBi.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://tldigital-vtvcab-tl4941320.duckdns.org:18080/263.m3u8?AdaptiveType=HLS",
+    "isHttps": false
+  },
+  {
     "name": "Plim Plim (1080p)",
     "logo": "https://i.imgur.com/MYc8srh.png",
     "country": "",
     "language": "",
     "group": "Animation;Kids",
-    "url": "http://45.70.168.162:1503/play/a02a/index.m3u8",
+    "url": "http://38.250.174.39:8199/play/a03l/index.m3u8",
     "isHttps": false
   },
   {

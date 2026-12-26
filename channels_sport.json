@@ -414,6 +414,15 @@
     "isHttps": true
   },
   {
+    "name": "Club TV (Italy) (576p)",
+    "logo": "",
+    "country": "",
+    "language": "",
+    "group": "News;Sports",
+    "url": "https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Colimdo TV (1080p)",
     "logo": "https://i.imgur.com/ZeUgLCa.png",
     "country": "",
@@ -528,15 +537,6 @@
     "language": "",
     "group": "Sports",
     "url": "https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "El-Heddaf TV (1080p)",
-    "logo": "https://i.imgur.com/cDkIDIA.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://live.elheddaftv.com:8081/elheddaftv/index.m3u8",
     "isHttps": true
   },
   {
@@ -1260,7 +1260,7 @@
     "isHttps": true
   },
   {
-    "name": "MGG TV",
+    "name": "MGG TV (720p)",
     "logo": "https://i.imgur.com/TFXXcIB.png",
     "country": "",
     "language": "",
@@ -1400,7 +1400,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8",
+    "url": "https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8",
     "isHttps": true
   },
   {
@@ -1436,7 +1436,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel",
+    "url": "https://vmttv.dpdns.org/tv360?id=vtvcab-23-golf-channel",
     "isHttps": true
   },
   {
@@ -3222,7 +3222,7 @@
     "isHttps": false
   },
   {
-    "name": "DAZN 1 Spain",
+    "name": "DAZN 1 Spain (1080p)",
     "logo": "https://i.imgur.com/2Z2EmZF.png",
     "country": "",
     "language": "",
@@ -3309,6 +3309,15 @@
     "language": "",
     "group": "Sports",
     "url": "http://186.33.57.100:8000/play/a2bk/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "El-Heddaf TV (1080p)",
+    "logo": "https://i.imgur.com/cDkIDIA.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/el_heddaf/index.m3u8",
     "isHttps": false
   },
   {
@@ -3758,7 +3767,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://190.93.224.42/LIGA-1-MAX/index.m3u8",
+    "url": "http://186.33.57.100:8000/play/a2lc/index.m3u8",
     "isHttps": false
   },
   {
@@ -4163,7 +4172,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://195.178.110.110/movistar/index.m3u8",
+    "url": "http://186.33.57.100:8000/play/a2m7/index.m3u8",
     "isHttps": false
   },
   {
@@ -4604,7 +4613,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://186.33.57.100:8000/play/a27r/index.m3u8",
+    "url": "http://186.33.57.100:8000/play/a1az/index.m3u8",
     "isHttps": false
   },
   {
@@ -4689,7 +4698,7 @@
     "isHttps": false
   },
   {
-    "name": "TV4 Sportkanalen",
+    "name": "TV4 Sportkanalen (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/TV4_Sportkanalen_Logo_2023.svg/960px-TV4_Sportkanalen_Logo_2023.svg.png",
     "country": "",
     "language": "",
@@ -4784,7 +4793,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport",
+    "url": "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport",
     "isHttps": false
   },
   {

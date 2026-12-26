@@ -486,8 +486,8 @@
     "isHttps": true
   },
   {
-    "name": "Abante TV (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Abante_masthead.svg",
+    "name": "Abante News TV (1080p)",
+    "logo": "https://i.imgur.com/1h0XQlb.png",
     "country": "",
     "language": "",
     "group": "News",
@@ -8456,7 +8456,7 @@
     "country": "",
     "language": "",
     "group": "News",
-    "url": "https://freem3u.xyz/api/live/play.m3u8?vid=96",
+    "url": "https://france24.lls.pbs.org/index.m3u8",
     "isHttps": true
   },
   {
@@ -10683,7 +10683,7 @@
     "isHttps": true
   },
   {
-    "name": "KCM",
+    "name": "KCM (1080p)",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/KCM.png",
     "country": "",
     "language": "",
@@ -10986,15 +10986,6 @@
     "language": "",
     "group": "General",
     "url": "https://stream.kingdommediaug.com/ktv/video.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "KTV 2 (1080p)",
-    "logo": "https://i.imgur.com/hB57mNh.png",
-    "country": "",
-    "language": "",
-    "group": "Culture;News",
-    "url": "https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8",
     "isHttps": true
   },
   {
@@ -11571,6 +11562,15 @@
     "language": "",
     "group": "Sports",
     "url": "https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_sd/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"Undefined\",TELE 5 (576p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Tele_5_Logo_2021.svg/500px-Tele_5_Logo_2021.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "https://w1.hopslan.com/TELE50/tracks-v1a1/mono.m3u8",
     "isHttps": true
   },
   {
@@ -14279,7 +14279,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8",
+    "url": "https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8",
     "isHttps": true
   },
   {
@@ -14661,7 +14661,7 @@
     "isHttps": true
   },
   {
-    "name": "NTV (Canada) CJON-DT (480p)",
+    "name": "NTV (Canada) (480p)",
     "logo": "https://i.imgur.com/KQtQg5y.png",
     "country": "",
     "language": "",
@@ -15612,6 +15612,15 @@
     "language": "",
     "group": "Animation",
     "url": "https://toy.vcdn.fyi/placid/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Pleasant Programming – The Robot Meditation Channel (1080p)",
+    "logo": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
+    "country": "",
+    "language": "",
+    "group": "Music;Relax",
+    "url": "https://hls.botflix.tv/pleasant-programming/index.m3u8",
     "isHttps": true
   },
   {
@@ -17447,7 +17456,7 @@
     "country": "",
     "language": "",
     "group": "Undefined",
-    "url": "https://solo.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8",
+    "url": "https://ares.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -19926,15 +19935,6 @@
     "isHttps": true
   },
   {
-    "name": "TELE 5 (576p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Tele_5_Logo_2021.svg/500px-Tele_5_Logo_2021.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://wer.hopslan.com/tele5X/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Tele Boston (480p)",
     "logo": "https://i.imgur.com/xeTtup8.png",
     "country": "",
@@ -20715,15 +20715,6 @@
     "language": "",
     "group": "Series",
     "url": "https://amc-twdfanexperience-1-us.vizio.wurl.tv/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "The Weather Channel (1080p)",
-    "logo": "https://i.imgur.com/PIaNjfa.png",
-    "country": "",
-    "language": "",
-    "group": "Weather",
-    "url": "https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be1e9e/DSP_6228e4760505741a116f1ba2_twcprod-live/6bf09ce5-366b-463c-b67e-c4b799f73c3f/4.m3u8",
     "isHttps": true
   },
   {
@@ -22140,12 +22131,12 @@
     "isHttps": true
   },
   {
-    "name": "Vantage Music (720p) [Geo-blocked]",
+    "name": "Vantage Music (1080p) [Geo-blocked]",
     "logo": "https://vantagetv.ee/vantage_music.png",
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://cdn-backup.lulzy.eu/vmusic_stream/index.m3u8",
+    "url": "https://hls.lulzy.eu/vmusic_1080/index.m3u8",
     "isHttps": true
   },
   {
@@ -22163,7 +22154,7 @@
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://hls.vantagetv.ee/vrock_stream/index.m3u8",
+    "url": "https://hls.lulzy.eu/vrock_1080/index.m3u8",
     "isHttps": true
   },
   {
@@ -22446,12 +22437,12 @@
     "isHttps": true
   },
   {
-    "name": "Waffi TV (240p)",
+    "name": "Waffi TV (1080p)",
     "logo": "https://i.imgur.com/3uEuzVH.jpeg",
     "country": "",
     "language": "",
     "group": "General",
-    "url": "https://oqgdro3xd4rm-hls-live.5centscdn.com/waffiitvstreaminglivetfmediacast/e0885d428bea69e372309657f3bd895f.sdp/playlist.m3u8",
+    "url": "https://oqgdro3xd4rm-hls-live.5centscdn.com/WaffiTVlive/bee606369574f5d5b051ed5399091798.sdp/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -23373,6 +23364,15 @@
     "isHttps": false
   },
   {
+    "name": "AnewZ TV",
+    "logo": "https://i.imgur.com/Lwgdbuu.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "http://svln.li/anewz.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Animal Planet (United Kingdom) (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
     "country": "",
@@ -23499,7 +23499,7 @@
     "isHttps": false
   },
   {
-    "name": "BabyTV Netherlands",
+    "name": "BabyTV Netherlands (480p)",
     "logo": "https://i.imgur.com/4BDJ5FT.png",
     "country": "",
     "language": "",
@@ -24093,7 +24093,7 @@
     "isHttps": false
   },
   {
-    "name": "DAZN 1 Spain",
+    "name": "DAZN 1 Spain (1080p)",
     "logo": "https://i.imgur.com/2Z2EmZF.png",
     "country": "",
     "language": "",
@@ -24930,6 +24930,15 @@
     "isHttps": false
   },
   {
+    "name": "KTV 2 (1080p)",
+    "logo": "https://i.imgur.com/hB57mNh.png",
+    "country": "",
+    "language": "",
+    "group": "Culture;News",
+    "url": "http://edge02.cdn.omxx.net/live/ar/kw/xx/kuwait_2/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Legislative Assembly TV Nunavut",
     "logo": "https://i.imgur.com/wY9WhYS.png",
     "country": "",
@@ -25664,7 +25673,7 @@
     "country": "",
     "language": "",
     "group": "Kids",
-    "url": "http://217.131.2.164:9999/stream/test/nickth/master.m3u8",
+    "url": "http://62.210.114.45:4321/stream/nickth/master.m3u8",
     "isHttps": false
   },
   {
@@ -26321,7 +26330,7 @@
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8",
     "isHttps": false
   },
   {
@@ -26370,12 +26379,39 @@
     "isHttps": false
   },
   {
+    "name": "The Weather Channel (1080p)",
+    "logo": "https://i.imgur.com/PIaNjfa.png",
+    "country": "",
+    "language": "",
+    "group": "Weather",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/cw_hd/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "TLC (Hungary)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",
     "country": "",
     "language": "",
     "group": "Lifestyle",
     "url": "http://88.212.7.14/live/tlc_hungary/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "TLC (India) (576p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TLC/images/LOGO_HD/image.png",
+    "country": "",
+    "language": "",
+    "group": "Lifestyle",
+    "url": "http://45.251.32.131:8096/TLC/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "TLC (India) HD (1080p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TLC/images/LOGO_HD/image.png",
+    "country": "",
+    "language": "",
+    "group": "Lifestyle",
+    "url": "http://45.251.32.131:8096/TLC_HD/index.m3u8",
     "isHttps": false
   },
   {
@@ -26627,7 +26663,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport",
+    "url": "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport",
     "isHttps": false
   },
   {
@@ -26658,7 +26694,7 @@
     "isHttps": false
   },
   {
-    "name": "Warner TV (Spain)",
+    "name": "Warner TV (Spain) (720p)",
     "logo": "https://i.imgur.com/QtGQR0c.png",
     "country": "",
     "language": "",

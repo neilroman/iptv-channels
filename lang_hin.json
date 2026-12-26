@@ -338,7 +338,7 @@
     "country": "",
     "language": "",
     "group": "Music",
-    "url": "https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8",
+    "url": "https://mcncdndigital.com/BalleBalle/livestream/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -1764,15 +1764,6 @@
     "isHttps": true
   },
   {
-    "name": "NDTV India (1080p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_INDIA/images/LOGO_HD/image.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/master_1.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "NDTV Madhya Pradesh Chhattisgarh (1080p)",
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_MPCG/images/LOGO_HD/image.png",
     "country": "",
@@ -3015,6 +3006,15 @@
     "isHttps": false
   },
   {
+    "name": "NDTV India (1080p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_INDIA/images/LOGO_HD/image.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "http://edge02.cdn.omxx.net/live/in/in/unit/ndtv_india/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Sony Entertainment Television HD (1080p)",
     "logo": "https://dtil.tmsimg.com/assets/s159096_ld_h15_aa.png?lock=720x540",
     "country": "",
@@ -3039,6 +3039,24 @@
     "language": "",
     "group": "Undefined",
     "url": "http://cdn11.live247stream.com/tag/tv/playlist.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "TLC (India) (576p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TLC/images/LOGO_HD/image.png",
+    "country": "",
+    "language": "",
+    "group": "Lifestyle",
+    "url": "http://45.251.32.131:8096/TLC/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "TLC (India) HD (1080p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TLC/images/LOGO_HD/image.png",
+    "country": "",
+    "language": "",
+    "group": "Lifestyle",
+    "url": "http://45.251.32.131:8096/TLC_HD/index.m3u8",
     "isHttps": false
   },
   {
