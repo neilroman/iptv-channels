@@ -1400,7 +1400,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8",
+    "url": "https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8",
     "isHttps": true
   },
   {
@@ -2259,12 +2259,12 @@
     "isHttps": true
   },
   {
-    "name": "TNT Sports Premium HD",
+    "name": "TNT Sports Premium HD (1080p)",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8",
+    "url": "https://streaming.onnethn.com/TNT_SPORTS/index.m3u8",
     "isHttps": true
   },
   {
@@ -3501,15 +3501,6 @@
     "isHttps": false
   },
   {
-    "name": "Eurosport 1 Polska (1080p)",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/e/e7/Eurosport_1_2022.svg/revision/latest?cb=20220806090310",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://57.128.210.196:8080/264/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Eurosport 1 Portugal",
     "logo": "https://i.imgur.com/olQJgm7.png",
     "country": "",
@@ -3552,15 +3543,6 @@
     "language": "",
     "group": "Sports",
     "url": "http://88.212.7.14/live/esp2_hun/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Eurosport 2 Polska (1080p)",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/1/16/Eurosport_2_2022.svg/revision/latest?cb=20220417183127",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://57.128.210.196:8080/263/index.m3u8",
     "isHttps": false
   },
   {
@@ -4509,6 +4491,15 @@
     "isHttps": false
   },
   {
+    "name": "Sport 1 (Ukraine) (576p)",
+    "logo": "https://i.imgur.com/Zjb8awW.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://edge02.cdn.omxx.net/live/ua/ua/unit/sport_1/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Sport 2 (Slovakia)",
     "logo": "https://static.wikia.nocookie.net/tvfanon6528/images/f/ff/Sport_2_%282020-.n.v.%29.png",
     "country": "",
@@ -4758,6 +4749,24 @@
     "language": "",
     "group": "Comedy;Movies;Series;Sports",
     "url": "http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "V Sport Extra (1080p)",
+    "logo": "https://i.imgur.com/xwdHxtk.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_extra/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "V Sport Football (720p)",
+    "logo": "https://i.imgur.com/8zupSOw.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_football/index.m3u8",
     "isHttps": false
   },
   {

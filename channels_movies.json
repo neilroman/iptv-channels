@@ -189,6 +189,15 @@
     "isHttps": true
   },
   {
+    "name": "AMC Europe Romania (576i)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/amece/usergenrx3oq1ervvkr.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "AMC Thrillers (1080p)",
     "logo": "https://i.imgur.com/EVD0aIt.png",
     "country": "",
@@ -609,6 +618,15 @@
     "language": "",
     "group": "Movies",
     "url": "https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Christmas Magic (720p)",
+    "logo": "https://assets.antenaplay.ro/2026/11/26/oefLYSiJ1WU7E06MZBin.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03.m3u8",
     "isHttps": true
   },
   {
@@ -1554,6 +1572,15 @@
     "language": "",
     "group": "Movies;Series",
     "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/h2/usergendxn430rnd.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "HBO 2 Latin America (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Movies;Series",
+    "url": "https://streaming.onnethn.com/HBO2/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -3723,6 +3750,15 @@
     "language": "",
     "group": "Movies;Series",
     "url": "https://jmp2.uk/plu-65660223635c3c00086c2578.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "REDE SBC",
+    "logo": "https://i.ibb.co/wFN65L6s/IMG-20261221-WA0000.jpg",
+    "country": "",
+    "language": "",
+    "group": "General;Movies;Series",
+    "url": "https://video01.brascast.com/rede1250/rede1250/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -6318,15 +6354,6 @@
     "isHttps": false
   },
   {
-    "name": "Polsat Film HD",
-    "logo": "https://i.imgur.com/wGH6shZ.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://92.63.196.180:8080/live/74173747597177/7vfxky4rjx3j/10208.m3u8?token=Q0FaWEpZFFsXAwNWUFMEBwJXAwMDVlpTBgVTVwEHAQNeWgoACVVXVQAVGEZGFUdTUl9qWwIVAlBSAQBdGENHQ10RbVBdEwxDAgANUAJVFxoRRlxfAxUCUU4RQA1QQwheTQ9eFRtUThVQRVoFWT5RU0VbVldEDVYUDl8cRlsPbVRdDlNXXRMMQwQVGEZcEkUUCVxAXgobGgMLR0IFQAQQClYWXlUVE1UOQFlAFkxDDxRjfhceRFJAFQddQw1bDxAKGg4BTAETGkNcRGsWUBJBRFZTWFcUFQJDUhEcRlkASm9bDFxXXFJCCFpZR0YPQwQUHxBYXQheTA4QbEANUEMIXk0PXkQ=",
-    "isHttps": false
-  },
-  {
     "name": "Pro Cinema (576i)",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521",
     "country": "",
@@ -6954,6 +6981,24 @@
     "language": "",
     "group": "Movies",
     "url": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_aflam/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Zee Bollywood (576p)",
+    "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0022T6DM.png?lock=720x540",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_bollywood/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Zee Talkies (1080p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TALKIES/images/LOGO_HD/LOGO_HD_image.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_talkies/index.m3u8",
     "isHttps": false
   }
 ]

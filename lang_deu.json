@@ -63,6 +63,15 @@
     "isHttps": true
   },
   {
+    "name": "Android 17; SM-S936B Build/CP2A.260605.016; wy) AppleWebkit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36\" group-title=\"Undefined\",SWR Fernsehen Rheinland-Pfalz HD (576p) [Geo-blocked]",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/960px-SWR_Logo_2023.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "https://mcdn.swr.de/swr/swrrpd/master540p-1600.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "ANIMAL KINGDOM (720p)",
     "logo": "",
     "country": "",
@@ -810,6 +819,15 @@
     "isHttps": true
   },
   {
+    "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"Entertainment\",One (Germany) HD (360p) [Geo-blocked]",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/One_2022.svg/960px-One_2022.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "https://mcdn-one.ard.de/ardone/hls/master-360p-1200.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"News\",WELT (576p)",
     "logo": "https://i.imgur.com/s4TZoxx.png",
     "country": "",
@@ -837,6 +855,24 @@
     "isHttps": true
   },
   {
+    "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"Undefined\",SRF 1 (576p) [Geo-blocked]",
+    "logo": "https://i.imgur.com/xgml2Pl.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "https://lsvs-srf1-d.akamaized.net/out/v1/lsvs/srf-1/cmaf-dash-widevine-l3/dash-master.mpd",
+    "isHttps": true
+  },
+  {
+    "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"Undefined\",SRF zwei (576p) [Geo-blocked]",
+    "logo": "https://i.imgur.com/887SKjm.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "https://lsvs-srfzwei-d.akamaized.net/out/v1/lsvs/srf-2/cmaf-dash-widevine-l3/dash-master.mpd",
+    "isHttps": true
+  },
+  {
     "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"Undefined\",TELE 5 (576p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Tele_5_Logo_2021.svg/500px-Tele_5_Logo_2021.svg.png",
     "country": "",
@@ -852,6 +888,24 @@
     "language": "",
     "group": "Undefined",
     "url": "https://w1.hopslan.com/VOXup0/tracks-v1a1/mono.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "like Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36\" group-title=\"Undefined\",SR Fernsehen HD (576p) [Geo-blocked]",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/SR_Fernsehen_Logo_2023.svg/960px-SR_Fernsehen_Logo_2023.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "https://sr-live.ard-mcdn.de/sr/live/hls/de/master540p1600.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "like Gecko) Verslon/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36\" group-title=\"Education\",ARD-alpha HD (576p) [Geo-blocked]",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Education",
+    "url": "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8",
     "isHttps": true
   },
   {

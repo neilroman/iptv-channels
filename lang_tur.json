@@ -693,6 +693,15 @@
     "isHttps": true
   },
   {
+    "name": "Koza TV",
+    "logo": "https://i.imgur.com/jeFTUGp.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/chunks.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Kral Pop TV (720p)",
     "logo": "https://i.imgur.com/ch365lh.png",
     "country": "",
@@ -1005,6 +1014,15 @@
     "language": "",
     "group": "Undefined",
     "url": "https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Radyo Gunes (360p)",
+    "logo": "https://www.radyogunes.com/radiodns/logos/gunes-fm-600x600.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "https://hls.radyogunes.com/live-video/visual.m3u8",
     "isHttps": true
   },
   {
@@ -1518,6 +1536,15 @@
     "language": "",
     "group": "Animation;Kids",
     "url": "http://176.65.153.40:6002/play/a013/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Cartoonito MENA Turkiye (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Animation;Kids",
+    "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/cartoonito_hd/index.m3u8",
     "isHttps": false
   },
   {

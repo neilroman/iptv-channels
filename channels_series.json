@@ -1143,6 +1143,15 @@
     "isHttps": true
   },
   {
+    "name": "HBO 2 Latin America (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Movies;Series",
+    "url": "https://streaming.onnethn.com/HBO2/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Helene et les garcons",
     "logo": "https://i.imgur.com/EjjzjF9.png",
     "country": "",
@@ -2844,6 +2853,15 @@
     "isHttps": true
   },
   {
+    "name": "REDE SBC",
+    "logo": "https://i.ibb.co/wFN65L6s/IMG-20261221-WA0000.jpg",
+    "country": "",
+    "language": "",
+    "group": "General;Movies;Series",
+    "url": "https://video01.brascast.com/rede1250/rede1250/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "REV'N Action (720p) [Geo-blocked]",
     "logo": "https://i.imgur.com/xsm8mMd.png",
     "country": "",
@@ -3399,6 +3417,15 @@
     "language": "",
     "group": "Animation;Entertainment;Family;General;Series",
     "url": "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/master.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "TNT Series Latin America Mexico (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Series",
+    "url": "https://streaming.onnethn.com/TNT_SERIES/index.m3u8",
     "isHttps": true
   },
   {
@@ -4245,6 +4272,15 @@
     "language": "",
     "group": "Series",
     "url": "http://23.237.104.106:8080/USA_WE_TV/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Zee Alwan Egypt (576p)",
+    "logo": "https://i.imgur.com/OLuCox7.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment;Series",
+    "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/zee_alwan_egypt/index.m3u8",
     "isHttps": false
   }
 ]
