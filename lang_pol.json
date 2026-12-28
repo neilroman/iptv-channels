@@ -468,15 +468,6 @@
     "isHttps": true
   },
   {
-    "name": "TV Puls HD (1080p)",
-    "logo": "https://i.imgur.com/gXA7pai.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://edge06.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "TV Regionalna Lubin (1080p)",
     "logo": "https://i.imgur.com/2WVNt3f.png",
     "country": "",
@@ -630,24 +621,6 @@
     "isHttps": true
   },
   {
-    "name": "13 Ulica (1080p)",
-    "logo": "https://i.imgur.com/0gCNnLq.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/13_ulica_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "AMC Europe Poland (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "AXN Black (United States) Poland (576p)",
     "logo": "https://i.imgur.com/Peo1QiZ.png",
     "country": "",
@@ -666,15 +639,6 @@
     "isHttps": false
   },
   {
-    "name": "Cartoon Network CEE Poland (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Animation;Kids",
-    "url": "http://edge02.cdn.omxx.net/live/pl/pl/cartoon_network/cartoon_network_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Crime + Investigation Polsat (1080p)",
     "logo": "https://i.imgur.com/kSZCvah.png",
     "country": "",
@@ -690,15 +654,6 @@
     "language": "",
     "group": "Series",
     "url": "http://90.183.52.46:4000/play/a065/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Da Vinci (404p)",
-    "logo": "https://i.imgur.com/V8AUJP6.png",
-    "country": "",
-    "language": "",
-    "group": "Education",
-    "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/da_vinci_learning/index.m3u8",
     "isHttps": false
   },
   {
@@ -738,69 +693,6 @@
     "isHttps": false
   },
   {
-    "name": "Eska Rock TV (720p)",
-    "logo": "https://i.imgur.com/o0Fg19Q.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_rock_tv/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Eska TV (720p)",
-    "logo": "https://i.imgur.com/N0eH0Cg.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_tv/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Eska TV Extra (1080p)",
-    "logo": "https://i.imgur.com/pZAFshQ.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_tv_extra/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "FILMBOX+ Comedy (576p)",
-    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_family/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "FILMBOX+ Emotion (720p)",
-    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_extra/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "FILMBOX+ Hits (1080p)",
-    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_premium_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "FILMBOX+ One (1080p)",
-    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/kino_tv_fhd/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "HBO 2 (Poland) (1080p)",
     "logo": "https://i.imgur.com/2e3muOJ.png",
     "country": "",
@@ -825,51 +717,6 @@
     "language": "",
     "group": "Sports",
     "url": "http://205.237.104.26:8080/stream/356/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "MTV (Poland) (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "http://edge02.cdn.omxx.net/live/pl/pl/mtv/mtv_polska_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Music TV PL (576p)",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/6/69/Music_TV_PL.svg/revision/latest?cb=20261203182426",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/nuta_tv/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Nickelodeon (Poland) (404p)",
-    "logo": "https://i.imgur.com/E84jnP8.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://edge02.cdn.omxx.net/live/pl/pl/nickelodeon/nickelodeon/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Paramount Network (Poland) (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Movies;Series",
-    "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Polonia 1 (576p)",
-    "logo": "https://i.imgur.com/4TVDMGD.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/polonia_1/index.m3u8",
     "isHttps": false
   },
   {
@@ -1059,15 +906,6 @@
     "language": "",
     "group": "Undefined",
     "url": "http://gargoyle.tomkow.pl/hls/tvt.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Viasat Epic Drama Poland (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/epic_drama_hd/index.m3u8",
     "isHttps": false
   }
 ]

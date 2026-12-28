@@ -198,6 +198,15 @@
     "isHttps": true
   },
   {
+    "name": "Cartoon Network (United States) (720p) [Not 24/7;Geo-blocked]",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Animation;Kids",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Cartoon Network Latin America Brazil (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
     "country": "",
@@ -1260,15 +1269,6 @@
     "isHttps": false
   },
   {
-    "name": "Cartoon Network (United States) (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Animation;Kids",
-    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/cartoon_network/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Cartoon Network (United States) West (1080p) [Geo-blocked]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
     "country": "",
@@ -1287,30 +1287,12 @@
     "isHttps": false
   },
   {
-    "name": "Cartoon Network Asia Thailand",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Animation;Kids",
-    "url": "http://103.148.210.190:8000/play/a14r",
-    "isHttps": false
-  },
-  {
     "name": "Cartoon Network Asia Vietnam (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
     "country": "",
     "language": "",
     "group": "Animation;Kids",
     "url": "http://antm.dynu.net:14285/rtp/232.84.1.16:8070",
-    "isHttps": false
-  },
-  {
-    "name": "Cartoon Network CEE (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Animation;Kids",
-    "url": "http://edge02.cdn.omxx.net/live/hu/hu/cartoon_network/cartoon_network/index.m3u8",
     "isHttps": false
   },
   {
@@ -1329,24 +1311,6 @@
     "language": "",
     "group": "Animation;Kids",
     "url": "http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Cartoon Network CEE France (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Animation;Kids",
-    "url": "http://edge02.cdn.omxx.net/live/no/no/cartoon_network/cartoon_network_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Cartoon Network CEE Poland (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Animation;Kids",
-    "url": "http://edge02.cdn.omxx.net/live/pl/pl/cartoon_network/cartoon_network_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -1386,24 +1350,6 @@
     "isHttps": false
   },
   {
-    "name": "Cartoon Network MENA (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Animation;Kids",
-    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Cartoon Network Western Europe Sweden (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Animation;Kids",
-    "url": "http://edge02.cdn.omxx.net/live/se/se/cartoon_network/cartoon_network/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Cartoonito (United Kingdom) (576p)",
     "logo": "https://i.imgur.com/B29D2s1.png",
     "country": "",
@@ -1419,24 +1365,6 @@
     "language": "",
     "group": "Animation;Kids",
     "url": "http://45.173.12.70:8000/play/a0hh",
-    "isHttps": false
-  },
-  {
-    "name": "Cartoonito MENA (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Animation;Kids",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Cartoonito MENA Turkiye (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Animation;Kids",
-    "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/cartoonito_hd/index.m3u8",
     "isHttps": false
   },
   {
@@ -1530,15 +1458,6 @@
     "isHttps": false
   },
   {
-    "name": "JeemTV (1080p)",
-    "logo": "https://i.imgur.com/dvCrNQ8.png",
-    "country": "",
-    "language": "",
-    "group": "Animation;Kids",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Animation;Kids\",Cartoonito Asia HD (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
     "country": "",
@@ -1557,15 +1476,6 @@
     "isHttps": false
   },
   {
-    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Animation;Kids\",Cartoon Network CEE Germany",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Animation;Kids",
-    "url": "http://94.130.48.67:8042/stream/109/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Plim Plim (1080p)",
     "logo": "https://i.imgur.com/MYc8srh.png",
     "country": "",
@@ -1581,15 +1491,6 @@
     "language": "",
     "group": "Animation;Kids",
     "url": "http://31.148.48.15/Solnce/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Teletoon+ (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/T%C3%A9l%C3%A9toon%2B_Logo.png/960px-T%C3%A9l%C3%A9toon%2B_Logo.png",
-    "country": "",
-    "language": "",
-    "group": "Animation;Kids",
-    "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8",
     "isHttps": false
   },
   {

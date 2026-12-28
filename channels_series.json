@@ -441,7 +441,7 @@
     "isHttps": true
   },
   {
-    "name": "BET (Sweden)",
+    "name": "BET",
     "logo": "https://images.pluto.tv/channels/61c1939b8929e40007ff6382/colorLogoPNG.png",
     "country": "",
     "language": "",
@@ -450,7 +450,7 @@
     "isHttps": true
   },
   {
-    "name": "BET (Sweden) DK",
+    "name": "BET DK",
     "logo": "https://images.pluto.tv/channels/61c1939b8929e40007ff6382/colorLogoPNG.png",
     "country": "",
     "language": "",
@@ -459,7 +459,7 @@
     "isHttps": true
   },
   {
-    "name": "BET (Sweden) NO",
+    "name": "BET NO",
     "logo": "https://images.pluto.tv/channels/61c1939b8929e40007ff6382/colorLogoPNG.png",
     "country": "",
     "language": "",
@@ -3762,24 +3762,6 @@
     "isHttps": false
   },
   {
-    "name": "AXN Asia Indonesia (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Movies;Series",
-    "url": "http://103.165.207.108:8000/play/a00n/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "AXN Asia Taiwan (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Movies;Series",
-    "url": "http://125.227.210.55:4050/VideoInput/play.ts",
-    "isHttps": false
-  },
-  {
     "name": "AXN Asia Vietnam (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
     "country": "",
@@ -3798,57 +3780,12 @@
     "isHttps": false
   },
   {
-    "name": "beIN Drama 1 (720p)",
-    "logo": "https://i.imgur.com/d6AGFro.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Series 1 (720p)",
-    "logo": "https://i.imgur.com/nCkbPOD.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Series 2 (720p)",
-    "logo": "https://i.imgur.com/c0B8bmf.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "CBC Drama (1080p)",
-    "logo": "https://i.imgur.com/I8YdakH.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "CTV Dla Ciebie TV",
     "logo": "https://ukrtvr.org/images/%D0%A1%D1%83%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B5/CTV%20-%20Dla%20Ciebie%20TV.png",
     "country": "",
     "language": "",
     "group": "Series",
     "url": "http://90.183.52.46:4000/play/a065/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "DMC Drama (1080p)",
-    "logo": "https://i.imgur.com/OOXylJI.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8",
     "isHttps": false
   },
   {
@@ -3951,7 +3888,7 @@
     "isHttps": false
   },
   {
-    "name": "like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Series\",Star Crime (Bulgaria)",
+    "name": "like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Series\",Star Crime",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Star_Crime_2023.svg/960px-Star_Crime_2023.svg.png",
     "country": "",
     "language": "",
@@ -3960,7 +3897,7 @@
     "isHttps": false
   },
   {
-    "name": "like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Series\",Star Life (Bulgaria)",
+    "name": "like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Series\",Star Life",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Star_Life_2021.svg/960px-Star_Life_2021.svg.png",
     "country": "",
     "language": "",
@@ -4005,15 +3942,6 @@
     "isHttps": false
   },
   {
-    "name": "Novelas TV (1080p)",
-    "logo": "https://i.imgur.com/HZw19jM.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/novelas_tv_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Novelisima (1080p)",
     "logo": "https://i.imgur.com/8dUS3Ih.png",
     "country": "",
@@ -4032,15 +3960,6 @@
     "isHttps": false
   },
   {
-    "name": "OSN Series Prime (1080p)",
-    "logo": "https://i.imgur.com/5UO3QHi.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Paramount Network (Netherlands)",
     "logo": "https://i.imgur.com/I0JJySN.png",
     "country": "",
@@ -4050,30 +3969,12 @@
     "isHttps": false
   },
   {
-    "name": "Paramount Network (Poland) (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Movies;Series",
-    "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Paramount Network (United States) (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png",
     "country": "",
     "language": "",
     "group": "Movies;Series",
     "url": "http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Planete+ Crime (1080p)",
-    "logo": "https://i.imgur.com/xGGBbun.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8",
     "isHttps": false
   },
   {
@@ -4092,33 +3993,6 @@
     "language": "",
     "group": "Series",
     "url": "http://77.232.131.211/Sapfir/manifest.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Showtime 2 (480p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Showtime_2.svg/960px-Showtime_2.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Movies;Series",
-    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Sky Crime (1080p)",
-    "logo": "https://i.imgur.com/GtzBChY.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Sky Serie (1080p) [Not 24/7]",
-    "logo": "https://i.imgur.com/ofaaIKf.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-serie/index.m3u8",
     "isHttps": false
   },
   {
@@ -4158,12 +4032,12 @@
     "isHttps": false
   },
   {
-    "name": "SYFY (1080p)",
+    "name": "SYFY (720p)",
     "logo": "https://i.imgur.com/4fMWhUE.png",
     "country": "",
     "language": "",
     "group": "Movies;Series",
-    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/syfy/index.m3u8",
+    "url": "http://23.237.104.106:8080/USA_SYFY/index.m3u8",
     "isHttps": false
   },
   {
@@ -4185,15 +4059,6 @@
     "isHttps": false
   },
   {
-    "name": "TNT Series Latin America (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "http://168.196.127.137:6001/play/a095/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "TVRUS+ (576p)",
     "logo": "https://i.postimg.cc/BQpQRvFS/tv-rus-plus.png",
     "country": "",
@@ -4212,30 +4077,12 @@
     "isHttps": false
   },
   {
-    "name": "USA Network (1080p)",
+    "name": "USA Network (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png",
     "country": "",
     "language": "",
     "group": "Comedy;Movies;Series;Sports",
-    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "V Series (1080p)",
-    "logo": "https://i.imgur.com/IXWuXB0.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "http://edge02.cdn.omxx.net/live/se/se/unit/v_series/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Viasat Epic Drama Poland (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/epic_drama_hd/index.m3u8",
+    "url": "http://200.32.231.178/USA_NETWORK/index.m3u8",
     "isHttps": false
   },
   {
@@ -4257,30 +4104,12 @@
     "isHttps": false
   },
   {
-    "name": "VinTV (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Logo_de_VinTV.png/960px-Logo_de_VinTV.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/enfamilia/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "We TV (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Wetv-july-2024-logo.svg/3840px-Wetv-july-2024-logo.svg.png",
     "country": "",
     "language": "",
     "group": "Series",
     "url": "http://23.237.104.106:8080/USA_WE_TV/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Zee Alwan Egypt (576p)",
-    "logo": "https://i.imgur.com/OLuCox7.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment;Series",
-    "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/zee_alwan_egypt/index.m3u8",
     "isHttps": false
   }
 ]

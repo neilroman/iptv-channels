@@ -567,6 +567,15 @@
     "isHttps": true
   },
   {
+    "name": "Al-Souriya TV (1080p)",
+    "logo": "https://i.imgur.com/8FILgXT.jpeg",
+    "country": "",
+    "language": "",
+    "group": "Family",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "AL24 News",
     "logo": "https://i.imgur.com/vyVEXYL.png",
     "country": "",
@@ -765,6 +774,15 @@
     "isHttps": true
   },
   {
+    "name": "Althania (1080p)",
+    "logo": "https://www.althania.tv/themes/custom/althania/assets/images/logo-slogan-dark.svg",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Alwesam TV (1080p)",
     "logo": "https://i.imgur.com/rtqVAxf.png",
     "country": "",
@@ -780,6 +798,15 @@
     "language": "",
     "group": "News",
     "url": "https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Amman TV (720p)",
+    "logo": "https://i.imgur.com/5l7kw0b.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8",
     "isHttps": true
   },
   {
@@ -882,6 +909,15 @@
     "isHttps": true
   },
   {
+    "name": "Bahrain International (720p) [Not 24/7]",
+    "logo": "https://i.imgur.com/t6Lmntr.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Bahrain Quran (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/er5hOK4.png",
     "country": "",
@@ -906,6 +942,15 @@
     "language": "",
     "group": "Sports",
     "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Bahrain TV (720p) [Not 24/7]",
+    "logo": "https://i.imgur.com/LTD0jIm.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -1017,6 +1062,15 @@
     "isHttps": true
   },
   {
+    "name": "Dabanga TV (1080p)",
+    "logo": "https://i.imgur.com/BH1N6TA.png",
+    "country": "",
+    "language": "",
+    "group": "Education;News",
+    "url": "https://hls.dabangasudan.org/hls/stream.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Dijlah TV (1080p)",
     "logo": "https://i.imgur.com/kyzH3G5.png",
     "country": "",
@@ -1068,6 +1122,15 @@
     "language": "",
     "group": "General",
     "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "El-Heddaf TV (1080p)",
+    "logo": "https://i.imgur.com/cDkIDIA.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://live.elheddaftv.com:8081/elheddaftv/index.m3u8",
     "isHttps": true
   },
   {
@@ -1437,6 +1500,15 @@
     "language": "",
     "group": "Sports",
     "url": "https://m3u8-byte.alwaysdata.net/live/17.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "KTV 1 (1080p)",
+    "logo": "https://i.imgur.com/kG0d8Ay.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8",
     "isHttps": true
   },
   {
@@ -1827,6 +1899,15 @@
     "isHttps": true
   },
   {
+    "name": "MBC+ Drama (1080p)",
+    "logo": "https://i.imgur.com/lxWdjXG.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Medi1TV Arabic (1080p)",
     "logo": "https://i.imgur.com/3YsZPY6.jpeg",
     "country": "",
@@ -2115,7 +2196,7 @@
     "isHttps": true
   },
   {
-    "name": "One TV (Lebanon) (720p) [Not 24/7]",
+    "name": "One TV (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/O4DuR9G.png",
     "country": "",
     "language": "",
@@ -2202,6 +2283,24 @@
     "language": "",
     "group": "Undefined",
     "url": "https://svs.itworkscdn.net/pulse95live/pulse96/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Qatar Television (1080p)",
+    "logo": "https://i.imgur.com/N5RB4sp.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Qatar Television 2 (1080p)",
+    "logo": "https://i.imgur.com/iWJxDUm.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://live.kwikmotion.com/qtv2live/qtv2.smil/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -2574,6 +2673,15 @@
     "isHttps": true
   },
   {
+    "name": "Sudan TV (360p)",
+    "logo": "https://i.imgur.com/XUPAYAA.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Syria TV (1080p)",
     "logo": "https://i.imgur.com/FjuVuXF.jpeg",
     "country": "",
@@ -2772,6 +2880,15 @@
     "isHttps": true
   },
   {
+    "name": "Zee Aflam (1080p) [Geo-blocked]",
+    "logo": "https://i.imgur.com/ZxknutA.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://amg01117-amg01117c7-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c7-amgplt0643/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&coppa=0&network_name=REPLACE_ME",
+    "isHttps": true
+  },
+  {
     "name": "Zee Alwan (1080p)",
     "logo": "https://i.imgur.com/OLuCox7.png",
     "country": "",
@@ -2787,51 +2904,6 @@
     "language": "",
     "group": "General",
     "url": "http://185.9.2.18/chid_218/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "2M MENA (576p)",
-    "logo": "https://i.imgur.com/PJYTfHi.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/2m/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "4Kids TV (1080p)",
-    "logo": "https://i.imgur.com/507piHp.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Aden TV (1080p)",
-    "logo": "https://i.imgur.com/ut3fI8D.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/ye/xx/aden/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Aflam TV (720p)",
-    "logo": "https://i.imgur.com/XqQxO9J.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "AIC TV (576p)",
-    "logo": "https://i.imgur.com/klCgyAL.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8",
     "isHttps": false
   },
   {
@@ -2862,15 +2934,6 @@
     "isHttps": false
   },
   {
-    "name": "Al Insen TV (576p)",
-    "logo": "https://i.imgur.com/Hkdwoe8.png",
-    "country": "",
-    "language": "",
-    "group": "Religious",
-    "url": "http://edge02.cdn.omxx.net/live/ar/tn/xx/alinsen/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Al Ittihad TV (552p) [Not 24/7]",
     "logo": "https://i.imgur.com/QMUjPXx.png",
     "country": "",
@@ -2889,39 +2952,12 @@
     "isHttps": false
   },
   {
-    "name": "Al Kahera Wal Nas (576p)",
-    "logo": "https://i.ibb.co/SD0YYqYW/alkahera-welnas.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Al Kahera Wal Nas 2 (576p)",
-    "logo": "https://i.imgur.com/5GVcS8t.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas_2/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Al Maghribia (1080p)",
     "logo": "https://i.imgur.com/7GaahYh.png",
     "country": "",
     "language": "",
     "group": "General",
     "url": "http://185.9.2.18/chid_205/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Al Mamlaka TV (1080p)",
-    "logo": "https://i.imgur.com/UeTseMV.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "http://edge02.cdn.omxx.net/live/ar/jo/xx/almamlaka/index.m3u8",
     "isHttps": false
   },
   {
@@ -2934,24 +2970,6 @@
     "isHttps": false
   },
   {
-    "name": "Al Qahera News (1080p)",
-    "logo": "https://i.imgur.com/37t7yfO.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Al Safwa (540p)",
-    "logo": "https://i.imgur.com/bMk4O5E.png",
-    "country": "",
-    "language": "",
-    "group": "Culture;News",
-    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Al Sharqiya (1080p)",
     "logo": "https://i.imgur.com/mJIG5IV.png",
     "country": "",
@@ -2961,48 +2979,12 @@
     "isHttps": false
   },
   {
-    "name": "Al Yawm (720p)",
-    "logo": "https://i.imgur.com/0HYTK6w.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/alyawm/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Al-Bawadi TV (720p)",
-    "logo": "https://i.imgur.com/i3FRml2.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Al-Hawyah (576p)",
-    "logo": "https://i.imgur.com/PbzccXt.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "http://edge02.cdn.omxx.net/live/ar/ye/xx/alhawyah/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Al-Naeem TV",
     "logo": "https://i.imgur.com/JyWjfIB.png",
     "country": "",
     "language": "",
     "group": "Undefined",
     "url": "http://37.238.136.61/hls/stream.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Al-Souriya TV (1080p)",
-    "logo": "https://i.imgur.com/8FILgXT.jpeg",
-    "country": "",
-    "language": "",
-    "group": "Family",
-    "url": "http://edge02.cdn.omxx.net/live/ar/sy/xx/syria/index.m3u8",
     "isHttps": false
   },
   {
@@ -3033,165 +3015,12 @@
     "isHttps": false
   },
   {
-    "name": "Alkass Eight (1080p)",
-    "logo": "https://i.imgur.com/ADQkn9l.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Alkass Five (1080p)",
-    "logo": "https://i.imgur.com/6RGNGsM.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Alkass Four (1080p)",
-    "logo": "https://i.imgur.com/iDL65Wu.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Alkass Nine (1080p)",
-    "logo": "https://i.imgur.com/HZmyKrS.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Alkass One (1080p)",
-    "logo": "https://i.imgur.com/10mmlha.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Alkass Seven (1080p)",
-    "logo": "https://i.imgur.com/3eyHP3S.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Alkass SHOOF (1080p)",
-    "logo": "https://shoof.alkass.net/assets/images/shoof.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Alkass SHOOF 2 (720p)",
-    "logo": "https://shoof.alkass.net/assets/images/shoof2.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Alkass SHOOF 3 (1080p)",
-    "logo": "https://shoof.alkass.net/assets/images/shoof3.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Alkass Six (1080p)",
-    "logo": "https://i.imgur.com/CrPSPSC.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Alkass Ten (1080p)",
-    "logo": "https://i.imgur.com/zbWYks3.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Alkass Three (1080p)",
-    "logo": "https://i.imgur.com/d57BdFh.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Alkass Two (1080p)",
-    "logo": "https://i.imgur.com/8w61kFX.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Alrai TV (1080p)",
-    "logo": "https://i.imgur.com/ZohZFuq.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "http://edge02.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Alshahed TV (1080p)",
-    "logo": "https://i.imgur.com/aiK384O.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "http://edge02.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Althania (1080p)",
-    "logo": "https://www.althania.tv/themes/custom/althania/assets/images/logo-slogan-dark.svg",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/sy/xx/syria_2/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "ALWifak News TV (720p)",
     "logo": "https://i.imgur.com/1vqhmNz.png",
     "country": "",
     "language": "",
     "group": "News",
     "url": "http://alwifaklive.info:1935/live/myStream/playlist.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Amman TV (1080p)",
-    "logo": "https://i.imgur.com/5l7kw0b.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/jo/xx/amman/index.m3u8",
     "isHttps": false
   },
   {
@@ -3231,399 +3060,12 @@
     "isHttps": false
   },
   {
-    "name": "Attessia TV (576p)",
-    "logo": "https://i.imgur.com/kmfRNVy.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "BabyTV MENA (720p)",
-    "logo": "https://i.imgur.com/4BDJ5FT.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Bahia TV (1080p)",
-    "logo": "https://i.imgur.com/RvfNxIw.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Bahrain International (1080p)",
-    "logo": "https://i.imgur.com/t6Lmntr.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain_international/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Bahrain TV (1080p)",
-    "logo": "https://i.imgur.com/LTD0jIm.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Baraem (1080p)",
-    "logo": "https://i.imgur.com/7woV4Cz.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN 4K (2160p)",
-    "logo": "https://i.imgur.com/TTxh9tZ.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Drama 1 (720p)",
-    "logo": "https://i.imgur.com/d6AGFro.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Gourmet (720p)",
-    "logo": "https://i.imgur.com/Iqvl7GS.png",
-    "country": "",
-    "language": "",
-    "group": "Cooking",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Movies 1 Premiere (720p)",
-    "logo": "https://i.imgur.com/SmAq8yM.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Movies 2 Action (720p)",
-    "logo": "https://i.imgur.com/jMGd93V.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Movies 3 Drama (720p)",
-    "logo": "https://i.imgur.com/STmIWSa.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Movies 4 Family (720p)",
-    "logo": "https://i.imgur.com/CjFA3mj.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Series 1 (720p)",
-    "logo": "https://i.imgur.com/nCkbPOD.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Series 2 (720p)",
-    "logo": "https://i.imgur.com/c0B8bmf.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Sports (720p)",
-    "logo": "https://i.imgur.com/RLrMBlm.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Sports 1 (720p)",
-    "logo": "https://i.imgur.com/Vtk2cGI.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Sports 2 (720p)",
-    "logo": "https://i.imgur.com/vUJZSvs.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Sports 3 (720p)",
-    "logo": "https://i.imgur.com/UYSMao3.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Sports 4 (1080p)",
-    "logo": "https://i.imgur.com/vwAgJNi.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Sports 5 (1080p)",
-    "logo": "https://i.imgur.com/2Rha5aY.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Sports 6 (1080p)",
-    "logo": "https://i.imgur.com/0wBdLYb.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Sports 7 (1080p)",
-    "logo": "https://i.imgur.com/iODFwZi.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Sports 8 (1080p)",
-    "logo": "https://i.imgur.com/CaFEyVn.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Sports 9 (1080p)",
-    "logo": "https://assets.bein.com/mena/sites/3/2023/09/logos-_beINSPORTS9.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Sports News (1080p)",
-    "logo": "https://i.imgur.com/ZNjQzR5.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Sports Xtra 1 (1080p)",
-    "logo": "https://i.imgur.com/O9lTxQA.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Sports Xtra 2 (1080p)",
-    "logo": "https://i.imgur.com/08Y2CW1.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Sports Xtra 3 (1080p)",
-    "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/logos-_beINSPORTSXTRA3.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Sports Xtra 4 (720p)",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRclZPKBJ19uLwHVtsdzc0a_SMaxHne7MiyG8KRmB-FlkPwiEMF6YXpp5pG&s=10",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Sports Xtra 5 (720p)",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSkp6IxRtgjtowTSi2Kc4dwr7IQTWeksc74Dhwczn7xmHUdLtK78r_lVA&s=10",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Sports Xtra 6 (720p)",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTgsn6DAZ83OYm60D1GTM45z_7Gwg3Mj7hz-SXQ7kCF2bZOx2ZrOo4LnE&s=10",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Sports Xtra 7 (720p)",
-    "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_07_bein.com_.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Sports Xtra 8 (720p)",
-    "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_08_Bein.com_.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "beIN Sports Xtra 9 (720p)",
-    "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_Digital_09_Bein.com_.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Berbere TV (1080p)",
-    "logo": "https://i.imgur.com/Uc2PAmL.png",
-    "country": "",
-    "language": "",
-    "group": "Culture",
-    "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Cartoon Network Arabic",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/960px-Cartoon_Network_Arabic_logo.png",
     "country": "",
     "language": "",
     "group": "Animation;Kids",
     "url": "http://149.100.11.252:8000/play/a056/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Cartoonito MENA (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Animation;Kids",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "CBC (Egypt) (1080p)",
-    "logo": "https://i.imgur.com/8apNaLP.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "CBC Drama (1080p)",
-    "logo": "https://i.imgur.com/I8YdakH.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "CBC Sofra (1080p)",
-    "logo": "https://i.imgur.com/YAdk2WR.png",
-    "country": "",
-    "language": "",
-    "group": "Lifestyle",
-    "url": "http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Cinema 1 (540p)",
-    "logo": "https://i.imgur.com/qvfmqE1.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Cinema 2 (540p)",
-    "logo": "https://i.imgur.com/rOvgTZf.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Dabanga TV (1080p)",
-    "logo": "https://i.imgur.com/BH1N6TA.png",
-    "country": "",
-    "language": "",
-    "group": "Education;News",
-    "url": "http://edge02.cdn.omxx.net/live/ar/sd/xx/dabanga/index.m3u8",
     "isHttps": false
   },
   {
@@ -3636,75 +3078,12 @@
     "isHttps": false
   },
   {
-    "name": "DMC (1080p)",
-    "logo": "https://i.imgur.com/iy70Xxr.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "DMC Drama (1080p)",
-    "logo": "https://i.imgur.com/OOXylJI.png",
-    "country": "",
-    "language": "",
-    "group": "Series",
-    "url": "http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Dubai TV International (1080p)",
     "logo": "https://i.imgur.com/UMmbyHv.png",
     "country": "",
     "language": "",
     "group": "General",
     "url": "http://185.9.2.18/chid_139/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Echorouk News (1080p)",
-    "logo": "https://i.imgur.com/TNtjYcw.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Echorouk TV (1080p)",
-    "logo": "https://i.imgur.com/33rf7KV.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "El Bilad TV (1080p)",
-    "logo": "https://i.imgur.com/7c1JjCd.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "El Hayat TV (1080p)",
-    "logo": "https://i.imgur.com/C0s1I8w.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/el_hayat_algerie/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "El-Heddaf TV (1080p)",
-    "logo": "https://i.imgur.com/cDkIDIA.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/el_heddaf/index.m3u8",
     "isHttps": false
   },
   {
@@ -3717,69 +3096,6 @@
     "isHttps": false
   },
   {
-    "name": "Elhiwar Ettounsi TV (720p)",
-    "logo": "https://i.imgur.com/qYG1qLO.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/tn/xx/elhiwar_ettounsi/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Ennahar TV (1080p)",
-    "logo": "https://i.imgur.com/C0TCA1s.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Extra Live (1080p)",
-    "logo": "https://i.imgur.com/Cv2O0Cj.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Extra News (1080p)",
-    "logo": "https://i.imgur.com/9HREF7o.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Fann (1080p)",
-    "logo": "https://i.imgur.com/bQWhS0W.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Fatafeat (720p)",
-    "logo": "https://i.imgur.com/jCsUXTk.png",
-    "country": "",
-    "language": "",
-    "group": "Cooking",
-    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Hannibal TV (720p)",
-    "logo": "https://i.imgur.com/sIMmkBo.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/tn/xx/hannibal/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Holy Quran Radio Nablus (720p)",
     "logo": "https://quran-radio.com/assets/images/site/quran-radio-logo-h-rtl.png",
     "country": "",
@@ -3789,66 +3105,12 @@
     "isHttps": false
   },
   {
-    "name": "Hya TV (1080p)",
-    "logo": "https://i.imgur.com/XjBIi0e.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Imam Hussein TV 2 (1080p)",
-    "logo": "https://i.imgur.com/IXVSPdJ.png",
-    "country": "",
-    "language": "",
-    "group": "Religious",
-    "url": "http://ar.imamhossaintv.com/live/ih2.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Investigation Discovery Europe (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "JeemTV (1080p)",
-    "logo": "https://i.imgur.com/dvCrNQ8.png",
-    "country": "",
-    "language": "",
-    "group": "Animation;Kids",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Kaifa TV (576p)",
     "logo": "https://i.imgur.com/zGGeSQg.png",
     "country": "",
     "language": "",
     "group": "General",
     "url": "http://82.212.74.2:8000/live/7311.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "KTV 1 (1080p)",
-    "logo": "https://i.imgur.com/kG0d8Ay.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/kw/xx/kuwait_1/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Laayoune TV (720p)",
-    "logo": "https://www.snrt.ma/sites/default/files/2023-04/laayoune.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/laayoune/index.m3u8",
     "isHttps": false
   },
   {
@@ -3867,15 +3129,6 @@
     "language": "",
     "group": "General",
     "url": "http://185.9.2.18/chid_521/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "LuaLua TV (1080p)",
-    "logo": "https://i.imgur.com/Xoeeogw.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "http://edge02.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8",
     "isHttps": false
   },
   {
@@ -3915,60 +3168,6 @@
     "isHttps": false
   },
   {
-    "name": "MBC Max (1080p)",
-    "logo": "https://i.imgur.com/A02CptP.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "MBC+ Drama (1080p)",
-    "logo": "https://i.imgur.com/lxWdjXG.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_drama_plus/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "MBC+ Etisalat (720p)",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/6/62/Mbcpetis.png/revision/latest/scale-to-width-down/250?cb=20261111200648",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_elife/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "MBC+ Variety (1080p)",
-    "logo": "https://i.imgur.com/SfA0YaR.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Mix Bel Araby (1080p)",
-    "logo": "https://i.imgur.com/KucgM9c.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Mix One (1080p)",
-    "logo": "https://scontent.floo1-1.fna.fbcdn.net/v/t39.30808-6/277225837_134631645766228_3889156647454421731_n.jpg?stp=dst-webp_fr_q70&_nc_cat=1&ccb=1-7&_nc_sid=cc3e7e&_nc_ohc=kFRrEz9jc2UQ7kNvwGIAtX_&_nc_oc=AdoHsQx7tz23W4REn45miRcK4oo42U7AMq5U2EBpL9724IBXmEeb2XELQuG5Mng42n0&_nc_zt=23&_nc_ht=scontent.floo1-1.fna&_nc_gid=VmNZ5nyt-Lof-U1DQMyf_A&_nc_ss=7b389&oh=00_AQV0xoPjQzhlEKZ3hlWeevvqvWecFjA4gBqbBdf48z27Iw&oe=6B2A0875",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Nabaa TV (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/p8eRgSs.png",
     "country": "",
@@ -3984,24 +3183,6 @@
     "language": "",
     "group": "News",
     "url": "http://htvmada.mada.ps:8888/nabluslive/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "National Geographic Middle East (540p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Nessma El Jadida (720p)",
-    "logo": "https://i.imgur.com/66CJtdz.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/tn/xx/nessma_ejdida/index.m3u8",
     "isHttps": false
   },
   {
@@ -4038,60 +3219,6 @@
     "language": "",
     "group": "Movies",
     "url": "http://185.9.2.18/chid_352/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "One TV (Algeria) (1080p)",
-    "logo": "https://i.imgur.com/wluVKm3.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "OSN Family (1080p)",
-    "logo": "https://i.imgur.com/UHKrdBL.png",
-    "country": "",
-    "language": "",
-    "group": "Family",
-    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "OSN Yahala (1080p)",
-    "logo": "https://i.imgur.com/FHyYEDC.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "OSN Yahala Bil Arabi (1080p)",
-    "logo": "https://i.imgur.com/963jtZb.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Qatar Television (1080p)",
-    "logo": "https://i.imgur.com/N5RB4sp.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/xx/qatar_1/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Qatar Television 2 (1080p)",
-    "logo": "https://i.imgur.com/iWJxDUm.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/xx/qatar_2/index.m3u8",
     "isHttps": false
   },
   {
@@ -4149,111 +3276,12 @@
     "isHttps": false
   },
   {
-    "name": "SSBC TV (1080p)",
-    "logo": "https://i.imgur.com/QpWjbMq.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/sd/xx/ssbc/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Star Movies Middle East (720p)",
-    "logo": "https://i.imgur.com/JhT3k6R.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Sudan TV (576p)",
-    "logo": "https://i.imgur.com/XUPAYAA.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "http://edge02.cdn.omxx.net/live/ar/sd/xx/sudan/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Syrian News Channel (1080p)",
-    "logo": "https://i.imgur.com/G17eCq6.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "http://edge02.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Tamazight TV (576p)",
-    "logo": "https://i.imgur.com/fm6S7we.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/tamazight/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Tayba TV (576p)",
-    "logo": "https://user-images.githubusercontent.com/41021857/75287296-67145080-581a-11ea-8978-5e31cdd84243.jpg",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Tele Maroc (1080p)",
-    "logo": "https://freebox.cdn.scw.iliad.fr/medium_Tele_Maroc_900x800_ffdee4d2e4.png",
-    "country": "",
-    "language": "",
-    "group": "Culture;Entertainment;News",
-    "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Telvza TV (720p)",
-    "logo": "https://i.imgur.com/3VTZ1QC.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/tn/xx/telvza/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "TeN (576p)",
-    "logo": "https://i.imgur.com/gMnn6PD.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/ten/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Thaqalayn TV (480p)",
     "logo": "https://i.imgur.com/u02FSgI.png",
     "country": "",
     "language": "",
     "group": "Religious",
     "url": "http://62.60.207.173:8080/hls/thaqalayn/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Tunisna TV (576p)",
-    "logo": "https://i.imgur.com/EePmh2R.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "TV1 (Algeria) (720p)",
-    "logo": "https://i.imgur.com/F0DOrxX.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/program_national/index.m3u8",
     "isHttps": false
   },
   {
@@ -4266,48 +3294,12 @@
     "isHttps": false
   },
   {
-    "name": "TV3 (Algeria) (1080p)",
-    "logo": "https://i.imgur.com/EQTGCbm.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Watar TV (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/jdr22Sk.jpeg",
     "country": "",
     "language": "",
     "group": "General",
     "url": "http://htvint.mada.ps:8889/orient/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Yemen Shabab Channel (576p)",
-    "logo": "https://i.imgur.com/H5Oi2NS.png",
-    "country": "",
-    "language": "",
-    "group": "Culture",
-    "url": "http://edge02.cdn.omxx.net/live/ar/ye/xx/sheba/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Zee Aflam (576p)",
-    "logo": "https://i.imgur.com/ZxknutA.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_aflam/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Zee Alwan Egypt (576p)",
-    "logo": "https://i.imgur.com/OLuCox7.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment;Series",
-    "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/zee_alwan_egypt/index.m3u8",
     "isHttps": false
   }
 ]

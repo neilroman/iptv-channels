@@ -414,15 +414,6 @@
     "isHttps": true
   },
   {
-    "name": "Disney TV (576p)",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/b/bd/Disney_TV.svg/revision/latest?cb=20260702151217",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "https://wer.hopslan.com/disneyX/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "DMF (1080p) [Not 24/7]",
     "logo": "https://i.imgur.com/sJaBU7X.jpeg",
     "country": "",
@@ -726,15 +717,6 @@
     "language": "",
     "group": "Entertainment",
     "url": "https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "kabel eins Doku (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Kabel_eins_Doku_Logo_2016.svg/960px-Kabel_eins_Doku_Logo_2016.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Documentary",
-    "url": "https://wer.hopslan.com/dokuX/index.m3u8",
     "isHttps": true
   },
   {
@@ -1665,15 +1647,6 @@
     "isHttps": true
   },
   {
-    "name": "ProSieben Maxx (576p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/ProSieben_MAXX_Logo.svg/960px-ProSieben_MAXX_Logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://wer.hopslan.com/pro7maxxX/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "QVC (Germany) (720p)",
     "logo": "https://i.imgur.com/EybRtsI.png",
     "country": "",
@@ -1881,15 +1854,6 @@
     "isHttps": true
   },
   {
-    "name": "RTL Zwei HD (576p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/RTLZWEI_Logo_2019.svg/960px-RTLZWEI_Logo_2019.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://wer.hopslan.com/3/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "RTL Zwei Schweiz (540p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/RTLZWEI_Logo_2019.svg/960px-RTLZWEI_Logo_2019.svg.png",
     "country": "",
@@ -2016,12 +1980,12 @@
     "isHttps": true
   },
   {
-    "name": "ServusTV (576p)",
+    "name": "ServusTV (1080p) [Geo-blocked]",
     "logo": "https://i.imgur.com/6W637Gn.png",
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "https://wer.hopslan.com/servuz1/index.m3u8",
+    "url": "https://stv-live.akamaized.net/hls/live/20001604/lingeoSTVATwebPri-MSL5/master.m3u8",
     "isHttps": true
   },
   {
@@ -2256,15 +2220,6 @@
     "language": "",
     "group": "Undefined",
     "url": "https://streaming14.huberwebmedia.at/LiveApp/streams/livestream.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "TLC (Germany) (576p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Lifestyle",
-    "url": "https://wer.hopslan.com/tlcX/index.m3u8",
     "isHttps": true
   },
   {
@@ -2565,30 +2520,12 @@
     "isHttps": true
   },
   {
-    "name": "ATV (Austria) HD (1080p)",
-    "logo": "https://i.imgur.com/1pA0Tid.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://212.186.45.34:9981/stream/channelid/692531719?profile=pass",
-    "isHttps": false
-  },
-  {
     "name": "Baden TV (1080p) [Not 24/7]",
     "logo": "https://i.imgur.com/L6vE9Bz.png",
     "country": "",
     "language": "",
     "group": "General",
     "url": "http://badentv-stream2.siebnich.info/rtplive/btv.stream/live.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Cartoonito CEE Germany (576p)",
-    "logo": "https://i.imgur.com/9MrzLb1.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://edge02.cdn.omxx.net/live/de/de/unit/cartoonito/index.m3u8",
     "isHttps": false
   },
   {
@@ -2646,15 +2583,6 @@
     "isHttps": false
   },
   {
-    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Animation;Kids\",Cartoon Network CEE Germany",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Animation;Kids",
-    "url": "http://94.130.48.67:8042/stream/109/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Kids\",Nicktoons (Germany)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png",
     "country": "",
@@ -2679,15 +2607,6 @@
     "language": "",
     "group": "Series",
     "url": "http://46.244.99.71:8181/stream/50/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Sports\",Eurosport 2 Germany",
-    "logo": "https://i.imgur.com/f56dHgR.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "http://46.244.99.71:8181/stream/74/index.m3u8",
     "isHttps": false
   },
   {
@@ -2727,7 +2646,7 @@
     "isHttps": false
   },
   {
-    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Sports\",Sky Sport Tennis (Germany)",
+    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Sports\",Sky Sport Tennis",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Sky_Sport_Tennis.svg/960px-Sky_Sport_Tennis.svg.png",
     "country": "",
     "language": "",
