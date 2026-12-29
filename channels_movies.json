@@ -423,6 +423,15 @@
     "isHttps": true
   },
   {
+    "name": "AXN Asia (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Movies;Series",
+    "url": "https://live.msnetworks.net/axn/master.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "B4U Bhojpuri (1080p)",
     "logo": "https://i.imgur.com/NwOQUDp.png",
     "country": "",
@@ -3726,6 +3735,15 @@
     "isHttps": true
   },
   {
+    "name": "Pro Cinema (576i)",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/porkynema/usergenrnd0ek16ane0rfkew4l.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Punjabi Shorts (1080p)",
     "logo": "https://www.thegtcnetwork.com/punjabi-shorts.jpg",
     "country": "",
@@ -4551,6 +4569,15 @@
     "language": "",
     "group": "Movies",
     "url": "http://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "AMC Europe (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://85.237.89.70:9590/uk-s/AMC-HD/index.m3u8",
     "isHttps": false
   },
   {

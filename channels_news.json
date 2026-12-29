@@ -1170,12 +1170,12 @@
     "isHttps": true
   },
   {
-    "name": "ARY News",
+    "name": "ARY News (480p)",
     "logo": "https://i.imgur.com/R4KtTbJ.jpg",
     "country": "",
     "language": "",
     "group": "News",
-    "url": "https://cdn07lhr.tamashaweb.com:8087/jazzauth/vsat-arynews-abr/live/vsat-arynews-H/chunks_dvr_timeshift-0-3600.m3u8",
+    "url": "https://live.msnetworks.net/ary-news/master.m3u8",
     "isHttps": true
   },
   {
@@ -1625,7 +1625,7 @@
     "country": "",
     "language": "",
     "group": "Documentary;News",
-    "url": "https://emisja2.btb.j00r.us/iptv/session/4/hls.m3u8",
+    "url": "https://emisja2.btb.j00r.us/iptv/session/4/live.m3u8",
     "isHttps": true
   },
   {
@@ -2538,12 +2538,12 @@
     "isHttps": true
   },
   {
-    "name": "Dunya News (720p) [Not 24/7]",
+    "name": "Dunya News (720p)",
     "logo": "https://i.imgur.com/1PbtW0y.png",
     "country": "",
     "language": "",
     "group": "News",
-    "url": "https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8",
+    "url": "https://live.msnetworks.net/dunya-news/master.m3u8",
     "isHttps": true
   },
   {
@@ -3129,6 +3129,15 @@
     "language": "",
     "group": "News",
     "url": "https://gemtv.circle7stream.com/gem/fcce47a8559e30755582c396ce7fce9e.sdp/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Geo News (720p)",
+    "logo": "https://i.imgur.com/Op4EsaB.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://live.msnetworks.net/geo-news/master.m3u8",
     "isHttps": true
   },
   {
@@ -6558,6 +6567,15 @@
     "language": "",
     "group": "News",
     "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/hrpl-abr/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "PTV News (720p)",
+    "logo": "https://i.imgur.com/Fpn8VU7.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://live.msnetworks.net/ptv-news/master.m3u8",
     "isHttps": true
   },
   {
