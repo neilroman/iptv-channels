@@ -567,12 +567,12 @@
     "isHttps": true
   },
   {
-    "name": "Dong Nai TV 2 (1080p)",
+    "name": "Dong Nai TV 2 (720p)",
     "logo": "https://i.imgur.com/tNKPSkO.png",
     "country": "",
     "language": "",
     "group": "Entertainment;Sports",
-    "url": "https://freem3u.xyz/api/live/play.m3u8?vid=255",
+    "url": "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai2tv/chunklist_2.m3u8",
     "isHttps": true
   },
   {
@@ -591,6 +591,15 @@
     "language": "",
     "group": "Sports",
     "url": "https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "EDGEsport",
+    "logo": "https://i.imgur.com/bgQ6kz7.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://tinyurl.com/EDGSASIA",
     "isHttps": true
   },
   {
@@ -1175,7 +1184,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8",
+    "url": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8",
     "isHttps": true
   },
   {
@@ -1184,7 +1193,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8",
+    "url": "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist_b3500000_t64NzIwcA==.m3u8",
     "isHttps": true
   },
   {
@@ -1509,15 +1518,6 @@
     "language": "",
     "group": "Sports",
     "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "ON Golf (1080p)",
-    "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Golf.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://vmttv.dpdns.org/tv360?id=vtvcab-23-golf-channel",
     "isHttps": true
   },
   {
@@ -3744,6 +3744,15 @@
     "isHttps": false
   },
   {
+    "name": "Premier Sports 1 (1080p)",
+    "logo": "https://i.imgur.com/eOybZMU.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://94.130.33.171:8089/160/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Prima Sport 1 (576p)",
     "logo": "https://static.wikia.nocookie.net/tvfanon6528/images/5/52/Prima_Sport_1_%282022-.n.v.%29.png/revision/latest/scale-to-width-down/1000?cb=20240205121905",
     "country": "",
@@ -3858,6 +3867,15 @@
     "language": "",
     "group": "Sports",
     "url": "http://200.115.120.1:8000/play/ca82266/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Sky Sports Main Event (1080p)",
+    "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1301.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://94.130.33.171:8089/115/index.m3u8",
     "isHttps": false
   },
   {

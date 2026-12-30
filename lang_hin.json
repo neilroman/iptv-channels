@@ -1728,12 +1728,12 @@
     "isHttps": true
   },
   {
-    "name": "MTA2 Europe (720p)",
+    "name": "MTA2 Europe (1080p)",
     "logo": "https://i.imgur.com/aVts0sz.png",
     "country": "",
     "language": "",
     "group": "Religious",
-    "url": "https://chlivemta1.akamaized.net/hls/live/2008145/mta2/playlist.m3u8",
+    "url": "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta2_europe/prod_mta2_europe-origin-v1/index-hls.m3u8",
     "isHttps": true
   },
   {
@@ -1742,7 +1742,7 @@
     "country": "",
     "language": "",
     "group": "Religious",
-    "url": "https://livemtaasia.akamaized.net/hls/live/2039224/mtaasia2/playlist.m3u8",
+    "url": "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta7_asia/prod_mta7_asia-origin-v1/index-hls.m3u8",
     "isHttps": true
   },
   {
@@ -2679,15 +2679,6 @@
     "language": "",
     "group": "Undefined",
     "url": "https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
-    "isHttps": true
-  },
-  {
-    "name": "Utsav Plus (720p)",
-    "logo": "https://i.imgur.com/TERVtWT.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavPlus.m3u8",
     "isHttps": true
   },
   {

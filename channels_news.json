@@ -207,15 +207,6 @@
     "isHttps": true
   },
   {
-    "name": "7 News (720p)",
-    "logo": "https://i.imgur.com/PTl92P5.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "https://sscsott.com/7news/live/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "9 Plus News (1080p)",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/9plusnews.png",
     "country": "",
@@ -294,6 +285,15 @@
     "language": "",
     "group": "News",
     "url": "https://stream.ottlive.co.in/aajkikhabar/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Aaj News (480p)",
+    "logo": "https://i.imgur.com/VNGnHYz.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://live.msnetworks.net/aaj-news/master.m3u8",
     "isHttps": true
   },
   {
@@ -1032,6 +1032,15 @@
     "language": "",
     "group": "News",
     "url": "https://stream.ottlive.co.in/anb/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "ANC",
+    "logo": "https://i.imgur.com/odwRbRk.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://tinyurl.com/ANCPinoy",
     "isHttps": true
   },
   {
@@ -2115,6 +2124,15 @@
     "isHttps": true
   },
   {
+    "name": "City 42 (720p)",
+    "logo": "https://i.imgur.com/vcSFetk.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://live.msnetworks.net/city-42/master.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "CityNews Calgary (720p)",
     "logo": "https://m.media-amazon.com/images/I/51Icdznow+L.png",
     "country": "",
@@ -2178,21 +2196,12 @@
     "isHttps": true
   },
   {
-    "name": "CNA International (1080p)",
+    "name": "CNA International (576p)",
     "logo": "https://i.imgur.com/xWglicB.png",
     "country": "",
     "language": "",
     "group": "News",
-    "url": "https://freem3u.xyz/api/live/play.m3u8?vid=112",
-    "isHttps": true
-  },
-  {
-    "name": "CNBC UK (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/CNBC_2025.svg/960px-CNBC_2025.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Business;News",
-    "url": "https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8",
+    "url": "https://mumt05.tangotv.in/87NeALx2CNA/index.m3u8",
     "isHttps": true
   },
   {
@@ -2520,12 +2529,12 @@
     "isHttps": true
   },
   {
-    "name": "Dong Nai TV 1 (1080p)",
+    "name": "Dong Nai TV 1 (720p)",
     "logo": "https://i.imgur.com/oQyioVa.png",
     "country": "",
     "language": "",
     "group": "General;News",
-    "url": "https://freem3u.xyz/api/live/play.m3u8?vid=53",
+    "url": "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai1tv/chunklist_2.m3u8",
     "isHttps": true
   },
   {
@@ -2949,6 +2958,15 @@
     "language": "",
     "group": "News",
     "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/misc/europe-1-tv-dm.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Express News (480p)",
+    "logo": "https://i.imgur.com/2ugiEOt.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://live.msnetworks.net/express-news/master.m3u8",
     "isHttps": true
   },
   {
@@ -3456,12 +3474,21 @@
     "isHttps": true
   },
   {
-    "name": "HTV9 (1080p)",
+    "name": "HTV9 (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/b/bf/HTV9_logo.webp",
     "country": "",
     "language": "",
     "group": "General;News",
-    "url": "https://freem3u.xyz/api/live/play.m3u8?vid=194",
+    "url": "https://dethich.pw/htv9/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Hum News (720p)",
+    "logo": "https://i.imgur.com/9OroocT.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://live.msnetworks.net/hum-news/master.m3u8",
     "isHttps": true
   },
   {
@@ -3956,7 +3983,7 @@
     "country": "",
     "language": "",
     "group": "Culture;News",
-    "url": "https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8",
+    "url": "https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8",
     "isHttps": true
   },
   {
@@ -3965,7 +3992,7 @@
     "country": "",
     "language": "",
     "group": "News",
-    "url": "https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist.m3u8",
+    "url": "https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist_b8000000_t64MTA4MHA=.m3u8",
     "isHttps": true
   },
   {
@@ -4812,15 +4839,6 @@
     "language": "",
     "group": "News",
     "url": "https://www.amixtv.com:8081/mntvh/index.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Mashriq TV",
-    "logo": "https://i.imgur.com/8pMiqcp.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "https://cdn4.mjunoon.tv:8087/streamtest/108M/chunks.m3u8",
     "isHttps": true
   },
   {
@@ -6579,6 +6597,15 @@
     "isHttps": true
   },
   {
+    "name": "Public News (720p)",
+    "logo": "https://i.imgur.com/q3ij8wO.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://live.msnetworks.net/public-tv/master.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Public TV (720p)",
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PUBLIC_TV/images/LOGO_HD/image.png",
     "country": "",
@@ -7281,6 +7308,15 @@
     "isHttps": true
   },
   {
+    "name": "Sleutelstad TV (720p)",
+    "logo": "https://i.imgur.com/ljVGMWV.png",
+    "country": "",
+    "language": "",
+    "group": "Music;News",
+    "url": "https://tv.sleutelstad.nl/hls/stream.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "SNN TV [Not 24/7]",
     "logo": "https://i.imgur.com/V8DYqMJ.png",
     "country": "",
@@ -7350,6 +7386,15 @@
     "language": "",
     "group": "News",
     "url": "https://ott.livelegitpro.in/sudarshannews/sudarshannews/tracks-v1/index.fmp4.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Suno News HD (720p)",
+    "logo": "https://i.imgur.com/FeSntVO.jpg",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://live.msnetworks.net/suno-news/master.m3u8",
     "isHttps": true
   },
   {
@@ -8208,12 +8253,12 @@
     "isHttps": true
   },
   {
-    "name": "Vinh Long TV 5 (1080p)",
+    "name": "Vinh Long TV 5 (720p)",
     "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Truy%E1%BB%81n%20h%C3%ACnh%20V%C4%A9nh%20Long%205%20HD.png",
     "country": "",
     "language": "",
     "group": "Culture;Entertainment;Music;News",
-    "url": "https://freem3u.xyz/api/live/play.m3u8?vid=91",
+    "url": "https://dethich.pw/thvl5/index.m3u8",
     "isHttps": true
   },
   {
@@ -8313,6 +8358,15 @@
     "language": "",
     "group": "News",
     "url": "https://2-fss-2.streamhoster.com/pl_118/204972-1954106-1/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "WANF 46.1 (1080p) [Geo-blocked]",
+    "logo": "",
+    "country": "",
+    "language": "",
+    "group": "General;News",
+    "url": "https://amg00312-amg00312c28-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c28-amgplt0022/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -8745,6 +8799,15 @@
     "language": "",
     "group": "News",
     "url": "http://163.61.227.29:8000/play/a02r/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "CNBC UK (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/CNBC_2025.svg/960px-CNBC_2025.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Business;News",
+    "url": "http://94.130.33.171:8089/202/index.m3u8",
     "isHttps": false
   },
   {

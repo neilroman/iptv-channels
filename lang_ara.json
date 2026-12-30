@@ -1508,7 +1508,7 @@
     "country": "",
     "language": "",
     "group": "General",
-    "url": "https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8",
+    "url": "https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist_b8000000_t64MTA4MHA=.m3u8",
     "isHttps": true
   },
   {
@@ -1517,7 +1517,7 @@
     "country": "",
     "language": "",
     "group": "Religious",
-    "url": "https://kwtktvaqta.cdn.mangomolo.com/ktvaq/smil:tktvaq.stream.smil/chunklist.m3u8",
+    "url": "https://kwtktvaqta.cdn.mangomolo.com/ktvaq/smil:tktvaq.stream.smil/chunklist_b4000000_t64MTA4MHA=.m3u8",
     "isHttps": true
   },
   {
@@ -1526,7 +1526,7 @@
     "country": "",
     "language": "",
     "group": "Culture",
-    "url": "https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist.m3u8",
+    "url": "https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8",
     "isHttps": true
   },
   {
@@ -1535,7 +1535,7 @@
     "country": "",
     "language": "",
     "group": "Religious",
-    "url": "https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist.m3u8",
+    "url": "https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8",
     "isHttps": true
   },
   {
@@ -1544,7 +1544,7 @@
     "country": "",
     "language": "",
     "group": "News",
-    "url": "https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist.m3u8",
+    "url": "https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist_b8000000_t64MTA4MHA=.m3u8",
     "isHttps": true
   },
   {
@@ -1553,7 +1553,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8",
+    "url": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8",
     "isHttps": true
   },
   {
@@ -1562,7 +1562,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8",
+    "url": "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist_b3500000_t64NzIwcA==.m3u8",
     "isHttps": true
   },
   {
@@ -1671,6 +1671,15 @@
     "language": "",
     "group": "Religious",
     "url": "https://go5lm6a6dawb-hls-live.5centscdn.com/lwarabic/53132d996b4263ec0d7b602292c46eaf.sdp/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "M+ (1080p)",
+    "logo": "https://i.imgur.com/Ho8N310.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "https://orkatv.iptvcdn.tv/mcnc_5s_cdn/ROTANA_MPLUS_30FPS_ABR/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -2025,21 +2034,21 @@
     "isHttps": true
   },
   {
-    "name": "MTA1 World (720p)",
+    "name": "MTA1 World (1080p)",
     "logo": "https://i.imgur.com/bYiRfAg.png",
     "country": "",
     "language": "",
     "group": "Religious",
-    "url": "https://chlivemta1.akamaized.net/hls/live/2008145/mta1/playlist.m3u8",
+    "url": "https://chlivemta1.akamaized.net/hls/live/2010556/mta3alarabia/playlist.m3u8",
     "isHttps": true
   },
   {
-    "name": "MTA2 Europe (720p)",
+    "name": "MTA2 Europe (1080p)",
     "logo": "https://i.imgur.com/aVts0sz.png",
     "country": "",
     "language": "",
     "group": "Religious",
-    "url": "https://chlivemta1.akamaized.net/hls/live/2008145/mta2/playlist.m3u8",
+    "url": "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta2_europe/prod_mta2_europe-origin-v1/index-hls.m3u8",
     "isHttps": true
   },
   {
@@ -2048,7 +2057,7 @@
     "country": "",
     "language": "",
     "group": "Religious",
-    "url": "https://chlivemta1.akamaized.net/hls/live/2010556/mta3alarabia/playlist.m3u8",
+    "url": "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta3_alarabia/prod_mta3_alarabia-origin-v1/index-hls.m3u8",
     "isHttps": true
   },
   {
@@ -2057,7 +2066,7 @@
     "country": "",
     "language": "",
     "group": "Religious",
-    "url": "https://livemtaasia.akamaized.net/hls/live/2039224/mta6asia/playlist.m3u8",
+    "url": "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta6_asia/prod_mta6_asia-origin-v1/index-hls.m3u8",
     "isHttps": true
   },
   {
@@ -2066,7 +2075,7 @@
     "country": "",
     "language": "",
     "group": "Religious",
-    "url": "https://livemtaasia.akamaized.net/hls/live/2039224/mtaasia2/playlist.m3u8",
+    "url": "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta7_asia/prod_mta7_asia-origin-v1/index-hls.m3u8",
     "isHttps": true
   },
   {

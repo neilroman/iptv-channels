@@ -72,6 +72,15 @@
     "isHttps": true
   },
   {
+    "name": "AMC Europe Romania (576i)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/amece/usergenrx3oq1ervvkr.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Angelus TV (1080p)",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/1/12/Angelus_TV.svg/revision/latest/scale-to-width-down/512",
     "country": "",
@@ -267,15 +276,6 @@
     "language": "",
     "group": "Classic;Movies",
     "url": "https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Boom TV (1080p)",
-    "logo": "https://live.radioboom.ro/live-tv/poster.jpg",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "https://tvboom.ro/live-tv/live.m3u8",
     "isHttps": true
   },
   {
@@ -2022,15 +2022,6 @@
     "language": "",
     "group": "Sports",
     "url": "http://91.235.165.117:8001/play/a080/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Prima TV (Romania)",
-    "logo": "https://i.imgur.com/p2umWAT.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "http://89.44.231.73:7000/primatv",
     "isHttps": false
   },
   {
