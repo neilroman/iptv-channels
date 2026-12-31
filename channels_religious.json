@@ -3510,12 +3510,30 @@
     "isHttps": true
   },
   {
-    "name": "K-TV (720p)",
+    "name": "K-TV (Austria) (720p)",
     "logo": "https://i.imgur.com/RYbR4Sf.png",
     "country": "",
     "language": "",
     "group": "Religious",
     "url": "https://d1pz8zear993v8.cloudfront.net/hlsme/kathtv.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "K-TV (Germany) (1080p)",
+    "logo": "https://i.imgur.com/2Fhbmdk.png",
+    "country": "",
+    "language": "",
+    "group": "Religious",
+    "url": "https://a19bf41486254a3485a864c8b0c14fe1.msvdn.net/live/S28743697/LpD0q2aoyujI/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "K-TV English (1080p)",
+    "logo": "https://i.imgur.com/CkC7nPS.png",
+    "country": "",
+    "language": "",
+    "group": "Religious",
+    "url": "https://hlspackager.akamaized.net/live/DB/0512_KTV_HB13_05/HLS/0512_KTV_HB13_05.m3u8",
     "isHttps": true
   },
   {
@@ -4263,6 +4281,15 @@
     "language": "",
     "group": "Religious",
     "url": "https://yupplivegcpusa.yuppcdn.net/100823/mangalmay_1800/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
+    "isHttps": true
+  },
+  {
+    "name": "Maria TV (576i)",
+    "logo": "https://i.ibb.co/yFWsxNc/channels4-profile.jpg",
+    "country": "",
+    "language": "",
+    "group": "Religious",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444196",
     "isHttps": true
   },
   {
@@ -7107,6 +7134,24 @@
     "language": "",
     "group": "Religious",
     "url": "http://45.5.117.57:8999/play/a01c/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Enlace TBN",
+    "logo": "https://i.imgur.com/i8mgI5S.png",
+    "country": "",
+    "language": "",
+    "group": "Religious",
+    "url": "http://45.130.161.15:8000/play/a02c/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "ESNE TV",
+    "logo": "https://i.imgur.com/bwAuFgx.png",
+    "country": "",
+    "language": "",
+    "group": "Religious",
+    "url": "http://45.130.161.15:8000/play/a01n/index.m3u8",
     "isHttps": false
   },
   {

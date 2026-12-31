@@ -1,14 +1,5 @@
 [
   {
-    "name": "A7TV (1080p)",
-    "logo": "https://i.imgur.com/RmFg8BN.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Acces Direct (576p)",
     "logo": "https://assets.antenaplay.ro/2026/05/07/BBOXtLtkSKfKAK5pSBag.png",
     "country": "",
@@ -87,6 +78,15 @@
     "language": "",
     "group": "Religious",
     "url": "https://video.angelustv.ro/hls/angelustv.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Animal Planet Europe Romania (1080i)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Documentary",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444152",
     "isHttps": true
   },
   {
@@ -342,6 +342,15 @@
     "isHttps": true
   },
   {
+    "name": "CineMaraton",
+    "logo": "https://i.imgur.com/BY8UZa0.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444187",
+    "isHttps": true
+  },
+  {
     "name": "Cinemaraton Plus (1080i)",
     "logo": "https://assets.antenaplay.ro/2026/03/10/RMNdkVBCTNfsogsYqHaB.png",
     "country": "",
@@ -432,12 +441,48 @@
     "isHttps": true
   },
   {
+    "name": "Digi 24 HD (1080i)",
+    "logo": "https://i.imgur.com/qmRnD0M.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444046",
+    "isHttps": true
+  },
+  {
+    "name": "Digi Animal World HD (1080i)",
+    "logo": "https://i.imgur.com/LUvGjAz.png",
+    "country": "",
+    "language": "",
+    "group": "Outdoor",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444178",
+    "isHttps": true
+  },
+  {
+    "name": "Digi Life HD (1080i)",
+    "logo": "https://i.imgur.com/YhKpUkd.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444180",
+    "isHttps": true
+  },
+  {
     "name": "Digi Sport 1 (576i)",
     "logo": "https://i.imgur.com/5zMxDYq.png",
     "country": "",
     "language": "",
     "group": "Sports",
     "url": "https://rundle.tv/proxy5.php?src=https://cdn.akamaisla.shop/duk1/o49t74sjf.asp",
+    "isHttps": true
+  },
+  {
+    "name": "Digi Sport 1 HD (1080i)",
+    "logo": "https://i.imgur.com/5zMxDYq.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444075",
     "isHttps": true
   },
   {
@@ -450,12 +495,30 @@
     "isHttps": true
   },
   {
+    "name": "Digi Sport 2 HD (1080i)",
+    "logo": "https://i.imgur.com/KWDUi3v.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444080",
+    "isHttps": true
+  },
+  {
     "name": "Digi Sport 3 (576i)",
     "logo": "https://i.imgur.com/T1ci5UK.png",
     "country": "",
     "language": "",
     "group": "Sports",
     "url": "https://rundle.tv/proxy5.php?src=https://cdn.scottystreen.shop/duk3/ufs0c7l08c5leog.asp",
+    "isHttps": true
+  },
+  {
+    "name": "Digi Sport 3 HD (1080i)",
+    "logo": "https://i.imgur.com/T1ci5UK.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444082",
     "isHttps": true
   },
   {
@@ -468,12 +531,30 @@
     "isHttps": true
   },
   {
+    "name": "Digi World HD (1080i)",
+    "logo": "https://i.imgur.com/pGICS9K.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444179",
+    "isHttps": true
+  },
+  {
     "name": "Discovery Channel (Romania) (576i)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
     "country": "",
     "language": "",
     "group": "Entertainment",
     "url": "https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/disco/usergenrxljmx9sgd09u.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Discovery Channel (Romania) HD (1080i)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444150",
     "isHttps": true
   },
   {
@@ -486,12 +567,30 @@
     "isHttps": true
   },
   {
+    "name": "Diva (1080i)",
+    "logo": "https://i.imgur.com/bgBZgW0.png",
+    "country": "",
+    "language": "",
+    "group": "Entertainment",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444037",
+    "isHttps": true
+  },
+  {
     "name": "Diva SD (576i)",
     "logo": "https://i.imgur.com/bgBZgW0.png",
     "country": "",
     "language": "",
     "group": "Entertainment",
     "url": "https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/diva/usergenm48Qhxrnd.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "DocuBox Romania (1080i)",
+    "logo": "https://i.imgur.com/pX4U9OG.png",
+    "country": "",
+    "language": "",
+    "group": "Documentary",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444183",
     "isHttps": true
   },
   {
@@ -558,21 +657,21 @@
     "isHttps": true
   },
   {
-    "name": "Film Mania Romania (480p)",
-    "logo": "https://i.imgur.com/crhsomk.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "https://live.colatvromania.com/filmmania/manifest",
-    "isHttps": true
-  },
-  {
     "name": "Film Now (576i)",
     "logo": "https://i.imgur.com/sSoRvGz.png",
     "country": "",
     "language": "",
     "group": "Movies",
     "url": "https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/df/usergendlg1ks0t2n.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Film Now HD (1080i)",
+    "logo": "https://i.imgur.com/sSoRvGz.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444125",
     "isHttps": true
   },
   {
@@ -612,12 +711,30 @@
     "isHttps": true
   },
   {
+    "name": "HBO (Romania) HD (1080i)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Movies;Series",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444133",
+    "isHttps": true
+  },
+  {
     "name": "HBO 2 (Romania) (576i)",
     "logo": "https://i.imgur.com/53mBgZI.png",
     "country": "",
     "language": "",
     "group": "Movies;Series",
     "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/h2/usergendxn430rnd.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "HBO 2 (Romania) HD (1080i)",
+    "logo": "https://i.imgur.com/53mBgZI.png",
+    "country": "",
+    "language": "",
+    "group": "Movies;Series",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444135",
     "isHttps": true
   },
   {
@@ -630,12 +747,30 @@
     "isHttps": true
   },
   {
+    "name": "HBO 3 (Romania) HD (1080i)",
+    "logo": "https://i.imgur.com/3QIHh2V.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444137",
+    "isHttps": true
+  },
+  {
     "name": "HD365 TV",
     "logo": "https://i.imgur.com/2cLx4ja.png",
     "country": "",
     "language": "",
     "group": "General",
     "url": "https://s2.netstreaming.eu/hd365.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "History (Romania) HD (1080i)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Documentary",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444167",
     "isHttps": true
   },
   {
@@ -774,6 +909,15 @@
     "isHttps": true
   },
   {
+    "name": "JimJam (Romania) (576i)",
+    "logo": "https://i.imgur.com/ODhkYyx.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444222",
+    "isHttps": true
+  },
+  {
     "name": "JOB TV (1080p)",
     "logo": "https://i.imgur.com/UzcZNe3.png",
     "country": "",
@@ -789,6 +933,24 @@
     "language": "",
     "group": "General",
     "url": "https://stream1.kanald.ro/iphone/knd-live.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Kanal D (Romania) HD (1080i)",
+    "logo": "https://i.imgur.com/15ILp0P.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444006",
+    "isHttps": true
+  },
+  {
+    "name": "Kanal D2 HD (1080i)",
+    "logo": "https://i.imgur.com/0SMSIm9.png",
+    "country": "",
+    "language": "",
+    "group": "Undefined",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444011",
     "isHttps": true
   },
   {
@@ -888,6 +1050,24 @@
     "language": "",
     "group": "Music",
     "url": "https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Magic TV (Romania) HD (1080i)",
+    "logo": "https://i.imgur.com/9izrr4d.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444200",
+    "isHttps": true
+  },
+  {
+    "name": "Maria TV (576i)",
+    "logo": "https://i.ibb.co/yFWsxNc/channels4-profile.jpg",
+    "country": "",
+    "language": "",
+    "group": "Religious",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444196",
     "isHttps": true
   },
   {
@@ -1017,6 +1197,15 @@
     "isHttps": true
   },
   {
+    "name": "National Geographic (Romania) HD (1080i)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Documentary",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444159",
+    "isHttps": true
+  },
+  {
     "name": "National Geographic Wild (Romania) HD (1080i)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
     "country": "",
@@ -1089,12 +1278,39 @@
     "isHttps": true
   },
   {
+    "name": "Prima Comedy",
+    "logo": "https://static.wikia.nocookie.net/tvfanon6528/images/c/c6/Prima_Comedy_%282022-.n.v.%29.png",
+    "country": "",
+    "language": "",
+    "group": "Comedy",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444022",
+    "isHttps": true
+  },
+  {
     "name": "Prima News",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Prima_News_logo_2022.svg/1280px-Prima_News_logo_2022.svg.png",
     "country": "",
     "language": "",
     "group": "News",
     "url": "https://hls02ns.antenaplay.ro/hls/prima-news-hd/index.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Prima Sport 5 HD (1080p)",
+    "logo": "https://www.media-max.ro/wp-content/uploads/2022/11/Prima-Sport-5-HD-disponibil-in-grila-Vodafone.jpg",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444111",
+    "isHttps": true
+  },
+  {
+    "name": "Prima TV (Romania) HD",
+    "logo": "https://i.imgur.com/p2umWAT.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444016",
     "isHttps": true
   },
   {
@@ -1359,6 +1575,15 @@
     "isHttps": true
   },
   {
+    "name": "Sapte TV (1080p)",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a3/Sapte_TV.svg/revision/latest?cb=20261224192551",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Sens TV (576i)",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a9/Sens_TV.png/revision/latest?cb=20231211141523",
     "country": "",
@@ -1368,21 +1593,21 @@
     "isHttps": true
   },
   {
-    "name": "SkyShowtime 1",
+    "name": "SkyShowtime 1 (1080i)",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a0/SkyShowtime_1.svg/revision/latest?cb=20220920074626",
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fusergendxn430rnd-got.htm",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444131",
     "isHttps": true
   },
   {
-    "name": "SkyShowtime 2",
+    "name": "SkyShowtime 2 (1080i)",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/0/09/SkyShowtime_2.svg/revision/latest?cb=20220920074646",
     "country": "",
     "language": "",
     "group": "Movies",
-    "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi2%2Fusergendxj85trnd-got.htm",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444132",
     "isHttps": true
   },
   {
@@ -1746,12 +1971,12 @@
     "isHttps": true
   },
   {
-    "name": "Viasat Epic Drama Romania (576i)",
+    "name": "Viasat Epic Drama Romania (1080i)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg",
     "country": "",
     "language": "",
     "group": "Series",
-    "url": "https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/epi/usergendxt1v8klq6rnd.m3u8",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444035",
     "isHttps": true
   },
   {
@@ -1764,6 +1989,15 @@
     "isHttps": true
   },
   {
+    "name": "Viasat Explore (Romania) HD (1080i)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg",
+    "country": "",
+    "language": "",
+    "group": "Documentary",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444166",
+    "isHttps": true
+  },
+  {
     "name": "Viasat History (Romania) (576i)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg",
     "country": "",
@@ -1773,12 +2007,39 @@
     "isHttps": true
   },
   {
+    "name": "Viasat History (Romania) HD (1080i)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg",
+    "country": "",
+    "language": "",
+    "group": "Documentary",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444164",
+    "isHttps": true
+  },
+  {
+    "name": "Viasat Kino (Ukraine) Romania (576i)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444189",
+    "isHttps": true
+  },
+  {
     "name": "Viasat Nature (Romania) (576i)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png",
     "country": "",
     "language": "",
     "group": "Documentary",
     "url": "https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vnature/usergenrnd2g9eqk.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Viasat Nature (Romania) HD (1080i)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png",
+    "country": "",
+    "language": "",
+    "group": "Documentary",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444165",
     "isHttps": true
   },
   {
@@ -1914,6 +2175,15 @@
     "language": "",
     "group": "Outdoor",
     "url": "http://88.212.7.14/live/fishing_hun/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "LooLoo Kids TV",
+    "logo": "https://tv.loolookids.com/assets/identity/logo.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://91.235.165.117:8001/play/a08v/index.m3u8",
     "isHttps": false
   },
   {

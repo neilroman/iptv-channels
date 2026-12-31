@@ -693,12 +693,21 @@
     "isHttps": true
   },
   {
-    "name": "K-TV (720p)",
+    "name": "K-TV (Austria) (720p)",
     "logo": "https://i.imgur.com/RYbR4Sf.png",
     "country": "",
     "language": "",
     "group": "Religious",
     "url": "https://d1pz8zear993v8.cloudfront.net/hlsme/kathtv.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "K-TV (Germany) (1080p)",
+    "logo": "https://i.imgur.com/2Fhbmdk.png",
+    "country": "",
+    "language": "",
+    "group": "Religious",
+    "url": "https://a19bf41486254a3485a864c8b0c14fe1.msvdn.net/live/S28743697/LpD0q2aoyujI/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -2520,6 +2529,15 @@
     "isHttps": true
   },
   {
+    "name": "auto motor und sport channel HD",
+    "logo": "https://i.imgur.com/o8wOvJ7.png",
+    "country": "",
+    "language": "",
+    "group": "Auto",
+    "url": "http://176.65.153.99:3001/play/a005/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Baden TV (1080p) [Not 24/7]",
     "logo": "https://i.imgur.com/L6vE9Bz.png",
     "country": "",
@@ -2661,6 +2679,15 @@
     "language": "",
     "group": "Sports",
     "url": "http://94.130.48.67:8042/stream/50/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "LooLoo Kids TV",
+    "logo": "https://tv.loolookids.com/assets/identity/logo.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://91.235.165.117:8001/play/a08v/index.m3u8",
     "isHttps": false
   },
   {
