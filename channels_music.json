@@ -5184,7 +5184,7 @@
     "isHttps": true
   },
   {
-    "name": "Tezaur TV (576i)",
+    "name": "Tezaur TV (Moldova) (576i)",
     "logo": "https://i.imgur.com/eAagwLW.png",
     "country": "",
     "language": "",
@@ -5838,15 +5838,6 @@
     "language": "",
     "group": "Music",
     "url": "https://tglmp01.akamaized.net/out/v1/c1071012b73f4f189b202e1529e8f802/manifest.mpd",
-    "isHttps": true
-  },
-  {
-    "name": "Vinh Long TV 5 (720p)",
-    "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Truy%E1%BB%81n%20h%C3%ACnh%20V%C4%A9nh%20Long%205%20HD.png",
-    "country": "",
-    "language": "",
-    "group": "Culture;Entertainment;Music;News",
-    "url": "https://dethich.pw/thvl5/index.m3u8",
     "isHttps": true
   },
   {
@@ -6678,15 +6669,6 @@
     "isHttps": false
   },
   {
-    "name": "Music Box SD (720p)",
-    "logo": "https://i.ibb.co/cSHpm7qf/Music-Box.webp",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "http://antm.dynu.net:14285/rtp/232.84.3.144:9588",
-    "isHttps": false
-  },
-  {
     "name": "Music Box Sexy",
     "logo": "https://musicboxsexy.com/music_box_sexy_logo.png",
     "country": "",
@@ -6882,6 +6864,15 @@
     "language": "",
     "group": "Music",
     "url": "http://190.61.55.34:2401/play/a06t/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Tezaur TV (Romania)",
+    "logo": "https://i.imgur.com/t5eDZxU.png",
+    "country": "",
+    "language": "",
+    "group": "Music",
+    "url": "http://91.235.165.117:8001/play/a091/index.m3u8",
     "isHttps": false
   },
   {

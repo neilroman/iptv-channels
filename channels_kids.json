@@ -351,15 +351,6 @@
     "isHttps": true
   },
   {
-    "name": "Canal J (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Canal_J_2019_Logo.png/960px-Canal_J_2019_Logo.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b",
-    "isHttps": true
-  },
-  {
     "name": "Carousel (1080p)",
     "logo": "https://i.imgur.com/4wmnx1W.png",
     "country": "",
@@ -384,6 +375,15 @@
     "language": "",
     "group": "Animation;Kids",
     "url": "https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Cartoon Network (Turkiye) (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Animation;Kids",
+    "url": "https://tv-m3u8.onrender.com/rec/CARTON_NETWORK.m3u8",
     "isHttps": true
   },
   {
@@ -1347,15 +1347,6 @@
     "language": "",
     "group": "Kids",
     "url": "https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php",
-    "isHttps": true
-  },
-  {
-    "name": "Nickelodeon (Netherlands) HD (1080i)",
-    "logo": "https://i.imgur.com/E84jnP8.png",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071",
     "isHttps": true
   },
   {
@@ -2700,15 +2691,6 @@
     "isHttps": false
   },
   {
-    "name": "Cartoon Network (Turkiye)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Animation;Kids",
-    "url": "http://176.65.153.40:6002/play/a013/index.m3u8",
-    "isHttps": false
-  },
-  {
     "name": "Cartoon Network (United Kingdom) (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
     "country": "",
@@ -2970,6 +2952,15 @@
     "isHttps": false
   },
   {
+    "name": "Disney Channel (Israel)",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2022_Disney_Channel_logo.svg/3840px-2022_Disney_Channel_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://bethoven.af-stream.com:8080/s/jus4m2r6/yes-disney-il-hd/video.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Disney Channel (Japan)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
     "country": "",
@@ -3102,6 +3093,15 @@
     "language": "",
     "group": "Animation;Kids",
     "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/disney_jr.stream/playlist.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Disney Junior (Israel)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://bethoven.af-stream.com:8080/s/jus4m2r6/disney-jr-il/video.m3u8",
     "isHttps": false
   },
   {
@@ -3492,12 +3492,30 @@
     "isHttps": false
   },
   {
+    "name": "Nick Jr. (Bulgaria)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://212.70.131.37:8000/play/a01t",
+    "isHttps": false
+  },
+  {
     "name": "Nick Jr. (Croatia) (576p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
     "country": "",
     "language": "",
     "group": "Kids",
     "url": "http://5.175.174.49:1234/stream/maxtvhr/nickjrhr/master.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Nick Jr. (Israel)",
+    "logo": "https://i.imgur.com/KT4tdQs.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://bethoven.af-stream.com:8080/s/jus4m2r6/nick-jr-il/video.m3u8",
     "isHttps": false
   },
   {
@@ -3561,6 +3579,15 @@
     "language": "",
     "group": "Kids",
     "url": "http://5.175.174.49:1234/stream/maxtvhr/nickelodeonhr/master.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Nickelodeon (Israel)",
+    "logo": "https://i.imgur.com/E84jnP8.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://bethoven.af-stream.com:8080/s/jus4m2r6/yes-nickelodeon-il/video.m3u8",
     "isHttps": false
   },
   {
@@ -3786,6 +3813,15 @@
     "language": "",
     "group": "Kids",
     "url": "http://31.148.48.15/Malish_TV/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "TeenNick",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/TeenNick_logo_2023_%28outline%29.svg/1280px-TeenNick_logo_2023_%28outline%29.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Kids",
+    "url": "http://bethoven.af-stream.com:8080/s/jus4m2r6/teennick-il/video.m3u8",
     "isHttps": false
   },
   {

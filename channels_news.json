@@ -725,7 +725,7 @@
     "country": "",
     "language": "",
     "group": "News",
-    "url": "https://m3u8-byte.alwaysdata.net/live/4.m3u8",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8",
     "isHttps": true
   },
   {
@@ -1211,7 +1211,7 @@
     "country": "",
     "language": "",
     "group": "Business;News",
-    "url": "https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8",
+    "url": "https://live-radio.asharq.com/asharq.m3u8",
     "isHttps": true
   },
   {
@@ -1329,15 +1329,6 @@
     "language": "",
     "group": "News",
     "url": "https://broadcasting-channels.com:9044/hls/test.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "BandNews (1080p)",
-    "logo": "https://i.ibb.co/0jVZBFp/u8ya-iw-R-400x400.jpg",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8",
     "isHttps": true
   },
   {
@@ -3042,6 +3033,15 @@
     "isHttps": true
   },
   {
+    "name": "FOX 11 Local Los Angeles",
+    "logo": "",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://jmp2.uk/plu-667f2c7b22acab0008b7072b.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Fox News Channel",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png",
     "country": "",
@@ -3074,7 +3074,7 @@
     "country": "",
     "language": "",
     "group": "News",
-    "url": "https://freem3u.xyz/api/live/play.m3u8?vid=10007",
+    "url": "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8",
     "isHttps": true
   },
   {
@@ -3480,15 +3480,6 @@
     "language": "",
     "group": "News",
     "url": "https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT4/default/index.mpd",
-    "isHttps": true
-  },
-  {
-    "name": "HTV9 (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/bf/HTV9_logo.webp",
-    "country": "",
-    "language": "",
-    "group": "General;News",
-    "url": "https://dethich.pw/htv9/index.m3u8",
     "isHttps": true
   },
   {
@@ -5202,6 +5193,24 @@
     "isHttps": true
   },
   {
+    "name": "NBC 4 Los Angeles News (720p)",
+    "logo": "",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://jmp2.uk/plu-65790cda6e4f6a0008768764.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "NBC 5 Chicago News (1080p)",
+    "logo": "",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://nbcu-nbcchicagonews-firetv.amagi.tv/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "NBC News NOW (1080p)",
     "logo": "https://i.imgur.com/JZt2qh5.png",
     "country": "",
@@ -5967,15 +5976,6 @@
     "isHttps": true
   },
   {
-    "name": "NHK World-Japan HD (1080p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png",
-    "country": "",
-    "language": "",
-    "group": "Culture;News",
-    "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
-    "isHttps": true
-  },
-  {
     "name": "NK TV 24x7 (1080p)",
     "logo": "https://www.nktv.in/wp-content/uploads/2023/01/NEW-LOGO-NEW.png",
     "country": "",
@@ -6674,7 +6674,7 @@
     "country": "",
     "language": "",
     "group": "Business;News",
-    "url": "https://googlecdn1.alkassdigital.net/livestream/qbc4/main.m3u8",
+    "url": "https://live.kwikmotion.com/qbusinesslive/qbusiness.smil/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -7722,6 +7722,15 @@
     "isHttps": true
   },
   {
+    "name": "TN (1080p)",
+    "logo": "https://i.imgur.com/vFwPhPS.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "TNP News (1080p)",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/TNP_News.png",
     "country": "",
@@ -8091,15 +8100,6 @@
     "isHttps": true
   },
   {
-    "name": "TVMnews+ (720p)",
-    "logo": "https://i.imgur.com/CFcst4g.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "https://dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/3/0/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "TVN News (576p)",
     "logo": "https://www.vivalivetv.com/public/files/shows/0/1/4037-800x450-FFFFFF.jpg",
     "country": "",
@@ -8262,24 +8262,6 @@
     "isHttps": true
   },
   {
-    "name": "Vinh Long TV 1 (720p)",
-    "logo": "https://i.imgur.com/5YFsqPx.png",
-    "country": "",
-    "language": "",
-    "group": "General;News",
-    "url": "https://dethich.pw/thvl1/index.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Vinh Long TV 5 (720p)",
-    "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Truy%E1%BB%81n%20h%C3%ACnh%20V%C4%A9nh%20Long%205%20HD.png",
-    "country": "",
-    "language": "",
-    "group": "Culture;Entertainment;Music;News",
-    "url": "https://dethich.pw/thvl5/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Visir (1080p)",
     "logo": "https://i.imgur.com/07Vlt6i.jpg",
     "country": "",
@@ -8397,15 +8379,6 @@
     "isHttps": true
   },
   {
-    "name": "WFTS-TV 32.1 (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/2/27/WWAY_logo.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "https://amg01438-amg01438c12-vizio-us-10904.playouts.now.amagi.tv/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "World Punjabi TV (1080p)",
     "logo": "https://papaji.freetvindia.com/media/World_Punjabi_TV.png",
     "country": "",
@@ -8430,6 +8403,15 @@
     "language": "",
     "group": "News",
     "url": "https://amg00327-coxmediagroup-wsocbreaking-plex-t51et.amagi.tv/playlist/amg00327-coxmediagroup-wsocbreaking-plex/playlist.m3u8",
+    "isHttps": true
+  },
+  {
+    "name": "Zagros 24 (1080p)",
+    "logo": "https://zagros24.net/wp-content/uploads/2026/04/ZAGROS24-Pos-scaled.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "https://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8",
     "isHttps": true
   },
   {
@@ -8694,6 +8676,15 @@
     "isHttps": false
   },
   {
+    "name": "BandNews (720p)",
+    "logo": "https://i.ibb.co/0jVZBFp/u8ya-iw-R-400x400.jpg",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "http://45.177.114.115/BAND_NEWS/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "BBC News North America (1080p)",
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png",
     "country": "",
@@ -8871,15 +8862,6 @@
     "language": "",
     "group": "News",
     "url": "http://85.117.61.84/cnnturk/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "CNNj (1080p)",
-    "logo": "https://i.imgur.com/Ft6wEdO.png",
-    "country": "",
-    "language": "",
-    "group": "News",
-    "url": "http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun",
     "isHttps": false
   },
   {
@@ -9315,6 +9297,15 @@
     "isHttps": false
   },
   {
+    "name": "NHK World-Japan HD (720p)",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png",
+    "country": "",
+    "language": "",
+    "group": "Culture;News",
+    "url": "http://170.83.16.50/NHK_WORLD/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Nortevision (1080p)",
     "logo": "https://i.imgur.com/C5SYw7B.png",
     "country": "",
@@ -9369,7 +9360,7 @@
     "isHttps": false
   },
   {
-    "name": "PBO (1080p)",
+    "name": "PBO (Peru) (1080p)",
     "logo": "https://i.imgur.com/vBpxX4S.png",
     "country": "",
     "language": "",
@@ -9603,6 +9594,15 @@
     "isHttps": false
   },
   {
+    "name": "TVMnews+ (720p) [Geo-blocked]",
+    "logo": "https://i.imgur.com/CFcst4g.png",
+    "country": "",
+    "language": "",
+    "group": "News",
+    "url": "http://stream.smashmalta.com:25461/smash/public/20",
+    "isHttps": false
+  },
+  {
     "name": "UNE TV (1080p)",
     "logo": "https://i.imgur.com/V9Fpd3Y.png",
     "country": "",
@@ -9627,6 +9627,15 @@
     "language": "",
     "group": "News",
     "url": "http://45.122.122.61:8080/UPNOW/video.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Vinh Long TV 1 (576p) [Not 24/7]",
+    "logo": "https://i.imgur.com/5YFsqPx.png",
+    "country": "",
+    "language": "",
+    "group": "General;News",
+    "url": "http://125hvt.ddns.net:21585/thvl1/playlist.m3u8",
     "isHttps": false
   },
   {

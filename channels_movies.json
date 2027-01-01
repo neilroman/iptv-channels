@@ -855,15 +855,6 @@
     "isHttps": true
   },
   {
-    "name": "Cine+ Classic (1080p)",
-    "logo": "https://i.imgur.com/y2zeLS3.jpeg",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027",
-    "isHttps": true
-  },
-  {
     "name": "Cine34 [Geo-blocked]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Cine34_logo.svg/960px-Cine34_logo.svg.png",
     "country": "",
@@ -1698,15 +1689,6 @@
     "language": "",
     "group": "Movies",
     "url": "https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "HTVC Movies (720p)",
-    "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/HTVC%20Phim%20HD.png",
-    "country": "",
-    "language": "",
-    "group": "Movies;Series",
-    "url": "https://dethich.pw/htvcphim/index.m3u8",
     "isHttps": true
   },
   {
@@ -4518,15 +4500,6 @@
     "isHttps": true
   },
   {
-    "name": "Vinh Long TV 3 (720p)",
-    "logo": "https://i.imgur.com/OQXEhqu.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment;Movies",
-    "url": "https://dethich.pw/thvl3/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Watch it Scream! (720p)",
     "logo": "https://i.imgur.com/bz3Caum.png",
     "country": "",
@@ -4806,15 +4779,6 @@
     "isHttps": false
   },
   {
-    "name": "Box Hits (720p)",
-    "logo": "https://i.imgur.com/kL9ubfw.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://antm.dynu.net:14285/rtp/232.84.1.10:8034",
-    "isHttps": false
-  },
-  {
     "name": "Canal+ Action Europe Czechia",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Canal%2B_Action_2024.svg/1920px-Canal%2B_Action_2024.svg.png",
     "country": "",
@@ -4929,6 +4893,15 @@
     "language": "",
     "group": "Movies",
     "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinehispano.stream/playlist.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Cine Mo! (576p)",
+    "logo": "https://i.imgur.com/rGAOD3f.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://136.239.158.30:6610/001/2/ch00000090990000001254/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BpP1%2FTBq4G4yW%2Bysf7XC2GUytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001547&contentid=ch00000000000000001547&videoid=ch00000090990000001254&recommendtype=0&userid=1828619826254&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=RW7BWNI1AISXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO",
     "isHttps": false
   },
   {
@@ -5085,6 +5058,15 @@
     "isHttps": false
   },
   {
+    "name": "Cinethronix",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/d/dd/Cinethronix.svg/revision/latest?cb=20220925082736",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://91.235.165.117:8001/play/a00o/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Claro Cinema (1080p)",
     "logo": "https://i.imgur.com/SOLGQxQ.jpg",
     "country": "",
@@ -5220,15 +5202,6 @@
     "isHttps": false
   },
   {
-    "name": "FILMBOX+ One Nederland",
-    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png",
-    "country": "",
-    "language": "",
-    "group": "Movies",
-    "url": "http://46.149.191.219:9100/play/a015",
-    "isHttps": false
-  },
-  {
     "name": "FMH Movies (1080p)",
     "logo": "https://img-evg3.tv360.bitel.com.pe/peru-image/2024/12/24/23/1735058961578/eaf883fb926d_480_270.png",
     "country": "",
@@ -5289,6 +5262,15 @@
     "language": "",
     "group": "Movies",
     "url": "http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "HBO (United States) (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Movies;Series",
+    "url": "http://tvsen7.aynascope.net/hbo/index.m3u8",
     "isHttps": false
   },
   {
@@ -5778,6 +5760,15 @@
     "isHttps": false
   },
   {
+    "name": "like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Movies\",Cine+ Classic",
+    "logo": "https://i.imgur.com/y2zeLS3.jpeg",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://99.27.51.147/CineClassic/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Movies\",Diema",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/b/b2/Diema.png/revision/latest?cb=20170315162656",
     "country": "",
@@ -6219,6 +6210,15 @@
     "isHttps": false
   },
   {
+    "name": "Paramount+ with Showtime (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Paramount%2B_with_Showtime_logo.svg/960px-Paramount%2B_with_Showtime_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Movies;Series",
+    "url": "http://4.30.180.36:8420/showtime/index.m3u8?token=test",
+    "isHttps": false
+  },
+  {
     "name": "Prokino (360p)",
     "logo": "https://i.imgur.com/Vm9nbi8.png",
     "country": "",
@@ -6297,6 +6297,15 @@
     "language": "",
     "group": "Movies",
     "url": "http://31.148.48.15/Russkiy_Roman_HD/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Showtime Extreme (720p)",
+    "logo": "https://i.imgur.com/byJNJdm.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://4.30.180.36:8420/showtimeextreme/index.m3u8?token=test",
     "isHttps": false
   },
   {

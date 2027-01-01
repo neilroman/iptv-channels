@@ -225,15 +225,6 @@
     "isHttps": true
   },
   {
-    "name": "Band Sports (1080p)",
-    "logo": "https://i.imgur.com/EuPvzJe.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "beIN Sports 2 France",
     "logo": "https://i.imgur.com/vUJZSvs.png",
     "country": "",
@@ -1089,15 +1080,6 @@
     "isHttps": true
   },
   {
-    "name": "HTV Sports (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/vi/3/3f/HTV_THETHAO_2014.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://dethich.pw/htvthethao/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Inter TV (Italy) (1080p)",
     "logo": "https://i.imgur.com/FUTqh2L.png",
     "country": "",
@@ -1167,42 +1149,6 @@
     "language": "",
     "group": "Sports",
     "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "KSA Sports 1 (1080p)",
-    "logo": "https://i.imgur.com/ONKNOAp.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://m3u8-byte.alwaysdata.net/live/9.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "KSA Sports 2 (1080p)",
-    "logo": "https://i.imgur.com/v8ULLqg.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://m3u8-byte.alwaysdata.net/live/10.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "KSA Sports 3 (1080p)",
-    "logo": "https://i.imgur.com/BXfCvez.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://m3u8-byte.alwaysdata.net/live/16.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "KSA Sports 4 (1080p)",
-    "logo": "https://i.imgur.com/TNZEKP6.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://m3u8-byte.alwaysdata.net/live/17.m3u8",
     "isHttps": true
   },
   {
@@ -1806,15 +1752,6 @@
     "language": "",
     "group": "Sports",
     "url": "https://jmp2.uk/plu-5fc54366b04b2300072e31af.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Premier Sports (1080p) [Geo-blocked]",
-    "logo": "https://i.imgur.com/BURPHzI.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -2493,15 +2430,6 @@
     "isHttps": true
   },
   {
-    "name": "TVMsport+ (720p)",
-    "logo": "https://i.imgur.com/YIreFti.png",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/4/0/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "TVP Sport (1080p)",
     "logo": "https://i.imgur.com/JUZDOCO.png",
     "country": "",
@@ -2610,15 +2538,6 @@
     "isHttps": true
   },
   {
-    "name": "Vinh Long TV 4 (720p)",
-    "logo": "https://i.imgur.com/ARhIkvR.png",
-    "country": "",
-    "language": "",
-    "group": "Culture;Entertainment;Sports;Travel",
-    "url": "https://dethich.pw/thvl4/index.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Vinx TV (1080p)",
     "logo": "https://i.imgur.com/6EGV2eo.png",
     "country": "",
@@ -2643,15 +2562,6 @@
     "language": "",
     "group": "Sports",
     "url": "https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "VTV6 (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4e/VTV6_new_logo_2026.webp",
-    "country": "",
-    "language": "",
-    "group": "Sports",
-    "url": "https://dethich.pw/vtv6/index.m3u8",
     "isHttps": true
   },
   {
@@ -2814,6 +2724,15 @@
     "language": "",
     "group": "Sports",
     "url": "http://38.194.226.190:8000/play/a02r/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Band Sports (720p)",
+    "logo": "https://i.imgur.com/EuPvzJe.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://170.83.16.50/BAND_SPORTS/index.m3u8",
     "isHttps": false
   },
   {
@@ -3102,6 +3021,15 @@
     "language": "",
     "group": "Sports",
     "url": "http://38.250.174.39:8199/play/a01a/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "ESPN 7 Latin America (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/ESPN_7_logo.svg/960px-ESPN_7_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://190.60.32.178:8178/play/a0hs/index.m3u8",
     "isHttps": false
   },
   {
@@ -3807,6 +3735,15 @@
     "isHttps": false
   },
   {
+    "name": "Premier Sports (1080p)",
+    "logo": "https://i.imgur.com/BURPHzI.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://136.239.173.10:6610/001/2/ch00000090990000001135/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BoP1uzasPUQtxzHrrWIYilSytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001282&contentid=ch00000000000000001282&videoid=ch00000090990000001135&recommendtype=0&userid=1603895214902&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=ZGWMVRUB2AQXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO",
+    "isHttps": false
+  },
+  {
     "name": "Premier Sports 1 (1080p)",
     "logo": "https://i.imgur.com/eOybZMU.png",
     "country": "",
@@ -3894,6 +3831,15 @@
     "language": "",
     "group": "Sports",
     "url": "http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Setanta Sports 1",
+    "logo": "https://i.imgur.com/8ANUZAu.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://45.195.139.56:8000/playlist.m3u8",
     "isHttps": false
   },
   {
@@ -4101,6 +4047,15 @@
     "language": "",
     "group": "Sports",
     "url": "http://cdn.tvmatic.net/fight.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "TVMsport+ (720p) [Geo-blocked]",
+    "logo": "https://i.imgur.com/YIreFti.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://stream.smashmalta.com:25461/smash/public/29",
     "isHttps": false
   },
   {
