@@ -378,6 +378,15 @@
     "isHttps": true
   },
   {
+    "name": "RTVE Cocina (1080p) [Geo-blocked]",
+    "logo": "https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaycocina_nac.png",
+    "country": "",
+    "language": "",
+    "group": "Cooking",
+    "url": "https://amg02282-rtve-amg02282c3-samsung-es-5840.playouts.now.amagi.tv/playlist/amg02282-rtve-playcrimen-samsunges/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Skonne ombygninger",
     "logo": "https://images.pluto.tv/channels/61c19d329b8260000744331b/colorLogoPNG.png",
     "country": "",
@@ -477,6 +486,15 @@
     "isHttps": false
   },
   {
+    "name": "Food Network (United Kingdom) (576p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
+    "country": "",
+    "language": "",
+    "group": "Cooking",
+    "url": "http://85.237.89.70:9590/uk-s/Food-Network/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Food Network (United States) (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
     "country": "",
@@ -492,6 +510,15 @@
     "language": "",
     "group": "Cooking",
     "url": "http://213.91.179.28:8000/play/a03n",
+    "isHttps": false
+  },
+  {
+    "name": "PNC Food (576p)",
+    "logo": "https://i.imgur.com/mN5wZlP.png",
+    "country": "",
+    "language": "",
+    "group": "Cooking",
+    "url": "http://185.9.2.18/chid_367/index.m3u8",
     "isHttps": false
   }
 ]

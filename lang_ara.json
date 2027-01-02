@@ -54,15 +54,6 @@
     "isHttps": true
   },
   {
-    "name": "Afaq TV",
-    "logo": "https://i.imgur.com/t7CaTu3.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://stream.afaq.iq/live/channel/afaqtv/playlist.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Afghanistan International (720p)",
     "logo": "https://i.imgur.com/r8MmFRX.png",
     "country": "",
@@ -1022,7 +1013,7 @@
     "country": "",
     "language": "",
     "group": "Religious",
-    "url": "https://live.creacast.com/cna/stream/playlist.m3u8",
+    "url": "https://live.creacast.com/cna/smil:cna.smil/playlist.m3u8",
     "isHttps": true
   },
   {
@@ -1112,7 +1103,7 @@
     "country": "",
     "language": "",
     "group": "Sports",
-    "url": "https://live.elheddaftv.com:8081/elheddaftv/index.m3u8",
+    "url": "https://live.elheddaftv.com:8081/elheddaftvlv/index.fmp4.m3u8",
     "isHttps": true
   },
   {
@@ -1125,30 +1116,12 @@
     "isHttps": true
   },
   {
-    "name": "Elwatania TV (1080i)",
-    "logo": "https://i.imgur.com/NKR8WFq.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://livesstream.work.gd:5443/WebRTCApp/streams/stream.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Elyssa TV (1080p)",
     "logo": "https://tv.elyssatv.com/logo.png",
     "country": "",
     "language": "",
     "group": "News",
     "url": "https://tv.elyssatv.com/live/master.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "ERi-TV 1 (576p)",
-    "logo": "https://i.imgur.com/bTR0Huw.png",
-    "country": "",
-    "language": "",
-    "group": "General",
-    "url": "https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8",
     "isHttps": true
   },
   {
@@ -1194,24 +1167,6 @@
     "language": "",
     "group": "General",
     "url": "https://live.kwikmotion.com/futurelive/ftv.smil/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "God Stands Kids Club TV Arabic",
-    "logo": "https://i.imgur.com/FxDBbpz.jpeg",
-    "country": "",
-    "language": "",
-    "group": "Kids;Religious",
-    "url": "https://online.godstands.tv:5443/WebRTCApp/streams/KidsArabic.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "God Stands TV Arabic",
-    "logo": "https://i.imgur.com/EO6cYUI.png",
-    "country": "",
-    "language": "",
-    "group": "Religious",
-    "url": "https://online.godstands.tv:5443/WebRTCApp/streams/Arabic.m3u8",
     "isHttps": true
   },
   {
@@ -1503,6 +1458,15 @@
     "isHttps": true
   },
   {
+    "name": "Kurdistan TV (1080p)",
+    "logo": "https://i.imgur.com/mjQptpc.png",
+    "country": "",
+    "language": "",
+    "group": "General",
+    "url": "https://5a3ed7a72ed4b.streamlock.net/live/_definst_/myStream/playlist.m3u8",
+    "isHttps": true
+  },
+  {
     "name": "Kurdsat (1080p)",
     "logo": "https://i.imgur.com/UAbSwYA.png",
     "country": "",
@@ -1572,15 +1536,6 @@
     "language": "",
     "group": "General",
     "url": "https://pbc.furrera.ps/palestinehd/index.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "LLBN TV Arabic (480p)",
-    "logo": "https://i.imgur.com/fbrQpC4.png",
-    "country": "",
-    "language": "",
-    "group": "Religious",
-    "url": "https://brightstar-arabic-pull-secure.akamaized.net/brightstararabic/stream.m3u8",
     "isHttps": true
   },
   {
@@ -1671,15 +1626,6 @@
     "language": "",
     "group": "Series",
     "url": "https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Marina TV (1080p)",
-    "logo": "https://i.imgur.com/F2PzEaw.png",
-    "country": "",
-    "language": "",
-    "group": "Music",
-    "url": "https://ffs.gulfsat.com/Marina-TV-HD/index.m3u8",
     "isHttps": true
   },
   {
@@ -2309,16 +2255,7 @@
     "country": "",
     "language": "",
     "group": "News",
-    "url": "https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Ritmu TV",
-    "logo": "https://play-lh.googleusercontent.com/aO-2614npPjbJny21ljgGDRqfixPUG39uLfXwG-xX6fd2y5sxjp_SR6ty92d9l08yt10",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://659605a54e9a6.streamlock.net:8443/live/livestream/playlist.m3u8",
+    "url": "https://cdn.maythamserver.com/live/index.m3u8",
     "isHttps": true
   },
   {
@@ -2557,7 +2494,7 @@
   },
   {
     "name": "Sharjah TV (1080p)",
-    "logo": "https://i.imgur.com/Oz2bPOt.png",
+    "logo": "https://maraya.faulio.com/storage/mediagallery/bd/e5/fullhd_e2d4b08eb269edbf134b01459cc79b9802f63b8b.png",
     "country": "",
     "language": "",
     "group": "Religious",
@@ -3033,21 +2970,21 @@
     "isHttps": false
   },
   {
+    "name": "beIN Sports (1080p)",
+    "logo": "https://i.imgur.com/RLrMBlm.png",
+    "country": "",
+    "language": "",
+    "group": "Sports",
+    "url": "http://tamymo.info/live/tamymobd13qq/passbd13qq/6515348.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Cartoon Network Arabic",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/960px-Cartoon_Network_Arabic_logo.png",
     "country": "",
     "language": "",
     "group": "Animation;Kids",
     "url": "http://149.100.11.252:8000/play/a056/index.m3u8",
-    "isHttps": false
-  },
-  {
-    "name": "Disney Channel EMEA (576p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
-    "country": "",
-    "language": "",
-    "group": "Kids",
-    "url": "http://5.57.74.130/Disney/index.m3u8",
     "isHttps": false
   },
   {
@@ -3195,12 +3132,30 @@
     "isHttps": false
   },
   {
+    "name": "Nile Cinema (576p)",
+    "logo": "https://i.imgur.com/SCpizej.png",
+    "country": "",
+    "language": "",
+    "group": "Movies",
+    "url": "http://185.9.2.18/chid_706/index.m3u8",
+    "isHttps": false
+  },
+  {
     "name": "Nile Drama (576p)",
     "logo": "https://i.imgur.com/FasJFMM.png",
     "country": "",
     "language": "",
     "group": "Movies",
     "url": "http://185.9.2.18/chid_352/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "PNC Food (576p)",
+    "logo": "https://i.imgur.com/mN5wZlP.png",
+    "country": "",
+    "language": "",
+    "group": "Cooking",
+    "url": "http://185.9.2.18/chid_367/index.m3u8",
     "isHttps": false
   },
   {

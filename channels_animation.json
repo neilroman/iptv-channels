@@ -207,15 +207,6 @@
     "isHttps": true
   },
   {
-    "name": "Cartoon Network (United States) (720p) [Not 24/7;Geo-blocked]",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Animation;Kids",
-    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "Cartoon Network Latin America Brazil (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
     "country": "",
@@ -280,7 +271,7 @@
   },
   {
     "name": "Detective Conan",
-    "logo": "https://images.pluto.tv/channels/629a066860ef810008267b70/solidLogoPNG.png?w=512",
+    "logo": "https://images.pluto.tv/channels/629a066860ef810008267b70/colorLogoPNG.png?w=512",
     "country": "",
     "language": "",
     "group": "Animation;Kids",
@@ -393,15 +384,6 @@
     "language": "",
     "group": "Animation",
     "url": "https://31u.duckdns.org/hls/stream.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "Geekdot (720p)",
-    "logo": "https://i.imgur.com/jML1u4O.png",
-    "country": "",
-    "language": "",
-    "group": "Animation",
-    "url": "https://stream.ichibantv.com:3764/hybrid/play.m3u8",
     "isHttps": true
   },
   {
@@ -1266,6 +1248,15 @@
     "language": "",
     "group": "Animation;Kids",
     "url": "http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8",
+    "isHttps": false
+  },
+  {
+    "name": "Cartoon Network (United States)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+    "country": "",
+    "language": "",
+    "group": "Animation;Kids",
+    "url": "http://tvsen7.aynascope.net/cartoonnetwork/index.m3u8",
     "isHttps": false
   },
   {

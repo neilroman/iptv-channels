@@ -126,12 +126,12 @@
     "isHttps": true
   },
   {
-    "name": "ARD-alpha (720p)",
+    "name": "ARD-alpha (720p) [Not 24/7]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png",
     "country": "",
     "language": "",
     "group": "Education",
-    "url": "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8",
+    "url": "https://brlive-lh.akamaihd.net/i/bralpha_germany@119899/master.m3u8",
     "isHttps": true
   },
   {
@@ -810,15 +810,6 @@
     "isHttps": true
   },
   {
-    "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"Entertainment\",One (Germany) HD (360p) [Geo-blocked]",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/One_2022.svg/960px-One_2022.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Entertainment",
-    "url": "https://mcdn-one.ard.de/ardone/hls/master-360p-1200.m3u8",
-    "isHttps": true
-  },
-  {
     "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"News\",WELT (576p)",
     "logo": "https://i.imgur.com/s4TZoxx.png",
     "country": "",
@@ -888,15 +879,6 @@
     "language": "",
     "group": "Undefined",
     "url": "https://sr-live.ard-mcdn.de/sr/live/hls/de/master540p1600.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "like Gecko) Verslon/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36\" group-title=\"Education\",ARD-alpha HD (576p) [Geo-blocked]",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png",
-    "country": "",
-    "language": "",
-    "group": "Education",
-    "url": "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8",
     "isHttps": true
   },
   {
@@ -2148,15 +2130,6 @@
     "language": "",
     "group": "Undefined",
     "url": "https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8",
-    "isHttps": true
-  },
-  {
-    "name": "tagesschau24 (720p)",
-    "logo": "https://i.imgur.com/LH0Gctv.png",
-    "country": "",
-    "language": "",
-    "group": "Undefined",
-    "url": "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8",
     "isHttps": true
   },
   {
